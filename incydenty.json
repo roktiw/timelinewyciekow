@@ -1,5 +1,5 @@
 {
-  "release": "bab29844b6bad104e524ba0963de3ded1dbfd354",
+  "release": "f26523734d526222a07729b132f0e22c7ee8889e",
   "incidents": [
     {
       "id": "biznes-gov-pl-2026",
@@ -112,6 +112,12 @@
           "title": "Wyciek danych medycznych – Proassist, CenterMed i Mednote",
           "url": "https://prolekarz.pl/wyciek-danych-medycznych-proassist-centermed-mednote/",
           "published": "2026-11-30"
+        },
+        {
+          "publisher": "Centrum Medyczne Woronicza",
+          "title": "Informacja o naruszeniu danych osobowych",
+          "url": "https://cmworonicza.pl/aktualnosci/informacja-o-naruszeniu-danych-osobowych/",
+          "published": "2026-12-01"
         }
       ]
     },
@@ -153,7 +159,7 @@
       "status": "confirmed",
       "disclosed": "2026-10-01",
       "summary": "Dostawca oprogramowania dla gabinetów stomatologicznych poinformował klientów o włamaniu, w którym haker uzyskał dostęp do danych pacjentów, i o żądaniu okupu. Zawiadomiono prokuraturę i UODO; później firma wskazała objęte placówki.",
-      "unknown": "Faktyczna liczba pacjentów i placówek; dokładny zakres pól (poza deklaracjami mediów); tożsamość sprawcy (firma i media podają rozbieżne informacje o grupie „fingerprint”). Źródło s2 podaje 29.09 jako wykrycie wg firmy, inne źródła 28.09.",
+      "unknown": "Faktyczna liczba pacjentów i placówek oraz dokładny zakres pól. Alert Medyczny przytacza niepotwierdzoną deklarację osoby podającej się za sprawcę o 2,4 mln pacjentów. Dostawca szacował potencjalnie około 2 mln rekordów. Źródła różnią się co do dnia wykrycia i tożsamości sprawcy.",
       "sources": [
         {
           "publisher": "FELG Software",
@@ -277,9 +283,9 @@
       "service": "bilety.polregio.pl / mPOLREGIO",
       "sector": "Transport",
       "status": "confirmed",
-      "disclosed": null,
+      "disclosed": "2026-11-06",
       "summary": "Rządowy wykaz potwierdza wgląd i pobranie danych części kont sklepu biletowego POLREGIO, w tym adresów e-mail i skrótów haseł.",
-      "unknown": "Nie potwierdzono publikacji danych do czasu opisu rządowego. Artykuł z 17 grudnia wskazuje wcześniejsze listopadowe doniesienie. Jego dokładnego dnia nie udało się potwierdzić, dlatego sprawa pozostaje poza osią dzienną.",
+      "unknown": "Brak potwierdzenia publicznego udostępnienia pobranej bazy. Przewoźnik podał odsetek kont, a wykaz rządowy przybliżoną liczbę kont.",
       "sources": [
         {
           "publisher": "Bezpieczne Dane",
@@ -292,6 +298,12 @@
           "title": "Wyciek danych z POLREGIO. Możesz już sprawdzić, czy Cię dotyczy",
           "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wyciek-danych-z-polregio-mozesz-juz-sprawdzic-czy-cie-dotyczy",
           "published": "2026-12-17"
+        },
+        {
+          "publisher": "Michał Sajdak (Sekurak) · LinkedIn",
+          "title": "POLREGIO o naruszeniu w systemie sprzedaży biletów",
+          "url": "https://pl.linkedin.com/posts/michal-sajdak_mamy-ju%C5%BC-oficjalne-info-o-niewielkim-wycieku-activity-7524519664841003009-e2gO",
+          "published": "2026-11-06"
         }
       ]
     },
@@ -303,7 +315,7 @@
       "status": "confirmed",
       "disclosed": "2026-12-08",
       "summary": "Sprawca włamał się do systemów UTK i pobrał pliki z danymi użytkowników systemu Kolejowe e-Bezpieczeństwo, część poczty urzędu, listę użytkowników poczty oraz dane maszynistów z licencjami z 2016 r.",
-      "unknown": "Pełny zakres wyciągniętej korespondencji i liczba osób z KeB; analiza trwa. PESEL i numer licencji dotyczą „mogły być objęte” grupy maszynistów z 2016 r.",
+      "unknown": "Urząd nadal ustala zakres pobranej korespondencji. PESEL i numer licencji wymienił jako możliwe pola w grupie maszynistów, którzy otrzymali licencję w 2016 roku.",
       "sources": [
         {
           "publisher": "Urząd Transportu Kolejowego",
@@ -316,6 +328,12 @@
           "title": "Cyberatak na UTK. Nowe ustalenia dotyczące bezpieczeństwa kolei",
           "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/cyberatak-na-utk-nowe-ustalenia-dotyczace-bezpieczenstwa-kolei",
           "published": "2026-12-09"
+        },
+        {
+          "publisher": "Sekurak",
+          "title": "Grudniowy przegląd incydentów, w tym UTK",
+          "url": "https://sekurak.pl/przeglad-polskich-wyciekow-incydentow-bezpieczenstwa-z-ostatnich-10-dni-ponownie-nie-jest-dobrze/",
+          "published": "2026-12-10"
         }
       ]
     },
@@ -326,8 +344,8 @@
       "sector": "Finanse",
       "status": "confirmed",
       "disclosed": "2026-12-14",
-      "summary": "Po cyberataku na jeden z systemów ubezpieczyciel potwierdził ujawnienie danych osobowych części klientów, głównie z wygasłych polis. Zawiadomiono UODO i CSIRT KNF.",
-      "unknown": "Liczba osób (firma jej nie podaje); zakres może być różny dla osób i szerszy. Cyberatak potwierdzono 8 XII.",
+      "summary": "Po cyberataku na jeden z systemów ubezpieczyciel potwierdził ujawnienie danych osobowych części klientów. W dotkniętym systemie przechowywano głównie dane osób z wygasłymi polisami. Zawiadomiono UODO i CSIRT KNF.",
+      "unknown": "Nie podano wiarygodnej liczby osób, okresu pochodzenia rekordów ani pełnego wykazu pól ujawnionych u poszczególnych klientów.",
       "sources": [
         {
           "publisher": "Vienna Life",
@@ -589,7 +607,7 @@
       "service": "Linxo",
       "sector": "Finanse",
       "status": "unconfirmed",
-      "disclosed": "2026-12-17",
+      "disclosed": "2026-12-16",
       "summary": "Francuskie media, cytując Crédit Agricole, opisują nieuprawniony dostęp do danych użytkowników Linxo. Około 400 tys. osób to potencjalny zakres, nie potwierdzona liczba poszkodowanych w Polsce.",
       "unknown": "Ilu użytkowników z Polski dotyczy zdarzenie. Salda wymieniono w źródle, ale nie mają osobnego pola w rejestrze. Źródło wtórne.",
       "sources": [
@@ -829,7 +847,7 @@
       "service": "Sklep JYSK B2B",
       "sector": "Handel",
       "status": "confirmed",
-      "disclosed": "2026-12-10",
+      "disclosed": "2026-12-09",
       "summary": "JYSK podał PAP, że nieuprawnione osoby pobrały dane klientów biznesowych sklepu, w tym dane kontaktowe i informacje z faktur.",
       "unknown": "JYSK podał 30 tys. klientów biznesowych, bez osobnej liczby osób fizycznych. Według spółki zdarzenie nie objęło segmentu konsumenckiego.",
       "sources": [
@@ -840,9 +858,9 @@
           "published": "2026-12-10"
         },
         {
-          "publisher": "PAP / Bankier.pl",
-          "title": "JYSK potwierdza pobranie danych klientów biznesowych",
-          "url": "https://www.bankier.pl/wiadomosc/Pekao-branza-miesna-odpowiada-za-ponad-30-proc-wartosci-sprzedanej-polskiej-produkcji-zywnosci-9241445.html",
+          "publisher": "PAP / Business Insider Polska",
+          "title": "Cyberatak w dużej firmie. Wyciekły dane 30 tys. klientów",
+          "url": "https://businessinsider.com.pl/firmy/wyciek-danych-w-sklepie-internetowym-giganta-firma-ostrzega-klientow/qkb6df7",
           "published": "2026-12-13"
         },
         {
@@ -850,6 +868,12 @@
           "title": "Incydent w sklepie JYSK B2B według PAP",
           "url": "https://tvpworld.com/97021958/poland-30000-clients-affected-in-cyberattack-on-home-goods-retail-chain-jysk",
           "published": "2026-12-13"
+        },
+        {
+          "publisher": "Michał Sajdak (Sekurak) · LinkedIn",
+          "title": "Zawiadomienie JYSK o pobraniu danych klientów biznesowych",
+          "url": "https://pl.linkedin.com/posts/michal-sajdak_jysk-wykryli%C5%9Bmy-naruszenie-bezpiecze%C5%84stwa-activity-7536547865544847360-AcDK",
+          "published": "2026-12-09"
         }
       ]
     },
@@ -874,6 +898,12 @@
           "title": "Ustalenia Stuart i powiadomienie AmRest",
           "url": "https://fakebuster.pl/news/wyciek-danych-klientow-kfc-i-pizza-hut-co-potwierdzil-stuart-121216140011",
           "published": "2026-12-12"
+        },
+        {
+          "publisher": "Stuart",
+          "title": "Statement from Stuart",
+          "url": "https://stuart.com/statement/",
+          "published": null
         }
       ]
     },
@@ -984,9 +1014,9 @@
       "organization": "Faktura.pl",
       "service": "Faktura.pl · dokumenty klientów",
       "sector": "Finanse",
-      "status": "confirmed",
+      "status": "partial",
       "disclosed": "2026-12-19",
-      "summary": "Operator Faktura.pl, cytowany przez Sekurak, potwierdził nieuprawnione pobranie części dokumentów. Większość pobranych plików pochodziła z lat 2008–2022.",
+      "summary": "Faktura.pl potwierdziła pobranie części dokumentów przez osobę nieuprawnioną. Według operatora 94% pobranych plików pochodzi z lat 2008–2022.",
       "unknown": "Nie ustalono zakresu danych osobowych w pobranych dokumentach. Operator wyłączył z zakresu faktury z 2026 r., hasła, dane kart i certyfikaty KSeF. Jest to osobna sprawa od incydentu Fakturowni.",
       "sources": [
         {
@@ -1000,6 +1030,12 @@
           "title": "Poważny wyciek danych z Faktura.pl",
           "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/powazny-wyciek-danych-z-fakturapl-pobrano-dokumenty-firm-z-kilkunastu-lat",
           "published": "2026-12-19"
+        },
+        {
+          "publisher": "Faktura.pl",
+          "title": "Komunikat o pobraniu części dokumentów",
+          "url": "https://faktura.pl/",
+          "published": null
         }
       ]
     },
@@ -1033,8 +1069,8 @@
       "sources": [
         {
           "publisher": "Certum",
-          "title": "Komunikaty o dostępności usług z 10 i 15 grudnia",
-          "url": "https://pomoc.certum.pl/pl/ogloszenia-techniczne/",
+          "title": "Komunikat o dostępności usług",
+          "url": "https://pomoc.certum.pl/pl/ogloszenia-techniczne/komunikat-o-dostepnosci-uslug/",
           "published": "2026-12-10"
         },
         {
@@ -1042,24 +1078,222 @@
           "title": "Odpowiedź Asseco o ataku na usługi Certum",
           "url": "https://sekurak.pl/cyberatak-na-certum-zapewniajacej-m-in-uslugi-potwierdzajacej-tozsamosc-w-internecie/",
           "published": "2026-12-11"
+        },
+        {
+          "publisher": "Certum",
+          "title": "Przywrócenie dostępności usług",
+          "url": "https://pomoc.certum.pl/pl/ogloszenia-techniczne/komunikat-o-dostepnosci-uslug-2/",
+          "published": "2026-12-15"
         }
       ]
     },
     {
       "id": "paymove-platnicy-2026",
       "organization": "Paymove Sp. z o.o.",
-      "service": "Platforma płatności parkingowych Paymove",
+      "service": "Płatności online i parkingowe Paymove",
       "sector": "Finanse",
       "status": "confirmed",
-      "disclosed": "2026-12-18",
-      "summary": "Urząd Miejski w Chojnicach poinformował o pobraniu danych transakcji parkingowych z infrastruktury zewnętrznego operatora Paymove. Według komunikatu nienaruszone pozostały dane kart i systemy urzędu.",
-      "unknown": "Komunikat gminy podaje m.in. numer rejestracyjny, kwotę i lokalizację parkingu. Nie podaje liczby osób ani pełnej skali u innych partnerów. 11 grudnia to data incydentu wskazana w komunikacie, nie data publikacji stanowiska gminy.",
+      "disclosed": "2026-12-16",
+      "summary": "Paymove potwierdziło nieuprawniony dostęp do danych płatników i partnerów. Płatników dotyczyły m.in. e-mail i szczegóły transakcji, a przy parkowaniu także numer rejestracyjny. Dane kart płatniczych pozostały bezpieczne według operatora.",
+      "unknown": "Nie podano liczby płatników ani partnerów. Operator potwierdził dostęp 11 grudnia. Datę publikacji 16 grudnia wskazuje pole datePublished w metadanych komunikatu.",
       "sources": [
         {
           "publisher": "Urząd Miejski w Chojnicach",
           "title": "Informacja dla kierowców korzystających z płatności online za parkowanie",
           "url": "https://miastochojnice.pl/informacja-dla-kierowcow-korzystajacych-z-platnosci-online-za-parkowanie/",
           "published": "2026-12-18"
+        },
+        {
+          "publisher": "Paymove",
+          "title": "Incydent bezpieczeństwa danych w Paymove Sp. z o.o.",
+          "url": "https://www.paymove.io/blog/incydent-bezpieczenstwa-danych-w-paymove",
+          "published": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "livespace-crm-2026",
+      "organization": "Livespace",
+      "service": "Rejestracja i konta firmowe Livespace CRM",
+      "sector": "Technologia",
+      "status": "confirmed",
+      "disclosed": "2026-12-01",
+      "summary": "Sprawca pozyskał dane logowania z systemu rejestracji Livespace i uzyskał dostęp do 228 kont firmowych w CRM. Firma potwierdziła pobranie danych z sześciu z tych kont.",
+      "unknown": "Nie wiadomo, ilu osób dotyczą dane z poszczególnych kont firmowych. Jedno konto może obsługiwać wielu użytkowników.",
+      "sources": [
+        {
+          "publisher": "Sekurak",
+          "title": "Przegląd incydentów z ostatnich dziesięciu dni, w tym Livespace CRM",
+          "url": "https://sekurak.pl/przeglad-wyciekow-incydentow-bezpieczenstwa-z-ostatnich-10-dni-nie-jest-dobrze/",
+          "published": "2026-12-01"
+        },
+        {
+          "publisher": "Sekurak",
+          "title": "Livespace o hasłach w systemie rejestracji i dostępie do CRM",
+          "url": "https://sekurak.pl/wyciek-z-aplikacji-livespace-crm-czesc-hasel-przechowywanych-bylo-w-formie-jawnej/",
+          "published": "2026-12-02"
+        },
+        {
+          "publisher": "CyberDefence24",
+          "title": "Wyciek z Livespace CRM. Zagrożone hasła polskich użytkowników",
+          "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wyciek-z-livespace-crm-zagrozone-hasla-polskich-uzytkownikow",
+          "published": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "uniseil-sklep-2026",
+      "organization": "Uniseil Polska",
+      "service": "Sklep uniseil.pl",
+      "sector": "Handel",
+      "status": "confirmed",
+      "disclosed": "2026-12-10",
+      "summary": "Uniseil potwierdził, że osoba nieuprawniona uzyskała dostęp do bazy klientów sklepu. Od 5 do 9 grudnia część odwiedzających widziała też fałszywy ekran weryfikacji.",
+      "unknown": "Firma nie potwierdziła skopiowania bazy. Nie podała liczby klientów, których dane były dostępne.",
+      "sources": [
+        {
+          "publisher": "Uniseil Polska",
+          "title": "Incydent bezpieczeństwa – informacja dla klientów",
+          "url": "https://uniseil.pl/content/10-incydent-bezpieczenstwa-informacja-dla-klientow",
+          "published": "2026-12-10"
+        },
+        {
+          "publisher": "CyberDefence24",
+          "title": "Włamanie do polskiego sklepu z linami i łańcuchami. Zagrożone dane klientów",
+          "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/wlamanie-do-polskiego-sklepu-z-linami-i-lancuchami-zagrozone-dane-klientow",
+          "published": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "agrykola-rezerwacje-2026",
+      "organization": "Szkolne Schronisko Młodzieżowe „Agrykola”",
+      "service": "Rezerwacje w obiektach Agrykola i Omega",
+      "sector": "Edukacja",
+      "status": "confirmed",
+      "disclosed": "2026-12-11",
+      "summary": "6 grudnia osoba nieuprawniona wyeksportowała dane gości z systemu rezerwacji trzech obiektów. Obejmowały one dane kontaktowe, termin pobytu, nazwę obiektu oraz cenę i walutę.",
+      "unknown": "Schronisko nie podało liczby osób ani rezerwacji objętych eksportem.",
+      "sources": [
+        {
+          "publisher": "Szkolne Schronisko Młodzieżowe „Agrykola”",
+          "title": "Naruszenie ochrony danych osobowych według RODO",
+          "url": "https://agrykola.eduwarszawa.pl/aktualnosci/naruszenie-ochrony-danych-osobowych-wedlug-rodo",
+          "published": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "forum-gg-2026",
+      "organization": "Fintecom",
+      "service": "Forum GG",
+      "sector": "Technologia",
+      "status": "unconfirmed",
+      "disclosed": "2026-12-10",
+      "summary": "Fintecom ostrzegł użytkownika dawnego Forum GG o możliwym ujawnieniu adresu e-mail i skrótu hasła. Operator zapobiegawczo zablokował dostęp do konta na forum.",
+      "unknown": "Brakuje potwierdzenia, że ktoś pozyskał dane. Nie ustalono daty zdarzenia ani liczby kont.",
+      "sources": [
+        {
+          "publisher": "Spider’s Web",
+          "title": "Forum GG ostrzega o możliwym ujawnieniu adresu e-mail i skrótu hasła",
+          "url": "https://spidersweb.pl/2026/12/gadu-gadu-wyciek-danych-hasla-hash-forum-gg.html",
+          "published": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "webwave-panel-2026",
+      "organization": "WebWave",
+      "service": "Panel klienta WebWave",
+      "sector": "Technologia",
+      "status": "partial",
+      "disclosed": "2026-12-17",
+      "summary": "Według przytoczonego powiadomienia osoba nieuprawniona uzyskała dostęp do panelu administracyjnego i bazy WebWave. Pobrała część danych i zmieniła informacje na niektórych kontach. Zawiadomienie wymienia adres e-mail konta i dane do faktur.",
+      "unknown": "Nie ustalono liczby kont ani tego, które pola skopiowano, a które zmieniono.",
+      "sources": [
+        {
+          "publisher": "Michał Sajdak (Sekurak) · LinkedIn",
+          "title": "Incydent w WebWave – fragment powiadomienia klientów",
+          "url": "https://pl.linkedin.com/posts/michal-sajdak_to-nie-koniec-na-dzisiaj-incydent-w-webwave-activity-7539450228479987712-J5w-",
+          "published": "2026-12-17"
+        },
+        {
+          "publisher": "Tabletowo",
+          "title": "Orlen wciąż ma problemy po ataku hakerskim. Mają je też klienci wielu innych firm. Czarna seria trwa",
+          "url": "https://www.tabletowo.pl/ataki-hakerskie-na-booking-action-pl/",
+          "published": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "bomba-pizza-zamowienia-2026",
+      "organization": "Bomba Pizza",
+      "service": "Sklep internetowy bombapizza.pl",
+      "sector": "Handel",
+      "status": "unconfirmed",
+      "disclosed": "2026-12-18",
+      "summary": "Według relacji Tabletowo za Sekurakiem incydent w sklepie Bomba Pizza trwał od 30 listopada do 14 grudnia. Zagrożone mogły być dane klientów i zamówień, także tych złożonych przed 30 listopada.",
+      "unknown": "Brakuje bezpośredniego komunikatu administratora, informacji o pobraniu danych oraz dokładnego zakresu danych logowania.",
+      "sources": [
+        {
+          "publisher": "Tabletowo",
+          "title": "Orlen wciąż ma problemy po ataku hakerskim. Mają je też klienci wielu innych firm. Czarna seria trwa",
+          "url": "https://www.tabletowo.pl/ataki-hakerskie-na-booking-action-pl/",
+          "published": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "triverna-rezerwacje-2026-12",
+      "organization": "Triverna",
+      "service": "Rezerwacje noclegów w Triverna.pl",
+      "sector": "Handel",
+      "status": "partial",
+      "disclosed": "2026-12-18",
+      "summary": "Przytoczone powiadomienie Triverny opisuje skopiowanie części danych rezerwacji 16 grudnia. Według zgłoszeń klientów oszuści wykorzystali te informacje w wiadomościach na WhatsAppie.",
+      "unknown": "Nie podano liczby rezerwacji ani pełnej listy skopiowanych pól. Nie wiadomo, ilu odbiorców otrzymało fałszywe wiadomości.",
+      "sources": [
+        {
+          "publisher": "Michał Sajdak (Sekurak) · LinkedIn",
+          "title": "Incydent w serwisie Triverna.pl – rezerwacje i próby oszustw na WhatsAppie",
+          "url": "https://pl.linkedin.com/posts/michal-sajdak_incydent-w-serwisie-triverna-pl-bookowanie-activity-7539813344631951360-BfyB",
+          "published": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "hotres-rezerwacje-2026-12",
+      "organization": "Hotres",
+      "service": "Podgląd rezerwacji w booking.hotres.pl",
+      "sector": "Technologia",
+      "status": "partial",
+      "disclosed": "2026-12-17",
+      "summary": "CyberScope opisuje nieuprawniony dostęp do podglądu rezerwacji Hotres 16 grudnia. Na stronach rezerwacji mogły być widoczne dane kontaktowe gości, terminy pobytu i informacje o płatnościach.",
+      "unknown": "Nie wiadomo, ile rezerwacji wyświetlono ani czy ktoś skopiował ich treść.",
+      "sources": [
+        {
+          "publisher": "CyberScope",
+          "title": "Hotres – kolejny możliwy wyciek danych gości hoteli",
+          "url": "https://cyberscope.pl/2026/12/17/hotres-wyciek-danych-grudzien-2026/",
+          "published": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "perfectblue-serwer-2026",
+      "organization": "Perfectblue.pl",
+      "service": "Sklep internetowy perfectblue.pl",
+      "sector": "Handel",
+      "status": "attack",
+      "disclosed": "2026-12-19",
+      "summary": "W cytowanym zawiadomieniu sklep podaje, że 8 grudnia wykrył na swoim serwerze nieautoryzowany program. Analiza wykazała intensywne wykorzystanie mocy obliczeniowej serwera.",
+      "unknown": "Sklep nie potwierdził celu działania programu. Brakuje dowodów na dostęp do danych klientów lub ich skopiowanie.",
+      "sources": [
+        {
+          "publisher": "Michał Sajdak (Sekurak) · LinkedIn",
+          "title": "Perfectblue.pl – fragment zawiadomienia o oprogramowaniu na serwerze sklepu",
+          "url": "https://pl.linkedin.com/posts/michal-sajdak_ciekawy-incydent-w-sklepie-perfectblue-pl-activity-7539955726954405888-Anin",
+          "published": "2026-12-19"
         }
       ]
     }
