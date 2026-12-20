@@ -1,0 +1,1067 @@
+{
+  "release": "bab29844b6bad104e524ba0963de3ded1dbfd354",
+  "incidents": [
+    {
+      "id": "biznes-gov-pl-2026",
+      "organization": "Biznes.gov.pl",
+      "service": "Hurtownia Danych CEIDG i Biznes.gov.pl",
+      "sector": "Administracja",
+      "status": "partial",
+      "disclosed": "2026-12-17",
+      "summary": "W następstwie cyberataku do osób nieuprawnionych mogły trafić powiadomienia z Hurtowni Danych. Ministerstwo opisało dane zawarte w zaszyfrowanym tokenie i zawiadomiło użytkowników, których sprawa mogła dotyczyć.",
+      "unknown": "Nie ustalono, czy i w ilu przypadkach odczytano zaszyfrowane pola. Około 5 tys. osób to szacunek zakresu potencjalnego, a nie liczba osób z potwierdzonym naruszeniem.",
+      "sources": [
+        {
+          "publisher": "CyberDefence24",
+          "title": "Zawiadomienie administratora Hurtowni Danych w relacji CyberDefence24",
+          "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wyciekly-dane-z-rzadowego-systemu-danebiznesgovpl",
+          "published": "2026-12-17"
+        },
+        {
+          "publisher": "Ministerstwo Rozwoju i Technologii",
+          "title": "Komunikat ws. portalu Biznes.gov.pl",
+          "url": "https://www.gov.pl/web/rozwoj-technologia/komunikat-ws-portalu-biznesgovpl2",
+          "published": "2026-12-18"
+        },
+        {
+          "publisher": "Ministerstwo Rozwoju i Technologii",
+          "title": "Komunikat ws. portalu Biznes.gov.pl - Ministerstwo Rozwoju i Technologii - Portal Gov.pl",
+          "url": "https://www.gov.pl/web/rozwoj-technologia/komunikat-ws-portalu-biznesgovpl",
+          "published": "2026-12-11"
+        },
+        {
+          "publisher": "Ministerstwo Rozwoju i Technologii",
+          "title": "Przywracamy działanie portalu Biznes.gov.pl - Ministerstwo Rozwoju i Technologii - Portal Gov.pl",
+          "url": "https://www.gov.pl/web/rozwoj-technologia/przywracamy-dzialanie-portalu-biznesgovpl",
+          "published": "2026-12-12"
+        },
+        {
+          "publisher": "CyberDefence24",
+          "title": "Komunikat MRiT o możliwym pozyskaniu danych",
+          "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberatak-na-danebiznesgovpl-mogly-wyciec-dane-5-tys-osob",
+          "published": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "fakturownia-2026",
+      "organization": "Fakturownia",
+      "service": "Fakturownia",
+      "sector": "Technologia",
+      "status": "confirmed",
+      "disclosed": "2026-10-01",
+      "summary": "Fakturownia poinformowała, że osoba nieuprawniona skopiowała dużą część bazy danych systemu do faktur. Zakres różni się zależnie od konta, kategorii danych i daty rekordu.",
+      "unknown": "Komunikat nie podaje liczby osób; liczby rekordów są w panelu dla właścicieli kont, a granice dat mogą się różnić o kilkanaście dni. Według firmy dane nie zostały dotąd upublicznione, ale to stan na dzień aktualizacji. Dzień na osi to data zweryfikowanej aktualizacji nr 1, nie dzień wykrycia; wcześniejszego komunikatu nie sprawdziliśmy.",
+      "sources": [
+        {
+          "publisher": "Fakturownia",
+          "title": "Incydent bezpieczeństwa w Fakturowni: oficjalny komunikat, aktualizacja nr 1",
+          "url": "https://fakturownia.pl/incydent",
+          "published": "2026-10-01"
+        }
+      ]
+    },
+    {
+      "id": "dreryk-erejestracja-2026",
+      "organization": "drEryk (system gabinetowy, moduł eRejestracji)",
+      "service": "drEryk – eRejestracja",
+      "sector": "Zdrowie",
+      "status": "partial",
+      "disclosed": "2026-11-25",
+      "summary": "Dostawca oprogramowania gabinetowego potwierdził nieuprawniony dostęp do jednego serwera z modułem eRejestracji. Dane mogą obejmować numery PESEL pacjentów oraz dane identyfikacyjne placówek; usługę wyłączono.",
+      "unknown": "Czy dane zostały skopiowane lub opublikowane; liczba pacjentów; ostateczna lista placówek (liczba wstępna).",
+      "sources": [
+        {
+          "publisher": "drEryk",
+          "title": "INFORMACJA DOT. BEZPIECZEŃSTWA 25.11.2026",
+          "url": "https://dreryk.pl/2026/11/25/informacja-dot-bezpieczenstwa/",
+          "published": "2026-11-25"
+        },
+        {
+          "publisher": "drEryk",
+          "title": "INFORMACJA DOT. BEZPIECZEŃSTWA 26.11.2026",
+          "url": "https://dreryk.pl/2026/11/26/informacja-dot-bezpieczenstwa-26-11-2026/",
+          "published": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "healthicate-centermed-rozmowy-2026",
+      "organization": "Healthicate (dostawca rejestracji telefonicznej AI; placówki m.in. CenterMed, Uni-Med)",
+      "service": "Healthicate – rejestracja telefoniczna AI",
+      "sector": "Zdrowie",
+      "status": "confirmed",
+      "disclosed": "2026-11-27",
+      "summary": "Dostawca systemu automatycznej obsługi telefonicznej pacjentów wykrył nieuprawniony dostęp do części infrastruktury. Osoba trzecia miała wgląd w tekstowe zapisy rozmów z pacjentami; kopiowania nie wykluczono.",
+      "unknown": "Potwierdzony jest wgląd osoby nieuprawnionej w tekstowe zapisy rozmów i naruszenie poufności (komunikat placówki). Nie potwierdzono skopiowania ani upublicznienia. Zakres danych różni się między pacjentami (imię, nazwisko i PESEL tylko u części). Nieznane: liczba placówek i pacjentów; czy sprawa Healthicate i Aurero Intelligence to jedno zdarzenie (źródło s2 mówi o niepotwierdzonym związku). Media opisują „nagrania”, komunikat placówki mówi o zapisach tekstowych. Data s1 pochodzi z metadanych strony i z s2 (placówka poinformowała pacjentów 27.11).",
+      "sources": [
+        {
+          "publisher": "Uni-Med Centrum Medyczno-Stomatologiczne",
+          "title": "Informacje o naruszeniu danych osobowych przez Healthicate",
+          "url": "https://uni-med.pl/informacje-o-naruszeniu-danych-healthicare/",
+          "published": "2026-11-27"
+        },
+        {
+          "publisher": "Nosal Partners",
+          "title": "Możliwy wyciek z rejestratorki AI. Co musi zrobić placówka",
+          "url": "https://nosalpartners.pl/blog/wyciek-rejestratorka-ai-co-musi-zrobic-placowka/",
+          "published": "2026-12-01"
+        },
+        {
+          "publisher": "ProLekarz.pl",
+          "title": "Wyciek danych medycznych – Proassist, CenterMed i Mednote",
+          "url": "https://prolekarz.pl/wyciek-danych-medycznych-proassist-centermed-mednote/",
+          "published": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "deichmann-obuwie-klienci-2026",
+      "organization": "Deichmann-Obuwie sp. z o.o.",
+      "service": "Deichmann – systemy klientów",
+      "sector": "Handel",
+      "status": "confirmed",
+      "disclosed": "2026-11-25",
+      "summary": "Spółka poinformowała, że osoby nieuprawnione uzyskały dostęp do danych klientów sklepu internetowego, w tym kontaktowych, adresowych i faktur. Hasła i dane płatnicze według firmy nie były objęte.",
+      "unknown": "Liczba klientów i podział na kraje; mechanizm włamania. NASK: incydent obsługiwany w niemieckiej centrali, CERT Polska nie dostał zgłoszenia od firmy. Treść komunikatu firmy cytowana przez media; samej strony firmy nie otwarto.",
+      "sources": [
+        {
+          "publisher": "Bankier.pl / PAP",
+          "title": "Wyciek danych klientów Deichmann. Firma ostrzega przed oszustami",
+          "url": "https://www.bankier.pl/wiadomosc/Wyciek-danych-klientow-Deichmann-Firma-ostrzega-przed-oszustami-9235020.html",
+          "published": "2026-11-25"
+        },
+        {
+          "publisher": "Polskie Radio 24 / PAP",
+          "title": "Wyciek danych z systemów Deichmann dotyczy również polskich klientów",
+          "url": "https://polskieradio24.pl/polska/wyciek-danych-z-systemow-deichmann-dotyczy-rowniez-polskich-klientow-nowe-informacje",
+          "published": "2026-12-03"
+        },
+        {
+          "publisher": "Radio ZET / PAP",
+          "title": "Wyciekły dane klientów popularnego sklepu obuwniczego. Jest komunikat",
+          "url": "https://wiadomosci.radiozet.pl/biznes/wyciekly-dane-klientow-popularnego-sklepu-obuwniczego-jest-komunikat",
+          "published": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "id": "felg-dent-pacjenci-2026",
+      "organization": "FELG Software sp. z o.o. (FELG Dent)",
+      "service": "FELG Dent",
+      "sector": "Zdrowie",
+      "status": "confirmed",
+      "disclosed": "2026-10-01",
+      "summary": "Dostawca oprogramowania dla gabinetów stomatologicznych poinformował klientów o włamaniu, w którym haker uzyskał dostęp do danych pacjentów, i o żądaniu okupu. Zawiadomiono prokuraturę i UODO; później firma wskazała objęte placówki.",
+      "unknown": "Faktyczna liczba pacjentów i placówek; dokładny zakres pól (poza deklaracjami mediów); tożsamość sprawcy (firma i media podają rozbieżne informacje o grupie „fingerprint”). Źródło s2 podaje 29.09 jako wykrycie wg firmy, inne źródła 28.09.",
+      "sources": [
+        {
+          "publisher": "FELG Software",
+          "title": "Incydent FELG (status)",
+          "url": "https://status.felg.cloud/incydent?lang=en",
+          "published": "2026-10-01"
+        },
+        {
+          "publisher": "Alert Medyczny",
+          "title": "Cyberatak na FELG Dent. Incydent może dotyczyć około 2 mln rekordów pacjentów",
+          "url": "https://alertmedyczny.pl/cyberatak-na-felg-dent-incydent-moze-dotyczyc-okolo-2-mln-rekordow-pacjentow/",
+          "published": "2026-10-02"
+        }
+      ]
+    },
+    {
+      "id": "proassist-certyfikaty-2026",
+      "organization": "Proassist (system dla placówek medycznych)",
+      "service": "Proassist",
+      "sector": "Zdrowie",
+      "status": "confirmed",
+      "disclosed": "2026-11-30",
+      "summary": "Dostawca systemu gabinetowego poinformował klientów o naruszeniu obejmującym dane użytkowników, certyfikaty P1 i ZUS oraz dane dostępowe do eWUŚ. Według komunikatu dane pacjentów nie wyciekły.",
+      "unknown": "Liczba użytkowników i placówek; przyczyna. Źródło jest wtórne (cytuje komunikat firmy z 27.11 za wpisem Sekuraka); komunikatu firmy nie otwarto, stąd disclosed = data artykułu.",
+      "sources": [
+        {
+          "publisher": "ProLekarz.pl",
+          "title": "Wyciek danych medycznych – Proassist, CenterMed i Mednote",
+          "url": "https://prolekarz.pl/wyciek-danych-medycznych-proassist-centermed-mednote/",
+          "published": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "tauron-sprzedaz-2026",
+      "organization": "TAURON Sprzedaż i TAURON Sprzedaż GZE",
+      "service": "TAURON Sprzedaż",
+      "sector": "Energetyka",
+      "status": "partial",
+      "disclosed": "2026-12-17",
+      "summary": "Spółki poinformowały o możliwym nieuprawnionym pozyskaniu danych osobowych znacznej bazy klientów. Zalecono zastrzeżenie PESEL, ograniczono część serwisów obsługi klienta.",
+      "unknown": "Zakres pól, liczba klientów, przyczyna i czy dane zostały pobrane. Wzmianka o PESEL to zalecenie ostrożnościowe, nie potwierdzenie ujawnienia.",
+      "sources": [
+        {
+          "publisher": "TAURON Polska Energia",
+          "title": "Informacja dotycząca incydentu bezpieczeństwa danych w TAURON Sprzedaż i TAURON Sprzedaż GZE",
+          "url": "https://media.tauron.pl/pr/881766/informacja-dotyczaca-incydentu-bezpieczenstwa-danych-w-tauron-sprzedaz-i-tauron-sprzedaz-gze",
+          "published": "2026-12-17"
+        },
+        {
+          "publisher": "TVP Info",
+          "title": "Hakerzy zaatakowali Tauron. Firm ostrzega, że mogło dojść do wycieku danych",
+          "url": "https://www.tvp.info/97092117/hakerzy-zaatakowali-tauron-firm-ostrzega-ze-moglo-dojsc-do-wycieku-danych",
+          "published": "2026-12-17"
+        },
+        {
+          "publisher": "CyberDefence24",
+          "title": "TAURON informuje o możliwym wycieku danych klientów",
+          "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/tauron-wyciek-danych-klientow",
+          "published": "2026-12-17"
+        },
+        {
+          "publisher": "Bankier.pl / PAP",
+          "title": "Tauron: trwa szczegółowa analiza incydentu związanego z możliwym wyciekiem danych - Bankier.pl",
+          "url": "https://www.bankier.pl/wiadomosc/incydent-bezpieczenstwa-danych-w-tauronie-sluzby-wyjasniaja-sprawe-firma-nie-podaje-szczegolow-9242796.html",
+          "published": "2026-12-18"
+        },
+        {
+          "publisher": "CyberDefence24",
+          "title": "Wiceminister o działaniach służb przy sprawach Orlenu i Tauronu",
+          "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/sluzby-sa-w-orlenie-i-tauronie-wiceminister-cyfryzacji-nie-siejmy-paniki",
+          "published": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "comarch-bi-point-2026",
+      "organization": "Comarch (platforma BI Point)",
+      "service": "Comarch BI Point",
+      "sector": "Technologia",
+      "status": "partial",
+      "disclosed": "2026-12-17",
+      "summary": "Comarch wykrył i zatrzymał nieuprawniony dostęp do chmurowej platformy analitycznej BI Point; sprawca działał w tabelach kontrahentów, sprzedaży i zakupów. Pobrania danych nie potwierdzono, ale nie wykluczono.",
+      "unknown": "Nie ustalono, czy i jakie dane skopiowano, ilu podmiotów dotyczy zdarzenie ani jaki zakres stanowił dane osobowe. Sekurak i CyberDefence24 z 17 grudnia przytaczają powiadomienie do klientów; publikacje nie są niezależnymi potwierdzeniami zakresu.",
+      "sources": [
+        {
+          "publisher": "ITReseller",
+          "title": "Włamanie do Comarch BI Point. Mogły wyciec dane księgowe",
+          "url": "https://itreseller.pl/wlamanie-do-comarch-bi-point-mogly-wyciec-dane-ksiegowe/",
+          "published": "2026-12-18"
+        },
+        {
+          "publisher": "Sekurak",
+          "title": "Comarch informuje o incydencie / potencjalnym wycieku w swojej platformie Business Intelligence (BI Point). Incydentem dotknięte są dane finansowe / biznesowe / osobowe.",
+          "url": "https://sekurak.pl/comarch-informuje-o-incydencie-potencjalnym-wycieku-w-swojej-platformie-business-intelligence-bi-point-incydentem-dotkniete-sa-dane-finansowe-biznesowe-osobowe/",
+          "published": "2026-12-17"
+        },
+        {
+          "publisher": "CyberDefence24",
+          "title": "Incydent w Comarch BI Point. Zagrożone dane klientów",
+          "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/incydent-w-comarch-bi-point-zagrozone-dane-klientow",
+          "published": "2026-12-17"
+        },
+        {
+          "publisher": "DataLeakTracker",
+          "title": "DLT-2026-PL-000099 · Comarch — BI Point · Technologia · Polska - DataLeakTracker (beta)",
+          "url": "https://dataleaktracker.org/pl-pl/incidents/DLT-2026-PL-000099",
+          "published": "2026-12-18"
+        },
+        {
+          "publisher": "Forsal",
+          "title": "Przegląd grudniowych informacji o incydentach",
+          "url": "https://forsal.pl/kraj/aktualnosci/artykuly/11418789,cyberatak-na-orlen-alarm-w-tauronie-to-nie-wszystko.html",
+          "published": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "polregio-bilety-konta-2026",
+      "organization": "POLREGIO (serwis bilety.polregio.pl / mPOLREGIO)",
+      "service": "bilety.polregio.pl / mPOLREGIO",
+      "sector": "Transport",
+      "status": "confirmed",
+      "disclosed": null,
+      "summary": "Rządowy wykaz potwierdza wgląd i pobranie danych części kont sklepu biletowego POLREGIO, w tym adresów e-mail i skrótów haseł.",
+      "unknown": "Nie potwierdzono publikacji danych do czasu opisu rządowego. Artykuł z 17 grudnia wskazuje wcześniejsze listopadowe doniesienie. Jego dokładnego dnia nie udało się potwierdzić, dlatego sprawa pozostaje poza osią dzienną.",
+      "sources": [
+        {
+          "publisher": "Bezpieczne Dane",
+          "title": "Historia wycieków — wpis POLREGIO",
+          "url": "https://bezpiecznedane.gov.pl/historia-wyciekow",
+          "published": null
+        },
+        {
+          "publisher": "CyberDefence24",
+          "title": "Wyciek danych z POLREGIO. Możesz już sprawdzić, czy Cię dotyczy",
+          "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wyciek-danych-z-polregio-mozesz-juz-sprawdzic-czy-cie-dotyczy",
+          "published": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "utk-keb-maszynisci-2026",
+      "organization": "Urząd Transportu Kolejowego (UTK)",
+      "service": "Kolejowe e-Bezpieczeństwo (KeB)",
+      "sector": "Administracja",
+      "status": "confirmed",
+      "disclosed": "2026-12-08",
+      "summary": "Sprawca włamał się do systemów UTK i pobrał pliki z danymi użytkowników systemu Kolejowe e-Bezpieczeństwo, część poczty urzędu, listę użytkowników poczty oraz dane maszynistów z licencjami z 2016 r.",
+      "unknown": "Pełny zakres wyciągniętej korespondencji i liczba osób z KeB; analiza trwa. PESEL i numer licencji dotyczą „mogły być objęte” grupy maszynistów z 2016 r.",
+      "sources": [
+        {
+          "publisher": "Urząd Transportu Kolejowego",
+          "title": "Informacja o incydencie bezpieczeństwa w UTK",
+          "url": "https://bip.utk.gov.pl/bip/maszynisci/1301,Informacja-o-incydencie-bezpieczenstwa-w-UTK.html",
+          "published": "2026-12-08"
+        },
+        {
+          "publisher": "CyberDefence24 / PAP",
+          "title": "Cyberatak na UTK. Nowe ustalenia dotyczące bezpieczeństwa kolei",
+          "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/cyberatak-na-utk-nowe-ustalenia-dotyczace-bezpieczenstwa-kolei",
+          "published": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "vienna-life-klienci-2026",
+      "organization": "Vienna Life Towarzystwo Ubezpieczeń na Życie S.A. (Vienna Insurance Group)",
+      "service": "Vienna Life – systemy klientów",
+      "sector": "Finanse",
+      "status": "confirmed",
+      "disclosed": "2026-12-14",
+      "summary": "Po cyberataku na jeden z systemów ubezpieczyciel potwierdził ujawnienie danych osobowych części klientów, głównie z wygasłych polis. Zawiadomiono UODO i CSIRT KNF.",
+      "unknown": "Liczba osób (firma jej nie podaje); zakres może być różny dla osób i szerszy. Cyberatak potwierdzono 8 XII.",
+      "sources": [
+        {
+          "publisher": "Vienna Life",
+          "title": "Informacja dotycząca incydentu bezpieczeństwa",
+          "url": "https://viennalife.pl/incydent-bezpieczenstwa/",
+          "published": "2026-12-14"
+        },
+        {
+          "publisher": "CyberDefence24 / PAP",
+          "title": "Wyciek z Vienna Life objął dane klientów z Polski. Ubezpieczyciel komentuje",
+          "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wyciek-z-vienna-life-objal-dane-klientow-z-polski-ubezpieczyciel-komentuje",
+          "published": "2026-12-16"
+        },
+        {
+          "publisher": "Sekurak",
+          "title": "Wyciek z Vienna Life (w szczególności wyciekły numery dowodów osobistych)",
+          "url": "https://sekurak.pl/wyciek-z-vienna-life-w-szczegolnosci-wyciekly-numery-dowodow-osobistych/",
+          "published": "2026-12-16"
+        },
+        {
+          "publisher": "XYZ",
+          "title": "Cyberatak na Vienna Life. Ubezpieczyciel potwierdza wyciek danych - XYZ",
+          "url": "https://xyz.pl/dzieje-sie/cyberatak-na-vienna-life-ubezpieczyciel-potwierdza-wyciek-danych-3500",
+          "published": "2026-12-15"
+        },
+        {
+          "publisher": "Rzeczpospolita",
+          "title": "Cyberatak na Vienna Life. Ubezpieczyciel ostrzega swoich klientów - rp.pl",
+          "url": "https://www.rp.pl/dane-osobowe/art45641801-wyciek-danych-w-vienna-life-ujawniono-numery-pesel-i-dowodow-osobistych",
+          "published": "2026-12-15"
+        },
+        {
+          "publisher": "Bankier.pl / PAP",
+          "title": "Stanowisko Vienna Life o naruszeniu danych części klientów",
+          "url": "https://www.bankier.pl/wiadomosc/pilny-komunikat-znanego-ubezpieczyciela-wyciekly-numery-pesel-i-dowodow-osobistych-9241930.html",
+          "published": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "cyberfolks-s124-2026",
+      "organization": "cyber_Folks (serwer hostingowy s124)",
+      "service": "cyber_Folks – serwer s124",
+      "sector": "Technologia",
+      "status": "partial",
+      "disclosed": "2026-12-16",
+      "summary": "Napastnik uzyskał dostęp do jednego serwera hostingowego, wykorzystując lukę w oprogramowaniu klienta. Spółka stwierdziła próby kopiowania danych i przygotowanie kilku zrzutów baz, bez potwierdzenia ich wysłania.",
+      "unknown": "Liczba kont i klientów; czy dane opuściły infrastrukturę. Według firmy celem były kody do gier i oprogramowania. Komunikatu firmy nie otwarto (adres przekierował na blog); źródło cytuje komunikat z 16.12. Data zdarzenia: noc 12/13 XII.",
+      "sources": [
+        {
+          "publisher": "CyberDefence24",
+          "title": "Atak z użyciem AI na polskiego hostingodawcę. Incydent w CyberFolks",
+          "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/atak-z-uzyciem-ai-na-polskiego-hostingodawce-incydent-w-cyberfolks",
+          "published": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "pajacyk-pah-darczyncy-2026",
+      "organization": "Polska Akcja Humanitarna (serwis Pajacyk.pl)",
+      "service": "Pajacyk.pl",
+      "sector": "Inne",
+      "status": "confirmed",
+      "disclosed": "2026-12-11",
+      "summary": "Analiza PAH wykazała nieuprawniony dostęp do części danych darczyńców, którzy wpłacali przez Pajacyk.pl od lutego 2021 do 8 grudnia 2026. Organizacja wyklucza adresy zamieszkania i dane finansowe.",
+      "unknown": "Liczba darczyńców; przyczyna włamania. Źródło wtórne (cytuje komunikat PAH za Niebezpiecznikiem); komunikatu PAH bezpośrednio nie otwarto. 7.12 — data zgłoszenia incydentu do PAH przez Pajacyk, nie samego wykrycia.",
+      "sources": [
+        {
+          "publisher": "CyberDefence24",
+          "title": "Zhakowano Pajacyka. Wyciekły dane darczyńców",
+          "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/zhakowano-pajacyka-wyciekly-dane-darczyncow",
+          "published": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "orlen-cyberatak-2026",
+      "organization": "Orlen",
+      "service": "Orlen",
+      "sector": "Energetyka",
+      "status": "attack",
+      "disclosed": "2026-12-17",
+      "summary": "Cyberatak na infrastrukturę Orlenu spowodował prewencyjne wyłączenie części systemów; możliwe były zakłócenia płatności na części stacji.",
+      "unknown": "Spółka informowała o przywróceniu działania baz paliwowych 18 grudnia. Zebrane publikacje nie potwierdzają ujawnienia danych, jego zakresu ani kategorii.",
+      "sources": [
+        {
+          "publisher": "Euronews Polska",
+          "title": "Cyberatak na Orlen. „Doszło do poważnego ataku na infrastrukturę”",
+          "url": "https://pl.euronews.com/2026/12/17/cyberatak-na-orlen-doszlo-do-powaznego-ataku-na-infrastrukture",
+          "published": "2026-12-17"
+        },
+        {
+          "publisher": "Reuters",
+          "title": "Cyberattack hits Orlen gas trading, plus Czech and Lithuanian operations",
+          "url": "https://www.reuters.com/business/energy/polands-orlen-confirms-cyberattack-halts-gas-trading-exchange-2026-12-17/",
+          "published": "2026-12-17"
+        },
+        {
+          "publisher": "Polskie Radio 24",
+          "title": "Cyberatak na Grupę Orlen. Jest komunikat",
+          "url": "https://polskieradio24.pl/polska/cyberatak-na-grupe-orlen-jest-komunikat",
+          "published": "2026-12-17"
+        },
+        {
+          "publisher": "TVP Info",
+          "title": "Cyberatak na Orlen. Przywrócono działanie wszystkich baz paliwowych",
+          "url": "https://www.tvp.info/97113875/cyberatak-na-orlen-przywrocono-dzialanie-wszystkich-baz-paliwowych",
+          "published": "2026-12-18"
+        },
+        {
+          "publisher": "Puls Biznesu",
+          "title": "Orlen po cyberataku: przywrócono pracę wszystkich baz paliwowych - Puls Biznesu - pb.pl",
+          "url": "https://www.pb.pl/orlen-po-cyberataku-przywrocono-prace-wszystkich-baz-paliwowych-1272493",
+          "published": "2026-12-18"
+        },
+        {
+          "publisher": "CyberDefence24",
+          "title": "Wiceminister o działaniach służb przy sprawach Orlenu i Tauronu",
+          "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/sluzby-sa-w-orlenie-i-tauronie-wiceminister-cyfryzacji-nie-siejmy-paniki",
+          "published": "2026-12-18"
+        },
+        {
+          "publisher": "Sekurak",
+          "title": "Pierwsze informacje i aktualizacje po cyberataku na Orlen",
+          "url": "https://sekurak.pl/powazny-cyberatak-na-orlen-wystepuja-problemy-z-dostepem-do-niektorych-systemow/",
+          "published": "2026-12-17"
+        },
+        {
+          "publisher": "Bankier.pl / PAP",
+          "title": "Wznawianie wydawania paliwa w bazach wieczorem 17 grudnia",
+          "url": "https://www.bankier.pl/wiadomosc/orlen-wznowil-wydawanie-paliw-w-swoich-bazach-po-cyberataku-9242617.html",
+          "published": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "booking-weryfikacja-tozsamosci-2026",
+      "organization": "Booking.com (dostawca weryfikacji tożsamości)",
+      "service": "Booking.com – weryfikacja tożsamości",
+      "sector": "Handel",
+      "status": "unconfirmed",
+      "disclosed": "2026-12-17",
+      "summary": "Booking ostrzegł o możliwym dostępie do danych u zewnętrznego dostawcy weryfikacji tożsamości; mogły to być obrazy i dane z dokumentów. Własne systemy Bookingu według firmy nie zostały naruszone.",
+      "unknown": "Nie podano zweryfikowanej liczby osób ani nazwy dostawcy. Zawiadomienie cytowane w mediach wskazuje możliwy dostęp do danych z dokumentów i obrazów, ale nie rozstrzyga, czy skopiowano skany ani jaki był zakres w Polsce.",
+      "sources": [
+        {
+          "publisher": "Malwarebytes",
+          "title": "Booking.com data breach puts customers' passports and IDs at risk",
+          "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/booking-com-data-breach-puts-customers-passports-and-ids-at-risk",
+          "published": "2026-12-18"
+        },
+        {
+          "publisher": "BleepingComputer",
+          "title": "Booking.com warns of third-party breach exposing ID verification data",
+          "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+          "published": "2026-12-17"
+        },
+        {
+          "publisher": "TechRadar",
+          "title": "Booking.com says third-party data breach could have led to some customer details being breached, including ID details",
+          "url": "https://www.techradar.com/pro/security/booking-com-says-third-party-data-breach-could-have-led-to-some-customer-details-being-breached-including-id-details",
+          "published": "2026-12-18"
+        },
+        {
+          "publisher": "Cybernews",
+          "title": "Booking.com data breach exposes passport and ID details",
+          "url": "https://cybernews.com/security/booking-com-alerts-travelers-passport-id-breach/",
+          "published": "2026-12-19"
+        },
+        {
+          "publisher": "Travel Weekly",
+          "title": "Booking.com confirms security incident at external supplier",
+          "url": "https://travelweekly.co.uk/news/bookingcom-confirms-security-incident-at-external-supplier",
+          "published": "2026-12-18"
+        },
+        {
+          "publisher": "Help Net Security",
+          "title": "Booking.com discloses identity verification data security incident",
+          "url": "https://www.helpnetsecurity.com/2026/12/18/booking-com-identity-verification-data-breach/",
+          "published": "2026-12-18"
+        },
+        {
+          "publisher": "Tweakers",
+          "title": "Booking.com informuje o możliwym dostępie do danych u dostawcy",
+          "url": "https://tweakers.net/nieuws/255772/booking-punt-com-waarschuwt-voor-datalek-met-identiteitsbewijzen-bij-leverancier.html",
+          "published": "2026-12-17"
+        },
+        {
+          "publisher": "SC Media",
+          "title": "Incydent u dostawcy weryfikacji tożsamości Booking.com",
+          "url": "https://www.scworld.com/brief/booking-com-reports-data-breach-at-third-party-identity-verification-provider",
+          "published": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "lg-energy-solution-2026",
+      "organization": "LG Energy Solution (zakłady w Polsce)",
+      "service": "LG Energy Solution (Polska)",
+      "sector": "Inne",
+      "status": "attack",
+      "disclosed": "2026-12-07",
+      "summary": "Cyberatak wykryty 6 grudnia zatrzymał produkcję w zakładach w pięciu krajach, w tym w Polsce.",
+      "unknown": "Źródło nie wskazuje ujawnionych danych; zakres ewentualnego wycieku i związek z wcześniejszym incydentem nieznane. Źródło wtórne.",
+      "sources": [
+        {
+          "publisher": "IT Reseller",
+          "title": "Cyberatak na LG Energy Solution zatrzymuje produkcję w 5 krajach, w tym w Polsce",
+          "url": "https://itreseller.pl/cyberatak-lg-energy-solution-fabryki/",
+          "published": "2026-12-07"
+        },
+        {
+          "publisher": "BIPiK",
+          "title": "Cyberatak na LG Energy Solution. Zatrzymano produkcję we wszystkich 15 fabrykach na świecie, w tym w Polsce – BIPiK",
+          "url": "https://bipik.pl/2026/12/07/cyberatak-na-lg-energy-solution/",
+          "published": "2026-12-07"
+        },
+        {
+          "publisher": "Forsal",
+          "title": "Cyberatak zatrzymał fabryki technologicznego giganta. Produkcja pod Wrocławiem została wstrzymana - Forsal.pl",
+          "url": "https://forsal.pl/kraj/aktualnosci/artykuly/11415003%2Ccyberatak-zatrzymal-fabryki-technologicznego-giganta-produkcja-pod-wr.html",
+          "published": "2026-12-07"
+        },
+        {
+          "publisher": "Business Insider Polska",
+          "title": "Cyberatak na LG Energy Solution. Fabryki w Polsce i na świecie wstrzymane",
+          "url": "https://businessinsider.com.pl/wiadomosci/cyberatak-na-lg-energy-solution-fabryki-w-polsce-i-na-swiecie-wstrzymane/3rtzrxe",
+          "published": "2026-12-07"
+        },
+        {
+          "publisher": "Reuters",
+          "title": "South Korean battery maker LGES resumes some production after cyberattack",
+          "url": "https://www.reuters.com/world/asia-pacific/battery-maker-lg-energy-solution-suspends-plants-globally-over-cyberattack-2026-12-07/",
+          "published": "2026-12-07"
+        },
+        {
+          "publisher": "Yonhap",
+          "title": "LG Energy Solution suspends production at global plants after cyberattack",
+          "url": "https://en.yna.co.kr/view/AEN20261207004000320",
+          "published": "2026-12-07"
+        },
+        {
+          "publisher": "Associated Press",
+          "title": "LG Energy Solution o wstrzymaniu i wznawianiu pracy zakładów",
+          "url": "https://apnews.com/article/korea-lg-battery-cyberattack-hack-ec86433b2652a0286e93b670fc0fda2b",
+          "published": "2026-12-07"
+        },
+        {
+          "publisher": "The Korea Times",
+          "title": "Zakres zakłóceń produkcji LG Energy Solution, w tym w Polsce",
+          "url": "https://www.koreatimes.co.kr/business/companies/20261207/lg-energy-solution-suspends-global-production-after-cyberattack",
+          "published": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "linxo-credit-agricole-2026",
+      "organization": "Linxo (Crédit Agricole)",
+      "service": "Linxo",
+      "sector": "Finanse",
+      "status": "unconfirmed",
+      "disclosed": "2026-12-17",
+      "summary": "Francuskie media, cytując Crédit Agricole, opisują nieuprawniony dostęp do danych użytkowników Linxo. Około 400 tys. osób to potencjalny zakres, nie potwierdzona liczba poszkodowanych w Polsce.",
+      "unknown": "Ilu użytkowników z Polski dotyczy zdarzenie. Salda wymieniono w źródle, ale nie mają osobnego pola w rejestrze. Źródło wtórne.",
+      "sources": [
+        {
+          "publisher": "CyberDefence24",
+          "title": "Atak na spółkę Crédit Agricole. Wyciekły dane setek tysięcy osób",
+          "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/atak-na-spolke-credit-agricole-wyciekly-dane-setek-tysiecy-osob",
+          "published": "2026-12-17"
+        },
+        {
+          "publisher": "Le Figaro",
+          "title": "Les données de 400.000 personnes compromises après une cyberattaque ciblant Linxo, propriété du Crédit Agricole",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/les-donnees-de-400-000-personnes-compromises-apres-une-cyberattaque-ciblant-linxo-propriete-du-credit-agricole-20261216",
+          "published": "2026-12-16"
+        },
+        {
+          "publisher": "RCI",
+          "title": "Les données d'environ 400 000 personnes exposées après une cyberattaque ciblant Linxo (Crédit Agricole)",
+          "url": "https://rci.fm/deuxiles/infos/Faits-divers/Les-donnees-denviron-400-000-personnes-exposees-apres-une-cyberattaque-ciblant",
+          "published": "2026-12-17"
+        },
+        {
+          "publisher": "MoneyVox",
+          "title": "Groupe Crédit Agricole : Linxo victime d'un vol de données, 400 000 personnes « potentiellement concernées »",
+          "url": "https://www.moneyvox.fr/banque/actualites/111765/groupe-credit-agricole-linxo-victime-un-vol-de-donnees-400-000-personnes-potentiellement-concernees",
+          "published": "2026-12-17"
+        },
+        {
+          "publisher": "The Connexion",
+          "title": "Stanowisko Crédit Agricole dla AFP o incydencie we francuskim Linxo",
+          "url": "https://www.connexionfrance.com/news/credit-agricoles-linxo-app-hit-by-data-breach-affecting-up-to-400000/836737",
+          "published": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "axpo-polska-2026",
+      "organization": "Axpo Polska",
+      "service": "Axpo Polska",
+      "sector": "Energetyka",
+      "status": "attack",
+      "disclosed": "2026-12-17",
+      "summary": "Axpo Polska potwierdziło atak i zapewniło o ciągłości dostaw.",
+      "unknown": "Data ataku, zakres i ewentualny wyciek danych. Źródło wtórne.",
+      "sources": [
+        {
+          "publisher": "CyberDefence24",
+          "title": "Kolejny atak na spółkę z branży energetycznej. Axpo potwierdza incydent w Polsce",
+          "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/kolejny-atak-na-spolke-z-branzy-energetycznej-axpo-potwierdza-incydent-w-polsce",
+          "published": "2026-12-17"
+        },
+        {
+          "publisher": "Axpo Holding AG",
+          "title": "Axpo reagiert auf Cyberangriff – Infrastruktur und Stromversorgung nicht beeinträchtigt",
+          "url": "https://www.axpo.com/group/de/news-und-stories/medienmitteilungen/2026/axpo-reagiert-auf-cyberangriff---infrastruktur-und-stromversorgung.html",
+          "published": "2026-12-16"
+        },
+        {
+          "publisher": "Codext",
+          "title": "Cyberatak na Axpo Polska: firma usunęła linki do płatności z maili",
+          "url": "https://codext.pl/nowosci/axpo-polska-cyberatak-faktury-za-prad-linki-do-platnosci/",
+          "published": "2026-12-17"
+        },
+        {
+          "publisher": "Watson / Keystone-SDA",
+          "title": "Stanowisko Axpo o ataku i ciągłości dostaw",
+          "url": "https://www.watson.ch/wirtschaft/schweiz/326298761-axpo-von-cyberangriff-betroffen-stromversorgung-laeuft-normal",
+          "published": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "edenred-2026",
+      "organization": "Edenred",
+      "service": "Edenred",
+      "sector": "Finanse",
+      "status": "unconfirmed",
+      "disclosed": "2026-12-18",
+      "summary": "Po doniesieniach o incydencie płatniczym Edenred Polska potwierdził redakcji Cashless wcześniejsze zakłócenia oraz przywrócenie obsługi kart. W cytowanym stanowisku spółka nie odnotowała naruszenia danych osobowych na moment odpowiedzi.",
+      "unknown": "Nie ustalono, czy doniesienia z różnych rynków opisują to samo zdarzenie, ani czy dotyczyło danych osób w Polsce. Doniesienia o transakcjach i czasowym blokowaniu usług nie dowodzą wycieku danych kart.",
+      "sources": [
+        {
+          "publisher": "WbijamSzpile.pl",
+          "title": "Cyberataki na Edenred. Firma sprawdza, czy wyciekły dane kart płatniczych",
+          "url": "https://wbijamszpile.pl/cyberataki-na-edenred-firma-sprawdza-czy-wyciekly-dane-kart-platniczych/",
+          "published": "2026-12-18"
+        },
+        {
+          "publisher": "Cashless.pl",
+          "title": "Cashless - Cyberatak na Edenred. Firma uspokaja: nie ma potrzeby blokowania kart",
+          "url": "https://www.cashless.pl/20179-edenred-cyberatak",
+          "published": "2026-12-18"
+        },
+        {
+          "publisher": "Rzeczpospolita",
+          "title": "Edenred: cyberatak na cyfrowe karty płatnicze - rp.pl",
+          "url": "https://www.rp.pl/bezpieczenstwo/art45657341-incydent-bezpieczenstwa-w-firmie-edenred-podejrzane-transakcje-z-kart-platniczych",
+          "published": "2026-12-18"
+        },
+        {
+          "publisher": "Fake Buster",
+          "title": "Edenred: czy polskie karty są zagrożone?",
+          "url": "https://fakebuster.pl/news/edenred-czy-polskie-karty-sa-zagrozone-69bb4d2a6978",
+          "published": "2026-12-18"
+        },
+        {
+          "publisher": "DigitalNexus",
+          "title": "Doniesienie o podejrzanych transakcjach kartą Edenred",
+          "url": "https://digitalnexus.pl/finanse/edenred-po-incydencie-bezpieczenstwa-niebezpiecznik-ostrzega-posiadaczy-kart/",
+          "published": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "action-sa-2026",
+      "organization": "Action S.A.",
+      "service": "Action",
+      "sector": "Handel",
+      "status": "partial",
+      "disclosed": "2026-12-16",
+      "summary": "Spółka potwierdziła dostęp osoby nieuprawnionej do nieaktualnej bazy: ujawnione klucze API unieważniono, a dane osobowe klientów mogły być dostępne. Platformę iSerwis wyłączono z zakresu.",
+      "unknown": "Nieustalone: data incydentu, liczba osób i czy skopiowano dane osobowe. Chodzi o polskiego dystrybutora Action S.A., nie sieć dyskontów Action. Źródła cytują zawiadomienia i publikacje wtórne.",
+      "sources": [
+        {
+          "publisher": "IT Reseller",
+          "title": "ACTION ostrzega przed możliwym wyciekiem danych osobowych",
+          "url": "https://itreseller.pl/action-ostrzega-przed-mozliwym-wyciekiem-danych-osobowych/",
+          "published": "2026-12-18"
+        },
+        {
+          "publisher": "Codext",
+          "title": "Cyberatak na Action S.A. Dystrybutor sprzętu zaleca klientom zmianę hasła",
+          "url": "https://codext.pl/nowosci/action-sa-cyberatak-dane-klientow-zmiana-hasla/",
+          "published": "2026-12-17"
+        },
+        {
+          "publisher": "Bynet",
+          "title": "Wyciek danych z Action S.A. - imiona i adresy e-mail klientów dystrybutora",
+          "url": "https://bynet.pl/incydent/wyciek-danych-action-sa/",
+          "published": "2026-12-16"
+        },
+        {
+          "publisher": "CPU Serwis",
+          "title": "Cyberatak na Action S.A. Zagrożone nazwiska i e-maile klientów - CPU Serwis",
+          "url": "https://cpu-serwis.pl/cyberatak-action-dane-klientow/",
+          "published": "2026-12-16"
+        },
+        {
+          "publisher": "Telepolis",
+          "title": "Klienci Action przerażeni. Dane mogą krążyć w sieci",
+          "url": "https://www.telepolis.pl/tech/bezpieczenstwo/klienci-action-przerazeni-dane-moga-krazyc-w-sieci",
+          "published": "2026-12-16"
+        },
+        {
+          "publisher": "Forsal",
+          "title": "Przegląd grudniowych informacji o incydentach",
+          "url": "https://forsal.pl/kraj/aktualnosci/artykuly/11418789,cyberatak-na-orlen-alarm-w-tauronie-to-nie-wszystko.html",
+          "published": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "smartspot-sklep-2026",
+      "organization": "smartSPOT",
+      "service": "Sklep internetowy smartSPOT",
+      "sector": "Handel",
+      "status": "confirmed",
+      "disclosed": "2026-12-01",
+      "summary": "Operator sklepu poinformował o naruszeniu danych klientów. W późniejszej wypowiedzi dla PAP potwierdził skopiowanie danych. W początkowym zawiadomieniu wskazał również możliwe ujawnienie danych kart użytych w określonym okresie.",
+      "unknown": "Dane karty stanowią oddzielny zakres od danych konta. Nie przeliczamy liczby kont i plików na liczbę osób.",
+      "sources": [
+        {
+          "publisher": "Sekurak",
+          "title": "Zawiadomienie smartSPOT o możliwym ujawnieniu danych kart",
+          "url": "https://sekurak.pl/mamy-kolejny-wyciek-danych-kart-platniczych-w-polsce-numer-data-waznosci-i-kod-cvv-incydent-w-smartspot/",
+          "published": "2026-12-01"
+        },
+        {
+          "publisher": "PAP / NCzas",
+          "title": "SmartSPOT potwierdza skopiowanie danych klientów",
+          "url": "https://nczas.info/2026/12/12/wyciek-danych-smartspot/",
+          "published": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "nizp-pzh-infrastruktura-2026",
+      "organization": "Narodowy Instytut Zdrowia Publicznego PZH",
+      "service": "Infrastruktura Instytutu",
+      "sector": "Zdrowie",
+      "status": "unconfirmed",
+      "disclosed": "2026-12-04",
+      "summary": "Instytut poinformował o incydencie dotyczącym infrastruktury i zabezpieczeniu systemów. Zawiadomił odpowiednie organy.",
+      "unknown": "Komunikat nie określa, które dane były dostępne dla osób nieuprawnionych ani czy je skopiowano.",
+      "sources": [
+        {
+          "publisher": "NIZP PZH–PIB",
+          "title": "Komunikat w sprawie incydentu cyberbezpieczeństwa",
+          "url": "https://www.pzh.gov.pl/komunikat-w-sprawie-incydentu-cyberbezpieczenstwa/",
+          "published": "2026-12-04"
+        },
+        {
+          "publisher": "Sekurak",
+          "title": "Przegląd polskich incydentów z ostatnich dni",
+          "url": "https://sekurak.pl/przeglad-polskich-wyciekow-incydentow-bezpieczenstwa-z-ostatnich-10-dni-ponownie-nie-jest-dobrze/",
+          "published": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "iparts-ucando-2026",
+      "organization": "iParts.pl",
+      "service": "iParts.pl i Ucando",
+      "sector": "Handel",
+      "status": "confirmed",
+      "disclosed": "2026-12-10",
+      "summary": "Powiadomienie sklepu opisane przez CyberDefence24 wskazuje nieuprawniony dostęp do systemów iParts.pl i Ucando oraz naruszenie danych z archiwalnej bazy.",
+      "unknown": "Nieznana liczba klientów i zakres ewentualnego kopiowania. CyberDefence24 przytacza wcześniejsze doniesienie z 9 grudnia; dzień na osi pochodzi z pierwszego materiału dostępnego bezpośrednio w tym przeglądzie.",
+      "sources": [
+        {
+          "publisher": "Sekurak",
+          "title": "Przegląd polskich incydentów z ostatnich dni",
+          "url": "https://sekurak.pl/przeglad-polskich-wyciekow-incydentow-bezpieczenstwa-z-ostatnich-10-dni-ponownie-nie-jest-dobrze/",
+          "published": "2026-12-10"
+        },
+        {
+          "publisher": "CyberDefence24",
+          "title": "iParts informuje o naruszeniu danych archiwalnych",
+          "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/dane-sklepu-motoryzacyjnego-zagrozone-iparts-informuje-o-cyberataku",
+          "published": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "jysk-b2b-2026",
+      "organization": "JYSK",
+      "service": "Sklep JYSK B2B",
+      "sector": "Handel",
+      "status": "confirmed",
+      "disclosed": "2026-12-10",
+      "summary": "JYSK podał PAP, że nieuprawnione osoby pobrały dane klientów biznesowych sklepu, w tym dane kontaktowe i informacje z faktur.",
+      "unknown": "JYSK podał 30 tys. klientów biznesowych, bez osobnej liczby osób fizycznych. Według spółki zdarzenie nie objęło segmentu konsumenckiego.",
+      "sources": [
+        {
+          "publisher": "Sekurak",
+          "title": "Przegląd polskich incydentów z ostatnich dni",
+          "url": "https://sekurak.pl/przeglad-polskich-wyciekow-incydentow-bezpieczenstwa-z-ostatnich-10-dni-ponownie-nie-jest-dobrze/",
+          "published": "2026-12-10"
+        },
+        {
+          "publisher": "PAP / Bankier.pl",
+          "title": "JYSK potwierdza pobranie danych klientów biznesowych",
+          "url": "https://www.bankier.pl/wiadomosc/Pekao-branza-miesna-odpowiada-za-ponad-30-proc-wartosci-sprzedanej-polskiej-produkcji-zywnosci-9241445.html",
+          "published": "2026-12-13"
+        },
+        {
+          "publisher": "TVP World",
+          "title": "Incydent w sklepie JYSK B2B według PAP",
+          "url": "https://tvpworld.com/97021958/poland-30000-clients-affected-in-cyberattack-on-home-goods-retail-chain-jysk",
+          "published": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "stuart-amrest-dostawy-2026",
+      "organization": "Stuart Polska / AmRest",
+      "service": "Dostawy KFC i Pizza Hut obsługiwane przez Stuart",
+      "sector": "Handel",
+      "status": "confirmed",
+      "disclosed": "2026-12-11",
+      "summary": "AmRest powiadomił klientów o skopiowaniu danych z systemu dostawcy Stuart. Komunikat dotyczy dostaw zamawianych w Polsce w sieciach KFC i Pizza Hut.",
+      "unknown": "Nie opublikowano liczby poszkodowanych ani pełnego wykazu pól. Komunikat odnosi się do danych z zamówień, a nie do wszystkich klientów obu sieci.",
+      "sources": [
+        {
+          "publisher": "Sekurak",
+          "title": "Zawiadomienie AmRest dla klientów KFC i Pizza Hut",
+          "url": "https://sekurak.pl/wyciek-danych-z-kfc-pizza-hut/",
+          "published": "2026-12-11"
+        },
+        {
+          "publisher": "Punkt Weryfikacji",
+          "title": "Ustalenia Stuart i powiadomienie AmRest",
+          "url": "https://fakebuster.pl/news/wyciek-danych-klientow-kfc-i-pizza-hut-co-potwierdzil-stuart-121216140011",
+          "published": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "pll-lot-reklamacje-2026",
+      "organization": "PLL LOT",
+      "service": "System reklamacyjny PLL LOT",
+      "sector": "Transport",
+      "status": "partial",
+      "disclosed": "2026-12-12",
+      "summary": "Polska Grupa Lotnicza powiedziała PAP, że osoby nieuprawnione pobrały część danych w incydencie u dostawcy systemu reklamacji.",
+      "unknown": "PGL nie sprecyzowała zakresu pobranych danych, liczby osób ani pól osobowych.",
+      "sources": [
+        {
+          "publisher": "Wirtualna Polska / PAP",
+          "title": "PGL informuje o pobraniu części danych z systemu reklamacji",
+          "url": "https://wiadomosci.wp.pl/cyberatak-na-systemy-reklamacyjne-pll-lot-pobrano-czesc-danych-7360834051524640a",
+          "published": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "rcn-walcz-ksiegi-wieczyste-2026",
+      "organization": "Starostwo Powiatowe w Wałczu",
+      "service": "Rejestr Cen Nieruchomości",
+      "sector": "Administracja",
+      "status": "confirmed",
+      "disclosed": "2026-12-14",
+      "summary": "Starosta Wałecki poinformował o nieuprawnionej dostępności numerów ksiąg wieczystych w danych Rejestru Cen Nieruchomości dla części transakcji.",
+      "unknown": "Nieznana liczba osób i zakres ewentualnego późniejszego kopiowania. Informacje o innych powiatach wymagają ustalenia relacji do tego samego zdarzenia.",
+      "sources": [
+        {
+          "publisher": "Starostwo Powiatowe w Wałczu",
+          "title": "Komunikat o naruszeniu ochrony danych w RCN",
+          "url": "https://bip.powiatwalecki.pl/artykul/komunikat-w-sprawie-naruszenia-ochrony-danych-osobowych",
+          "published": "2026-12-14"
+        },
+        {
+          "publisher": "CyberDefence24",
+          "title": "Numery ksiąg wieczystych w Rejestrze Cen Nieruchomości",
+          "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/numery-ksiag-wieczystych-w-rejestrze-cen-nieruchomosci-naruszenie-ochrony-danych",
+          "published": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "douglas-dane-klientow-2026",
+      "organization": "Douglas",
+      "service": "System obsługi danych klientów Douglas",
+      "sector": "Handel",
+      "status": "confirmed",
+      "disclosed": "2026-12-13",
+      "summary": "Biuro prasowe potwierdziło nieuprawniony dostęp do danych klientów w kilku krajach, w tym w Polsce. W części przypadków zdarzenie objęło skróty haseł.",
+      "unknown": "Brak liczby osób w Polsce, pełnej listy pól kontaktowych i potwierdzenia publicznej publikacji danych.",
+      "sources": [
+        {
+          "publisher": "Niebezpiecznik (archiwalna kopia publicznego wpisu)",
+          "title": "Pierwsza zweryfikowana wzmianka o zawiadomieniu Douglas",
+          "url": "https://www.teapawt.net/niebezpiecznik/status/2132096356269383873",
+          "published": "2026-12-13"
+        },
+        {
+          "publisher": "Polskie Radio 24 / PAP",
+          "title": "Douglas potwierdza naruszenie danych klientów, także z Polski",
+          "url": "https://polskieradio24.pl/polska/wyciek-danych-klientow-perfumerii-douglas-firma-wydala-pilny-komunikat",
+          "published": "2026-12-15"
+        },
+        {
+          "publisher": "Bezprawnik",
+          "title": "Douglas o naruszeniu obejmującym klientów z Polski",
+          "url": "https://bezprawnik.pl/douglas-wyciek-danych/",
+          "published": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "pepper-konta-2026",
+      "organization": "Pepper.pl",
+      "service": "Pepper.pl · konta społeczności",
+      "sector": "Technologia",
+      "status": "partial",
+      "disclosed": "2026-12-18",
+      "summary": "Operator zawiadomił o nieuprawnionym dostępie do części systemów i możliwym skopiowaniu danych z bazy użytkowników.",
+      "unknown": "Nieznana liczba kont. Relacje redakcyjne opisują kopiowanie z różnym stopniem pewności, a przytoczone zawiadomienie operatora wskazuje możliwość.",
+      "sources": [
+        {
+          "publisher": "Sekurak",
+          "title": "Zawiadomienie operatora Pepper.pl o incydencie",
+          "url": "https://sekurak.pl/wlamanie-do-pepper-pl-wyciekly-hasla-w-formie-hashy/",
+          "published": "2026-12-18"
+        },
+        {
+          "publisher": "Instalki.pl",
+          "title": "Relacja z zawiadomienia wysłanego użytkownikom Pepper.pl",
+          "url": "https://www.instalki.pl/news/bezpieczenstwo/polujesz-na-promocje-w-internecie-lepiej-szybko-zmien-haslo/",
+          "published": "2026-12-19"
+        },
+        {
+          "publisher": "CyberDefence24",
+          "title": "Incydent danych w Pepper.pl",
+          "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wyciek-danych-z-pepperpl",
+          "published": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "faktura-pl-dokumenty-2026",
+      "organization": "Faktura.pl",
+      "service": "Faktura.pl · dokumenty klientów",
+      "sector": "Finanse",
+      "status": "confirmed",
+      "disclosed": "2026-12-19",
+      "summary": "Operator Faktura.pl, cytowany przez Sekurak, potwierdził nieuprawnione pobranie części dokumentów. Większość pobranych plików pochodziła z lat 2008–2022.",
+      "unknown": "Nie ustalono zakresu danych osobowych w pobranych dokumentach. Operator wyłączył z zakresu faktury z 2026 r., hasła, dane kart i certyfikaty KSeF. Jest to osobna sprawa od incydentu Fakturowni.",
+      "sources": [
+        {
+          "publisher": "Sekurak",
+          "title": "Faktura.pl informuje o pobraniu części dokumentów",
+          "url": "https://sekurak.pl/duzy-wyciek-danych-finansowych-ksiegowych-z-faktura-pl-dane-z-kilkunastu-lat/",
+          "published": "2026-12-19"
+        },
+        {
+          "publisher": "CyberDefence24",
+          "title": "Poważny wyciek danych z Faktura.pl",
+          "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/powazny-wyciek-danych-z-fakturapl-pobrano-dokumenty-firm-z-kilkunastu-lat",
+          "published": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "impel-infrastruktura-2026",
+      "organization": "Grupa Impel",
+      "service": "Infrastruktura IT Grupy Impel",
+      "sector": "Inne",
+      "status": "attack",
+      "disclosed": "2026-12-10",
+      "summary": "Grupa Impel potwierdziła nieuprawniony dostęp do infrastruktury pomiędzy 30 listopada i 2 grudnia.",
+      "unknown": "Oświadczenie nie potwierdza wglądu w dane osobowe klientów ani ich skopiowania.",
+      "sources": [
+        {
+          "publisher": "Grupa Impel",
+          "title": "Oświadczenie dotyczące incydentu cyberbezpieczeństwa",
+          "url": "https://impel.pl/aktualnosci/oswiadczenie-dotyczace-incydentu-cyberbezpieczenstwa/",
+          "published": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "certum-uslugi-zaufania-2026",
+      "organization": "Asseco Data Systems",
+      "service": "Certum",
+      "sector": "Technologia",
+      "status": "attack",
+      "disclosed": "2026-12-10",
+      "summary": "Certum poinformowało o działaniach ochronnych i zakłóceniach usług. Asseco potwierdziło atak na część systemów usług zaufania.",
+      "unknown": "Brak publicznego potwierdzenia, które pola danych osobowych zostałyby objęte incydentem. Na podstawie samego komunikatu nie można ustalić skutków dla konkretnego certyfikatu.",
+      "sources": [
+        {
+          "publisher": "Certum",
+          "title": "Komunikaty o dostępności usług z 10 i 15 grudnia",
+          "url": "https://pomoc.certum.pl/pl/ogloszenia-techniczne/",
+          "published": "2026-12-10"
+        },
+        {
+          "publisher": "Sekurak",
+          "title": "Odpowiedź Asseco o ataku na usługi Certum",
+          "url": "https://sekurak.pl/cyberatak-na-certum-zapewniajacej-m-in-uslugi-potwierdzajacej-tozsamosc-w-internecie/",
+          "published": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "paymove-platnicy-2026",
+      "organization": "Paymove Sp. z o.o.",
+      "service": "Platforma płatności parkingowych Paymove",
+      "sector": "Finanse",
+      "status": "confirmed",
+      "disclosed": "2026-12-18",
+      "summary": "Urząd Miejski w Chojnicach poinformował o pobraniu danych transakcji parkingowych z infrastruktury zewnętrznego operatora Paymove. Według komunikatu nienaruszone pozostały dane kart i systemy urzędu.",
+      "unknown": "Komunikat gminy podaje m.in. numer rejestracyjny, kwotę i lokalizację parkingu. Nie podaje liczby osób ani pełnej skali u innych partnerów. 11 grudnia to data incydentu wskazana w komunikacie, nie data publikacji stanowiska gminy.",
+      "sources": [
+        {
+          "publisher": "Urząd Miejski w Chojnicach",
+          "title": "Informacja dla kierowców korzystających z płatności online za parkowanie",
+          "url": "https://miastochojnice.pl/informacja-dla-kierowcow-korzystajacych-z-platnosci-online-za-parkowanie/",
+          "published": "2026-12-18"
+        }
+      ]
+    }
+  ]
+}
