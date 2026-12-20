@@ -1,5 +1,5 @@
 {
-  "release": "c89aefc277f80af08b1c60df7b7069d864d14426",
+  "release": "d63d4c596d00e4b26f5692e25c4974542a947de7",
   "incidents": [
     {
       "id": "biznes-gov-pl-2026",
@@ -68,9 +68,15 @@
       "sector": "Zdrowie",
       "status": "partial",
       "disclosed": "2026-11-25",
-      "summary": "Dostawca oprogramowania gabinetowego potwierdził nieuprawniony dostęp do jednego serwera z modułem eRejestracji. Dane mogą obejmować numery PESEL pacjentów oraz dane identyfikacyjne placówek; usługę wyłączono.",
-      "unknown": "Czy dane zostały skopiowane lub opublikowane; liczba pacjentów; ostateczna lista placówek (liczba wstępna).",
+      "summary": "drEryk potwierdził nieuprawniony dostęp do serwera eRejestracji. Według komunikatu z 30 listopada zdarzenie dotyczyło 195 podmiotów i numerów PESEL około 80 tys. pacjentów. Dostawca wykluczył dane medyczne.",
+      "unknown": "Nie ustalono, które numery PESEL odczytano ani czy dane skopiowano lub opublikowano.",
       "sources": [
+        {
+          "publisher": "drEryk",
+          "title": "Informacja o bezpieczeństwie z 30 listopada 2026 r.",
+          "url": "https://dreryk.pl/2026/11/30/informacja-dot-bezpieczenstwa-30-11-2026/",
+          "published": "2026-11-30"
+        },
         {
           "publisher": "drEryk",
           "title": "INFORMACJA DOT. BEZPIECZEŃSTWA 25.11.2026",
@@ -918,6 +924,12 @@
       "unknown": "PGL nie sprecyzowała zakresu pobranych danych, liczby osób ani pól osobowych.",
       "sources": [
         {
+          "publisher": "Polska Grupa Lotnicza",
+          "title": "Informacja o incydencie bezpieczeństwa u zewnętrznego dostawcy PLL LOT",
+          "url": "https://pgl.pl/centrum-prasowe/informacja-o-incydencie-bezpieczenstwa-u-zewnetrznego-dostawcy-pll-lot/",
+          "published": "2026-12-12"
+        },
+        {
           "publisher": "Wirtualna Polska / PAP",
           "title": "PGL informuje o pobraniu części danych z systemu reklamacji",
           "url": "https://wiadomosci.wp.pl/cyberatak-na-systemy-reklamacyjne-pll-lot-pobrano-czesc-danych-7360834051524640a",
@@ -959,6 +971,12 @@
       "summary": "Biuro prasowe potwierdziło nieuprawniony dostęp do danych klientów w kilku krajach, w tym w Polsce. W części przypadków zdarzenie objęło skróty haseł.",
       "unknown": "Brak liczby osób w Polsce, pełnej listy pól kontaktowych i potwierdzenia publicznej publikacji danych.",
       "sources": [
+        {
+          "publisher": "Douglas",
+          "title": "Informacja o naruszeniu bezpieczeństwa danych klientów",
+          "url": "https://www.douglas.pl/pl/cp/komunikatbezpieczenstwo/komunikatbezpieczenstwo",
+          "published": null
+        },
         {
           "publisher": "Niebezpiecznik (archiwalna kopia publicznego wpisu)",
           "title": "Pierwsza zweryfikowana wzmianka o zawiadomieniu Douglas",
@@ -1294,6 +1312,72 @@
           "title": "Perfectblue.pl – fragment zawiadomienia o oprogramowaniu na serwerze sklepu",
           "url": "https://pl.linkedin.com/posts/michal-sajdak_ciekawy-incydent-w-sklepie-perfectblue-pl-activity-7539955726954405888-Anin",
           "published": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "greenway-konta-ladowanie-2026",
+      "organization": "GreenWay",
+      "service": "Konta i płatne sesje ładowania GreenWay",
+      "sector": "Energetyka",
+      "status": "attack",
+      "disclosed": "2026-12-12",
+      "summary": "W zawiadomieniu przytoczonym przez Michała Sajdaka GreenWay potwierdził dostęp do części kont i obce sesje ładowania na zagranicznych stacjach partnerskich. Według relacji użyto danych logowania pozyskanych w innych incydentach. GreenWay wykluczył pobranie danych ze swoich baz w opisanym zdarzeniu.",
+      "unknown": "Nie podano liczby przejętych kont ani pełnego rozkładu poszkodowanych według krajów. Przytoczone powiadomienie opisuje przerwanie sesji 6 grudnia, bez podania pierwszego dnia incydentu.",
+      "sources": [
+        {
+          "publisher": "Michał Sajdak (Sekurak) · LinkedIn",
+          "title": "Zawiadomienie GreenWay o obcych sesjach ładowania",
+          "url": "https://pl.linkedin.com/posts/michal-sajdak_nietypowy-incydent-w-greenway-%C5%82adowanie-activity-7537444407784923136-OvoZ",
+          "published": "2026-12-12"
+        },
+        {
+          "publisher": "CyberDefence24",
+          "title": "Ładujesz elektryka na GreenWay? Cyberprzestępcy nabijają rachunek",
+          "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/ladujesz-elektryka-na-greenway-cyberprzestepcy-nabijaja-rachunek",
+          "published": "2026-12-14"
+        },
+        {
+          "publisher": "GreenWay Polska",
+          "title": "Wsparcie klientów i historia ładowania",
+          "url": "https://greenwaynetwork.com/pl/aplikacja/wsparcie/",
+          "published": null
+        }
+      ]
+    },
+    {
+      "id": "lampy-pl-yotpo-2026",
+      "organization": "Lampy.pl (Lampenwelt GmbH)",
+      "service": "Lampy.pl · obsługa opinii o zamówieniach przez Yotpo",
+      "sector": "Handel",
+      "status": "unconfirmed",
+      "disclosed": "2026-12-17",
+      "summary": "Yotpo potwierdziło nieuprawniony dostęp do danych części obsługiwanych sklepów. Borncity przytoczyło zawiadomienie Lampenwelt, a CyberScope wymienił Lampy.pl. Polski sklep potwierdza w polityce prywatności korzystanie z Yotpo przy opiniach o zakupach. Brakuje zawiadomienia określającego zakres dla klientów Lampy.pl.",
+      "unknown": "Brak zweryfikowanego komunikatu do klientów Lampy.pl o objęciu incydentem. Nie ustalono, czy i jakie dane polskich zamówień odczytano lub skopiowano ani ilu klientów mogłoby to dotyczyć.",
+      "sources": [
+        {
+          "publisher": "Yotpo",
+          "title": "Notice of Security Incident",
+          "url": "https://www.yotpo.com/blog/notice-of-security-incident/",
+          "published": "2026-12-11"
+        },
+        {
+          "publisher": "Borncity",
+          "title": "Sicherheits-News zum 16.12.2026: Lampenwelt",
+          "url": "https://borncity.com/blog/2026/12/16/sicherheits-news-zum-16-12-2026-roller-amex-etc/",
+          "published": "2026-12-16"
+        },
+        {
+          "publisher": "CyberScope.pl",
+          "title": "Cyber Czwartek #2 · wzmianka o Lampy.pl",
+          "url": "https://cyberscope.pl/2026/12/17/cyber-czwartek-2-orlen-wycieki-danych/",
+          "published": "2026-12-17"
+        },
+        {
+          "publisher": "Lampy.pl",
+          "title": "Polityka prywatności · sekcja o Yotpo",
+          "url": "https://www.lampy.pl/informacje/polityka-prywatnosci",
+          "published": null
         }
       ]
     }
