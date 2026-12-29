@@ -1,5 +1,5 @@
 {
-  "release": "f8586a42829dc74f5edfb5c1f93155e1de398f74",
+  "release": "43a10377a422132ac821c4a97b1f7fdb477bd754",
   "incidents": [
     {
       "id": "biznes-gov-pl-2026",
@@ -2878,6 +2878,12 @@
           "title": "Wykaz miejscowości z niedostępnymi stronami parafialnymi według TVP3 Katowice",
           "url": "https://katowice.tvp.pl/97223857/hakerzy-zaatakowali-strone-gliwickiej-parafii-zadaja-okupu-w-bitcoinach",
           "published": "2026-12-25"
+        },
+        {
+          "publisher": "Radio Kraków",
+          "title": "Stanowisko proboszcza z Bulowic o zakresie ataku na stronę parafii",
+          "url": "https://radiokrakow.pl/wiadomosci/malopolska/trzy-parafie-z-malopolski-ofiarami-cyberataku-czy-wierni-maja-powody-do-obaw/189371",
+          "published": "2026-12-26"
         }
       ]
     },
