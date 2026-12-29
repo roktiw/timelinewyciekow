@@ -1,5 +1,5 @@
 {
-  "release": "a57f262f950926e9d58c720fe6f8d594fde7fa0f",
+  "release": "afe8a771ee311114eebbf1dc804216fdbca257cb",
   "incidents": [
     {
       "id": "biznes-gov-pl-2026",
@@ -2434,18 +2434,24 @@
     {
       "id": "open-mercato-projekt-2026",
       "organization": "Open Mercato sp. z o.o.",
-      "service": "Publikacja oprogramowania Open Mercato",
+      "service": "Open Mercato Sandboxes i publikacja oprogramowania",
       "sector": "Technologia",
-      "status": "partial",
+      "status": "confirmed",
       "disclosed": "2026-12-26",
-      "summary": "Według SafeDep 26 grudnia w publicznych zapisach budowania oprogramowania znalazły się klucze i tokeny projektu Open Mercato. Nie ustalono, czy ktoś wykorzystał je do uzyskania danych użytkowników.",
-      "unknown": "Raport o danych dostępowych projektu nie potwierdza wycieku danych osobowych użytkowników ani naruszenia wszystkich instalacji.",
+      "summary": "Open Mercato potwierdziło odczyt listy użytkowników Sandboxes. Lista zawierała adresy e-mail i liczyła około 1300 rekordów. Sprawca uruchomił też środowiska 27 osób i w części znalazł zapisane dane dostępowe. Wcześniejszy raport SafeDep dotyczył kluczy i tokenów samego projektu.",
+      "unknown": "Firma nie podała liczby osób odpowiadającej około 1300 wpisom na liście kont. Nie wie też, które inne pliki ze środowisk tych osób ktoś mógł odczytać ani ilu użytkowników z Polski objęła sprawa.",
       "sources": [
         {
           "publisher": "SafeDep",
           "title": "Raport o ujawnieniu kluczy i tokenów projektu Open Mercato",
           "url": "https://safedep.io/blog/open-mercato-ci-secrets",
           "published": "2026-12-26"
+        },
+        {
+          "publisher": "Open Mercato",
+          "title": "Aktualizacja z 28 grudnia o dostępie do danych użytkowników Sandboxes",
+          "url": "https://www.openmercato.com/blog-posts/open-mercato-security-update-2026-12-27#update",
+          "published": "2026-12-28"
         }
       ]
     },
