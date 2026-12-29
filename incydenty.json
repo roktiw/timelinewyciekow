@@ -1,5 +1,5 @@
 {
-  "release": "79b044c7747cb659ddde3d68fc4d4744b632579f",
+  "release": "af1a8b9feda8a5d0bfb7ff35b8fe25816860f226",
   "incidents": [
     {
       "id": "biznes-gov-pl-2026",
@@ -2283,6 +2283,12 @@
           "publisher": "Urząd Miasta Krakowa",
           "title": "Aplikacja mobilna Karty Krakowskiej ponownie dostępna",
           "url": "https://krakow.pl/aktualnosci/351295,26,komunikat,aplikacja_mobilna_karty_krakowskiej_ponownie_dostepna.html",
+          "published": "2026-12-29"
+        },
+        {
+          "publisher": "Urząd Miasta Krakowa",
+          "title": "Ograniczenia w funkcjonowaniu aplikacji mKraków – jak opłacić parkowanie?",
+          "url": "https://krakow.pl/aktualnosci/351196,1912,komunikat,ograniczenia_w_funkcjonowaniu_aplikacji_mkrakow___jak_oplacic_parkowanie_.html",
           "published": "2026-12-29"
         }
       ]
