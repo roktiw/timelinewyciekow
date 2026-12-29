@@ -1,5 +1,5 @@
 {
-  "release": "bfbbffcb3bb967e3f5c5ed3c18a2516c8933aa67",
+  "release": "bb48871cd02cbaa2dc39db3459923c05b7506cb6",
   "incidents": [
     {
       "id": "biznes-gov-pl-2026",
@@ -3148,6 +3148,36 @@
           "title": "Publiczna lista afiliacji uczestników grupy W3C",
           "url": "https://www.w3.org/groups/cg/games/participants/",
           "published": null
+        }
+      ]
+    },
+    {
+      "id": "wizz-air-konta-2026",
+      "organization": "Wizz Air",
+      "service": "Konta WIZZ w serwisie wizzair.com",
+      "sector": "Transport",
+      "status": "partial",
+      "disclosed": "2026-12-12",
+      "summary": "Wizz Air wykrył 10 grudnia nieuprawniony dostęp do adresów e-mail i skrótów haseł części kont WIZZ. Przewoźnik wykluczył ujawnienie jawnych haseł i danych kart. Zawiadomienie opisał jego odbiorca w polskiej redakcji. Linia nie podała skali w Polsce.",
+      "unknown": "Nie znamy początku ani czasu trwania dostępu. Wizz Air nie podał liczby kont w Polsce ani informacji, czy ktoś skopiował dane. Nie ustalono związku z późniejszym incydentem u dostawcy abonamentów.",
+      "sources": [
+        {
+          "publisher": "Niezalezna.pl",
+          "title": "Relacja autora o otrzymaniu zawiadomienia od Wizz Air",
+          "url": "https://niezalezna.pl/polska/dostalem-w-nocy-maila-od-wizz-air-to-nie-spam-to-wlamanie/586254",
+          "published": "2026-12-12"
+        },
+        {
+          "publisher": "dlapilota.pl",
+          "title": "Stanowisko Wizz Air w sprawie danych powiązanych z kontami klientów",
+          "url": "https://dlapilota.pl/wiadomosci/swiat/oswiadczenie-wizz-air-w-kwestii-incydentu-bezpieczenstwa-dotyczacego-kilku-kont",
+          "published": "2026-12-12"
+        },
+        {
+          "publisher": "Węgierski Instytut Cyberbezpieczeństwa",
+          "title": "Omówienie incydentu dotyczącego kont Wizz Air",
+          "url": "https://nki.gov.hu/it-biztonsag/hirek/adathalasz-tamadas-erte-a-wizz-airt-hetvegen/",
+          "published": "2026-12-14"
         }
       ]
     },
