@@ -1,5 +1,5 @@
 {
-  "release": "a70efc023247b666a5ae705c807ae018badac391",
+  "release": "b6a849407891adad490ffb3d1c6106ff459c2ef0",
   "incidents": [
     {
       "id": "biznes-gov-pl-2026",
@@ -476,12 +476,12 @@
       "sector": "Finanse",
       "status": "confirmed",
       "disclosed": "2026-12-14",
-      "summary": "Po cyberataku na jeden z systemów ubezpieczyciel potwierdził ujawnienie danych osobowych części klientów. W dotkniętym systemie przechowywano głównie dane osób z wygasłymi polisami. Zawiadomiono UODO i CSIRT KNF.",
+      "summary": "Vienna Life potwierdziło, że po cyberataku dane części klientów zostały opublikowane w internecie. W zaatakowanym systemie były głównie dane osób z wygasłymi polisami. Zakres danych zależy od osoby. Ubezpieczyciel zawiadomił UODO i CSIRT KNF.",
       "unknown": "Nie podano wiarygodnej liczby osób, okresu pochodzenia rekordów ani pełnego wykazu pól ujawnionych u poszczególnych klientów.",
       "sources": [
         {
           "publisher": "Vienna Life",
-          "title": "Informacja dotycząca incydentu bezpieczeństwa",
+          "title": "Informacja dotycząca incydentu bezpieczeństwa i odpowiedzi Vienna Life z 21 grudnia",
           "url": "https://viennalife.pl/incydent-bezpieczenstwa/",
           "published": "2026-12-14"
         },
