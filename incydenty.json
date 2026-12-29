@@ -1,5 +1,5 @@
 {
-  "release": "43df8202c93f400bb25c0264576e7f8652e16f96",
+  "release": "79b044c7747cb659ddde3d68fc4d4744b632579f",
   "incidents": [
     {
       "id": "biznes-gov-pl-2026",
@@ -2271,6 +2271,18 @@
           "publisher": "KRKnews",
           "title": "KRKnews przytacza odpowiedzi NASK i miasta o obsłudze cyberataku",
           "url": "https://krknews.pl/cyberatak-na-krakowski-magistrat-nask-potwierdza-swoje-zaangazowanie-co-z-danymi-mieszkancow/",
+          "published": "2026-12-29"
+        },
+        {
+          "publisher": "Urząd Miasta Krakowa",
+          "title": "Uwaga na fałszywe SMS-y! Oficjalne informacje tylko na miejskich stronach",
+          "url": "https://krakow.pl/aktualnosci/351277,29,komunikat,uwaga_na_falszywe_sms-y__oficjalne_informacje_tylko_na_miejskich_stronach.html",
+          "published": "2026-12-29"
+        },
+        {
+          "publisher": "Urząd Miasta Krakowa",
+          "title": "Aplikacja mobilna Karty Krakowskiej ponownie dostępna",
+          "url": "https://krakow.pl/aktualnosci/351295,26,komunikat,aplikacja_mobilna_karty_krakowskiej_ponownie_dostepna.html",
           "published": "2026-12-29"
         }
       ]
