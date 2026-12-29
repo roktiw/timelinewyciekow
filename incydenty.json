@@ -1,5 +1,5 @@
 {
-  "release": "4fb0cdce159bbd25107069dd0d218baae34e63a8",
+  "release": "a70efc023247b666a5ae705c807ae018badac391",
   "incidents": [
     {
       "id": "biznes-gov-pl-2026",
@@ -140,8 +140,8 @@
       "sector": "Zdrowie",
       "status": "confirmed",
       "disclosed": "2026-11-27",
-      "summary": "Placówki poinformowały o nieuprawnionym dostępie do tekstowych zapisów rozmów z automatyczną rejestracją. BIMED w Mszczonowie i Medical Centrum w Lublinie wskazały tego samego dostawcę, firmę Aurero Intelligence. Każda placówka opisała zakres dla swoich rozmów.",
-      "unknown": "Placówki nie potwierdziły skopiowania zapisów objętych tymi zawiadomieniami. Nie znamy łącznej liczby osób ani placówek. BIMED nazwało Aurero Intelligence dostawcą systemu Healthicate. Nie ustaliliśmy, czy wszystkie zawiadomienia dotyczą tej samej infrastruktury. Szpital w Siedlcach i Nowy Szpital w Świeciu nie podają nazwy dostawcy w swoich zawiadomieniach.",
+      "summary": "Polskie placówki potwierdziły dostęp do tekstowych zapisów rozmów z rejestracją Healthicate. Przychodnia Merkury w Dąbrowie Górniczej potwierdziła też pobranie danych. Jej zawiadomienie obejmuje 2 406 numerów telefonów i wyklucza PESEL. Przychodnie Warszawskie i Internus opisały odrębne grupy. W ich zapisach mógł się znaleźć PESEL.",
+      "unknown": "Nie znamy łącznej liczby osób ani placówek. Przychodnia Merkury potwierdziła pobranie danych z bazy i podała liczbę numerów telefonów w swoim zawiadomieniu. Nie ustaliliśmy, czy pobrano także zapisy innych placówek. Zawiadomienia z Siedlec i Świecia nie wskazują dostawcy.",
       "sources": [
         {
           "publisher": "Uni-Med Centrum Medyczno-Stomatologiczne",
@@ -178,6 +178,30 @@
           "title": "Zawiadomienie Medical Centrum o tekstowych zapisach rozmów w Rejestratorce AI",
           "url": "https://medicalcentrum.pl/informacja-o-naruszeniu-1",
           "published": "2026-11-30"
+        },
+        {
+          "publisher": "Przychodnie Warszawskie",
+          "title": "Zawiadomienie Przychodni Warszawskich na stronie Przychodni Ursynowskiej",
+          "url": "https://www.przychodniaursynowska.pl/informacja-o-naruszeniu-danych-osobowych/",
+          "published": "2026-12-01"
+        },
+        {
+          "publisher": "Przychodnie Warszawskie",
+          "title": "To samo zawiadomienie Przychodni Warszawskich na stronie Przychodni Jurajskiej",
+          "url": "https://przychodniajurajska.pl/aktualnosci/informacja-o-naruszeniu-danych-osobowych/",
+          "published": "2026-12-01"
+        },
+        {
+          "publisher": "Centrum Medyczne Internus",
+          "title": "Zawiadomienie Internus o dostępie do tekstowych zapisów rozmów",
+          "url": "https://www.internus.pl/informacja-dla-pacjentow/",
+          "published": "2026-12-01"
+        },
+        {
+          "publisher": "Przychodnia Merkury",
+          "title": "Zawiadomienie Przychodni Merkury o pobraniu danych z bazy rozmów Healthicate",
+          "url": "https://przychodniamerkury.pl/aktualnosci/informacja-o-naruszeniu-danych-osobowych",
+          "published": "2026-12-15"
         }
       ]
     },
