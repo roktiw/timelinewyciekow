@@ -1,5 +1,5 @@
 {
-  "release": "4a6aa442ced7098d01eaf372d37ca02126c67406",
+  "release": "aa8f8c949e171d916d75c4592d85f0a6c88f222f",
   "incidents": [
     {
       "id": "biznes-gov-pl-2026",
@@ -2030,6 +2030,36 @@
       ]
     },
     {
+      "id": "goout-konta-2026",
+      "organization": "GoOut",
+      "service": "GoOut.net",
+      "sector": "Handel",
+      "status": "partial",
+      "disclosed": "2026-12-28",
+      "summary": "Według GoOut 20 grudnia ktoś bez uprawnień dostał się do systemu serwisu biletowego GoOut.net. Mógł zobaczyć dane kont, w tym skróty haseł. Sekurak odnotował zawiadomienia otrzymane przez użytkowników z Polski. Nie wiadomo, czy skopiowano ich dane.",
+      "unknown": "GoOut nie podał liczby powiadomionych ani liczby kont objętych incydentem. Nie wiadomo, czy ktoś skopiował dane ani czy wśród nich były dane z dawnego GoOut Polska.",
+      "sources": [
+        {
+          "publisher": "Lupa.cz",
+          "title": "Lupa.cz opisuje zawiadomienie GoOut o możliwym dostępie do danych kont",
+          "url": "https://www.lupa.cz/aktuality/kyberutok-oznamil-take-goout-utocnici-muzou-odhadnout-hesla/",
+          "published": "2026-12-28"
+        },
+        {
+          "publisher": "ČTK",
+          "title": "GoOut potwierdza ČTK nieuprawniony dostęp do systemu w chmurze",
+          "url": "https://www.ceskenoviny.cz/zpravy/rada-firem-celi-kybernetickym-utokum-jde-treba-o-patria-finance-ci-penta-bank/2920030",
+          "published": "2026-12-28"
+        },
+        {
+          "publisher": "CyberDefence24",
+          "title": "CyberDefence24 przytacza relację Sekuraka o powiadomieniach dla użytkowników z Polski",
+          "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberatak-na-czeska-platforme-biletowa-mozliwy-wyciek-danych-polakow",
+          "published": "2026-12-29"
+        }
+      ]
+    },
+    {
       "id": "guest-sage-krakow-2026",
       "organization": "Hotel Convictus Cracovia",
       "service": "Rezerwacje hotelu Convictus Cracovia",
@@ -2151,6 +2181,12 @@
           "publisher": "GSMonline.pl",
           "title": "Cyberatak u dostawcy państwowego instytutu",
           "url": "https://gsmonline.pl/artykuly/cyberatak-u-dostawcy-panstwowego-instytutu",
+          "published": "2026-12-28"
+        },
+        {
+          "publisher": "CyberDefence24",
+          "title": "CyberDefence24 prostuje informację o wycieku danych Instytutu Łączności",
+          "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/zaszyfrowano-dane-instytut-lacznosci",
           "published": "2026-12-28"
         }
       ]
