@@ -1,5 +1,5 @@
 {
-  "release": "b6a849407891adad490ffb3d1c6106ff459c2ef0",
+  "release": "f9912f837ad6cc6cc9a6e9511b426be5fc4c84b1",
   "incidents": [
     {
       "id": "biznes-gov-pl-2026",
@@ -2320,6 +2320,12 @@
           "title": "Radio Kraków i IAR relacjonują wznowienie rejestracji urodzeń",
           "url": "https://radiokrakow.pl/wiadomosci/krakow/aplikacja-karty-krakowskiej-znow-dziala-w-magistracie-wciaz-sa-utrudnienia/189464",
           "published": "2026-12-29"
+        },
+        {
+          "publisher": "Urząd Miasta Krakowa",
+          "title": "Tymczasowe numery telefonów MOPS po cyberataku na Urząd Miasta Krakowa",
+          "url": "https://krakow.pl/aktualnosci/351232,26,komunikat,tymczasowe_numery_telefonow_mops.html",
+          "published": "2026-12-28"
         }
       ]
     },
