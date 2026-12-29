@@ -1,5 +1,5 @@
 {
-  "release": "a61d85eb729042a7ad7e3a2b4a851d1542fb8819",
+  "release": "2c9a2d4a27e216182a3375b7bbe2d318d5a2555a",
   "incidents": [
     {
       "id": "biznes-gov-pl-2026",
@@ -686,8 +686,8 @@
       "sector": "Inne",
       "status": "attack",
       "disclosed": "2026-12-07",
-      "summary": "Cyberatak wykryty 6 grudnia zatrzymał produkcję w zakładach w pięciu krajach, w tym w Polsce.",
-      "unknown": "Źródło nie wskazuje ujawnionych danych; zakres ewentualnego wycieku i związek z wcześniejszym incydentem nieznane. Źródło wtórne.",
+      "summary": "Po wykryciu ataku 6 grudnia spółka zatrzymała produkcję we wszystkich fabrykach. Zakład pod Wrocławiem wznowił pracę 7 grudnia.",
+      "unknown": "Nie ustalono, czy doniesienia o służbowych identyfikatorach obejmują pracowników polskiego zakładu ani czy uzyskano dostęp do innych danych tych osób.",
       "sources": [
         {
           "publisher": "IT Reseller",
@@ -736,6 +736,24 @@
           "title": "Zakres zakłóceń produkcji LG Energy Solution, w tym w Polsce",
           "url": "https://www.koreatimes.co.kr/business/companies/20261207/lg-energy-solution-suspends-global-production-after-cyberattack",
           "published": "2026-12-07"
+        },
+        {
+          "publisher": "Poland Insight",
+          "title": "LG Energy Solution Wrocław potwierdza wznowienie produkcji polskiego zakładu w odpowiedzi dla Poland Insight",
+          "url": "https://polandinsight.com/lg-energy-solution-polish-factory-resumes-production-after-cyberattack-75821/",
+          "published": "2026-12-07"
+        },
+        {
+          "publisher": "Manager Plus",
+          "title": "LG Energy Solution informuje Manager Plus o wznowieniu produkcji we wszystkich zakładach",
+          "url": "https://managerplus.pl/lg-energy-solution-cyberatak-wznowienie-produkcji-wszystkie-fabryki-63434",
+          "published": "2026-12-09"
+        },
+        {
+          "publisher": "IT Chosun",
+          "title": "IT Chosun opisuje zgłoszenia dotyczące identyfikatorów pracowników czterech spółek LG",
+          "url": "https://it.chosun.com/news/articleViewAmp.html?idxno=3000000003608",
+          "published": "2026-12-17"
         }
       ]
     },
