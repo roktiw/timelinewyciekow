@@ -1,5 +1,5 @@
 {
-  "release": "046964ebf8fb3ec0044118765c82fe8e11f41aea",
+  "release": "f8586a42829dc74f5edfb5c1f93155e1de398f74",
   "incidents": [
     {
       "id": "biznes-gov-pl-2026",
@@ -1888,6 +1888,12 @@
           "title": "Ostrzeżenie FlexiSpot o zmianie formularza płatności",
           "url": "https://sekurak.pl/wyciek-danych-%E2%9D%8C-kart-platniczych-ze-sklepu-flexispot-numer-data-waznosci-cvv/",
           "published": "2026-12-24"
+        },
+        {
+          "publisher": "Fuites Infos",
+          "title": "Fuites Infos pokazuje francuskie zawiadomienie FlexiSpot o stronie płatności",
+          "url": "https://fuitesinfos.fr/article/2026-12-25-flexispot",
+          "published": "2026-12-25"
         }
       ]
     },
