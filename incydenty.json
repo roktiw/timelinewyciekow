@@ -1,5 +1,5 @@
 {
-  "release": "aa8f8c949e171d916d75c4592d85f0a6c88f222f",
+  "release": "bfbbffcb3bb967e3f5c5ed3c18a2516c8933aa67",
   "incidents": [
     {
       "id": "biznes-gov-pl-2026",
@@ -2086,6 +2086,24 @@
           "title": "CyberDefence24 opisuje ostrzeżenie Murowańca o wiadomościach na WhatsAppie",
           "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wyciek-danych-ze-schroniska-murowaniec-podejrzane-wiadomosci-na-whatsapp",
           "published": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "hadm-klienci-pracownicy-2026",
+      "organization": "HADM Gramatowski",
+      "service": "Obsługa klientów i pracowników HADM",
+      "sector": "Handel",
+      "status": "unconfirmed",
+      "disclosed": "2026-12-19",
+      "summary": "HADM Gramatowski poinformowało 19 grudnia o możliwym dostępie do danych klientów i pracowników sześciu podmiotów. Komunikat wymienia numery PESEL i dane kontaktowe obu grup. U klientów możliwy zakres obejmuje też dane pojazdów, a u pracowników informacje o wynagrodzeniu i zdrowiu. HADM zgłosiło sprawę do CSIRT i poinformowało UODO.",
+      "unknown": "HADM nie podało daty zdarzenia, liczby osób ani informacji, które pola ktoś odczytał lub skopiował. Firma nadal prowadzi analizę.",
+      "sources": [
+        {
+          "publisher": "HADM Gramatowski",
+          "title": "HADM informuje klientów i pracowników o możliwym dostępie do danych",
+          "url": "https://www.hadm.pl/blog/UODO",
+          "published": "2026-12-19"
         }
       ]
     },
