@@ -1,5 +1,5 @@
 {
-  "release": "a8fa3f799ef8c3ccc6f29017600c67a68a3cf9fd",
+  "release": "a3af2afc055fd3e9e082c60d2dacf18f70c3175d",
   "incidents": [
     {
       "id": "biznes-gov-pl-2026",
@@ -2974,6 +2974,48 @@
           "title": "Daty komunikatów i zakres sprawy Volkswagen Financial Services",
           "url": "https://gsmonline.pl/artykuly/dane-klientow-volkswagen-financial-services-ujawnione-podczas-testow-bezpieczenstwa",
           "published": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "w3c-konta-2026",
+      "organization": "W3C",
+      "service": "Konta W3C",
+      "sector": "Technologia",
+      "status": "partial",
+      "disclosed": "2026-12-21",
+      "summary": "W3C potwierdziło skopiowanie katalogu ze skrótami haseł kont i zresetowało wszystkie hasła. Potwierdziło też dostęp do części wewnętrznych baz i skrzynek pocztowych. Publiczna lista W3C pokazuje udział w grupie przy polskiej afiliacji. Nie ustalono, ile kont z Polski objęło naruszenie.",
+      "unknown": "Nie znamy liczby objętych kont, ich podziału według krajów ani kompletu danych objętych drugim naruszeniem. W3C nie potwierdziło skopiowania wszystkich baz, do których uzyskano dostęp przy pierwszym zdarzeniu.",
+      "sources": [
+        {
+          "publisher": "W3C",
+          "title": "W3C potwierdza naruszenie i reset haseł",
+          "url": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/",
+          "published": "2026-12-21"
+        },
+        {
+          "publisher": "W3C",
+          "title": "Dziennik stanu W3C i informacje o drugim naruszeniu",
+          "url": "https://status.w3.org/incidents/rldclvrkyfxb",
+          "published": "2026-12-22"
+        },
+        {
+          "publisher": "W3C",
+          "title": "Oficjalne odzyskiwanie dostępu do konta W3C",
+          "url": "https://www.w3.org/account/recover/",
+          "published": null
+        },
+        {
+          "publisher": "W3C",
+          "title": "W3C wyjaśnia wymóg konta przy dołączaniu do grup",
+          "url": "https://www.w3.org/community/about/faq/",
+          "published": null
+        },
+        {
+          "publisher": "W3C",
+          "title": "Publiczna lista afiliacji uczestników grupy W3C",
+          "url": "https://www.w3.org/groups/cg/games/participants/",
+          "published": null
         }
       ]
     },
