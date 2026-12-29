@@ -1,5 +1,5 @@
 {
-  "release": "f9912f837ad6cc6cc9a6e9511b426be5fc4c84b1",
+  "release": "1d6b6c79de10854fbd50ecfe75b6b65024a97ded",
   "incidents": [
     {
       "id": "biznes-gov-pl-2026",
@@ -1010,8 +1010,8 @@
       "sector": "Zdrowie",
       "status": "unconfirmed",
       "disclosed": "2026-12-04",
-      "summary": "Instytut poinformował o incydencie dotyczącym infrastruktury i zabezpieczeniu systemów. Zawiadomił odpowiednie organy.",
-      "unknown": "Komunikat nie określa, które dane były dostępne dla osób nieuprawnionych ani czy je skopiowano.",
+      "summary": "Instytut wykrył 30 listopada incydent w swojej infrastrukturze i odłączył integracje z systemami innych instytucji. W komunikacie z 4 grudnia podał, że strony Instytutu i usługi Centrum Dietetycznego Online działały bez przerwy. Zawiadomił CBZC i Prezesa UODO. Zakres ewentualnego dostępu do danych pozostaje nieustalony.",
+      "unknown": "Nie ustalono publicznie, czy osoba nieuprawniona uzyskała dostęp do danych ani czy je skopiowała. Komunikat nie wskazuje poszczególnych integracji objętych odłączeniem.",
       "sources": [
         {
           "publisher": "NIZP PZH–PIB",
