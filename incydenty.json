@@ -1,5 +1,5 @@
 {
-  "release": "af1a8b9feda8a5d0bfb7ff35b8fe25816860f226",
+  "release": "a57f262f950926e9d58c720fe6f8d594fde7fa0f",
   "incidents": [
     {
       "id": "biznes-gov-pl-2026",
@@ -2290,6 +2290,12 @@
           "title": "Ograniczenia w funkcjonowaniu aplikacji mKraków – jak opłacić parkowanie?",
           "url": "https://krakow.pl/aktualnosci/351196,1912,komunikat,ograniczenia_w_funkcjonowaniu_aplikacji_mkrakow___jak_oplacic_parkowanie_.html",
           "published": "2026-12-29"
+        },
+        {
+          "publisher": "Radio Kraków",
+          "title": "Radio Kraków i IAR relacjonują wznowienie rejestracji urodzeń",
+          "url": "https://radiokrakow.pl/wiadomosci/krakow/aplikacja-karty-krakowskiej-znow-dziala-w-magistracie-wciaz-sa-utrudnienia/189464",
+          "published": "2026-12-29"
         }
       ]
     },
@@ -3052,6 +3058,36 @@
           "title": "Publiczna lista afiliacji uczestników grupy W3C",
           "url": "https://www.w3.org/groups/cg/games/participants/",
           "published": null
+        }
+      ]
+    },
+    {
+      "id": "zawiercie-pszok-deklaracje-2026",
+      "organization": "Zakład Gospodarki Komunalnej Sp. z o.o. w Zawierciu",
+      "service": "PSZOK w Zawierciu",
+      "sector": "Administracja",
+      "status": "partial",
+      "disclosed": "2026-12-28",
+      "summary": "Zakład Gospodarki Komunalnej stwierdził 28 grudnia włamanie do PSZOK w Zawierciu i kradzież sprzętu z niezaszyfrowanymi danymi. Zawiadomienie wskazuje możliwy zakres danych osób składających deklaracje opłat za odpady. Odczyt i skopiowanie danych pozostają nieustalone.",
+      "unknown": "ZGK nie podał liczby osób, okresu deklaracji ani daty samego włamania. Nie ustalono, czy ktoś odczytał, skopiował lub rozpowszechnił dane ze sprzętu.",
+      "sources": [
+        {
+          "publisher": "Zakład Gospodarki Komunalnej w Zawierciu",
+          "title": "Zawiadomienie ZGK o kradzieży sprzętu z danymi",
+          "url": "https://www.zgkzawiercie.pl/komunikat-o-naruszeniu-ochrony-danych-osobowych/",
+          "published": "2026-12-28"
+        },
+        {
+          "publisher": "Miasto Zawiercie",
+          "title": "Zawiadomienie ZGK opublikowane w serwisie miasta",
+          "url": "https://www.zawiercie.eu/aktualnosci/12064",
+          "published": "2026-12-29"
+        },
+        {
+          "publisher": "Tylko Śląsk",
+          "title": "Tylko Śląsk relacjonuje zawiadomienie w sprawie PSZOK w Zawierciu",
+          "url": "https://tylkoslask.pl/zawiercie-dane-mieszkancow-wyciekly-po-wlamaniu-do-pszok-28-grudnia/",
+          "published": "2026-12-29"
         }
       ]
     },
