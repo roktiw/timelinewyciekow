@@ -1,5 +1,5 @@
 {
-  "release": "c6e2a484422087a9a615d788cb6612383b750d55",
+  "release": "4186087e2a6336c58996bc92710a12fdf23a4f70",
   "incidents": [
     {
       "id": "biznes-gov-pl-2026",
@@ -1838,6 +1838,30 @@
       ]
     },
     {
+      "id": "famar-arnica-pacjenci-2026",
+      "organization": "FAMAR",
+      "service": "NZOZ Arnica w Mławie",
+      "sector": "Zdrowie",
+      "status": "partial",
+      "disclosed": "2026-12-29",
+      "summary": "Pełnomocnik FAMAR poinformował 29 grudnia, że prawdopodobnie ujawniono dane z jednego z systemów spółki. CyberDefence24 wskazał przede wszystkim placówki Arnica w Mławie. Policja ustala okoliczności zdarzenia. Spółka poinformowała o zawiadomieniu pacjentów, lekarzy i UODO.",
+      "unknown": "Policja ustala czas i okoliczności zdarzenia. Spółka nie podała nazwy systemu, liczby osób ani pełnej listy danych. Nie ustalono, które informacje medyczne można przypisać konkretnym osobom.",
+      "sources": [
+        {
+          "publisher": "CyberDefence24",
+          "title": "CyberDefence24 przytacza stanowisko FAMAR i opisuje zakres pliku pacjentów",
+          "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wyciekly-dane-kilkunastu-tysiecy-pacjentow-polskich-przychodni",
+          "published": "2026-12-29"
+        },
+        {
+          "publisher": "Fake Buster",
+          "title": "Punkt Weryfikacji wyjaśnia liczby podane w relacji o FAMAR",
+          "url": "https://fakebuster.pl/news/famar-czy-wyciek-dotyczy-13-796-pacjentow-291226090001",
+          "published": "2026-12-29"
+        }
+      ]
+    },
+    {
       "id": "flaconi-yotpo-2026",
       "organization": "Flaconi GmbH",
       "service": "Flaconi.pl · opinie o zamówieniach",
@@ -2224,6 +2248,12 @@
           "title": "KRKnews przytacza odpowiedź Tpay o płatnościach za bilety w Krakowie",
           "url": "https://krknews.pl/cyberatak-na-urzad-miasta-krakowa-czy-dane-kart-platniczych-pasazerow-mogly-wyciec-mamy-odpowiedz-operatora-platnosci/",
           "published": "2026-12-28"
+        },
+        {
+          "publisher": "KRKnews",
+          "title": "KRKnews przytacza odpowiedzi NASK i miasta o obsłudze cyberataku",
+          "url": "https://krknews.pl/cyberatak-na-krakowski-magistrat-nask-potwierdza-swoje-zaangazowanie-co-z-danymi-mieszkancow/",
+          "published": "2026-12-29"
         }
       ]
     },
