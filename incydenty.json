@@ -1,5 +1,5 @@
 {
-  "release": "bb48871cd02cbaa2dc39db3459923c05b7506cb6",
+  "release": "ad1f3791dfc0aa43a0d3c7b5d2baa0ab452ca17a",
   "incidents": [
     {
       "id": "biznes-gov-pl-2026",
@@ -1816,6 +1816,30 @@
           "title": "Zakres informacji o kontach hostingowych według powiadomienia operatora",
           "url": "https://pcformat.pl/cyberfolks-kolejny-juz-raz-padl-ofiara-cyberataku/",
           "published": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "datasport-rejestracje-2026",
+      "organization": "Datasport",
+      "service": "Zapisy na zawody Datasport i baza myDS",
+      "sector": "Inne",
+      "status": "partial",
+      "disclosed": "2026-12-28",
+      "summary": "Datasport potwierdził skopiowanie około 100 tys. zapisów na zawody i ponad miliona wpisów z bazy sportowców myDS. Dane obejmują informacje kontaktowe. Numer IBAN znalazł się w części zgłoszeń. Operator wykluczył dane kart i dane logowania. W wynikach Datasport są polscy zawodnicy, ale nie wiadomo, w jakim zakresie ich dane objął incydent.",
+      "unknown": "Datasport nie podał listy objętych zawodów, zakresu w Polsce ani liczby różnych osób w obu zbiorach łącznie. Nie ma podstaw, aby przypisać wyciek prywatnych danych osobie widocznej w publicznych wynikach.",
+      "sources": [
+        {
+          "publisher": "Datasport",
+          "title": "Zawiadomienie o skopiowaniu zapisów na zawody i wpisów myDS",
+          "url": "https://datasport.com/en/cyberangriff",
+          "published": "2026-12-28"
+        },
+        {
+          "publisher": "Datasport",
+          "title": "Publiczne wyniki St. Moritz Running Festival z polską drużyną",
+          "url": "https://datasport.com/en/race/st-moritz-running-festival-2026/leaderboard",
+          "published": null
         }
       ]
     },
