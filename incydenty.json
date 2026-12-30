@@ -1,5 +1,5 @@
 {
-  "release": "914dddcb8d29c975c5d911ed26ba15a49171a144",
+  "release": "4b976ca27bcf8f6f2fc33830480a5ee28626e435",
   "incidents": [
     {
       "id": "biznes-gov-pl-2026",
@@ -2740,6 +2740,12 @@
           "title": "CyberDefence24 prostuje informację o wycieku danych Instytutu Łączności",
           "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/zaszyfrowano-dane-instytut-lacznosci",
           "published": "2026-12-28"
+        },
+        {
+          "publisher": "Instytut Łączności – Państwowy Instytut Badawczy",
+          "title": "Oficjalny kontakt do kancelarii Instytutu Łączności",
+          "url": "https://www.il-pib.pl/kontakt/",
+          "published": null
         }
       ]
     },
@@ -4144,6 +4150,24 @@
           "title": "Tylko Śląsk relacjonuje zawiadomienie w sprawie PSZOK w Zawierciu",
           "url": "https://tylkoslask.pl/zawiercie-dane-mieszkancow-wyciekly-po-wlamaniu-do-pszok-28-grudnia/",
           "published": "2026-12-29"
+        },
+        {
+          "publisher": "Zakład Gospodarki Komunalnej w Zawierciu",
+          "title": "ZGK informuje o zakończeniu utrudnień w PSZOK",
+          "url": "https://www.zgkzawiercie.pl/15606-2/",
+          "published": "2026-12-29"
+        },
+        {
+          "publisher": "Zakład Gospodarki Komunalnej w Zawierciu",
+          "title": "Oficjalne kontakty do PSZOK i referatu opłat za odpady",
+          "url": "https://www.zgkzawiercie.pl/kontakt/",
+          "published": null
+        },
+        {
+          "publisher": "CyberDefence24",
+          "title": "Relacja CyberDefence24 z zawiadomienia ZGK o kradzieży sprzętu",
+          "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wlamanie-do-pszok-w-zawierciu-skradziono-sprzet-z-nieszyfrowanymi-danymi",
+          "published": "2026-12-30"
         }
       ]
     },
