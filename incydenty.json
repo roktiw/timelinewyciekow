@@ -1,5 +1,5 @@
 {
-  "release": "e3343f26a6198e1372c802649362770f98a1e42d",
+  "release": "1dde544110af4363735070545175c98c01f2da6f",
   "incidents": [
     {
       "id": "biznes-gov-pl-2026",
@@ -3021,6 +3021,12 @@
           "publisher": "Polska Agencja Prasowa",
           "title": "Prezydent Krakowa potwierdza wznowienie działania systemu do obsługi oświaty",
           "url": "https://powiempolsce.pl/articles/article?id=83550&slug=prezydent-krakowa-rozpoczelo-sie-przywracanie-miejskich-systemow-informatycznych-po-ataku-hakerskim",
+          "published": "2026-12-30"
+        },
+        {
+          "publisher": "KR24.pl",
+          "title": "Wstępna ocena prezydenta Krakowa po ataku na magistrat",
+          "url": "https://kr24.pl/krakow/prezydent-przekazal-nowe-informacje-po-cyberataku-czy-dane-krakowian-wyciekly/",
           "published": "2026-12-30"
         }
       ]
