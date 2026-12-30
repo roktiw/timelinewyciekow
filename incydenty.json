@@ -1,5 +1,5 @@
 {
-  "release": "aa68fcc1d4a3c9eea50aac43d9c717ae0d90d02f",
+  "release": "aeb5862ef5246b12410ea3121207d98fa5fb045e",
   "incidents": [
     {
       "id": "biznes-gov-pl-2026",
@@ -2602,6 +2602,30 @@
           "title": "Stanowisko sklepu Muziker przekazane słowackiej agencji TASR",
           "url": "https://www.teraz.sk/slovensko/obchod-muziker-sa-stal-17-decembra-ter/1017470-clanok.html",
           "published": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "nacex-przesylki-2026",
+      "organization": "NACEX",
+      "service": "Serwis zarządzania przesyłkami NACEX",
+      "sector": "Transport",
+      "status": "unconfirmed",
+      "disclosed": "2026-12-22",
+      "summary": "NACEX poinformował 22 grudnia o incydencie w serwisie do obsługi przesyłek. Mogły zostać ujawnione dane kontaktowe i numery dokumentów klientów lub współpracowników. Polska jest wśród kierunków dostaw NACEX. Przewoźnik nie podał, czy sprawa objęła przesyłki do Polski.",
+      "unknown": "Przewoźnik nie potwierdził odczytania, skopiowania ani publikacji danych. Nie podał daty zdarzenia, liczby osób, listy usług ani krajów objętych sprawą.",
+      "sources": [
+        {
+          "publisher": "NACEX",
+          "title": "NACEX ostrzega o możliwym ujawnieniu danych z serwisu przesyłek",
+          "url": "https://blog.nacex.es/2026/incidente-de-ciberseguridad-en-nacex/",
+          "published": "2026-12-22"
+        },
+        {
+          "publisher": "Sendcloud",
+          "title": "Dokumentacja Sendcloud wskazuje Polskę w strefach dostaw usług NACEX",
+          "url": "https://support.sendcloud.com/hc/es/articles/4654351756692-Condiciones-de-env%C3%ADo-de-Nacex",
+          "published": null
         }
       ]
     },
