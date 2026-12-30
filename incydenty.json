@@ -1,5 +1,5 @@
 {
-  "release": "ae3277f57b68ada03d9fb794326f8a2bcaa41dce",
+  "release": "1b154709091a2991962b4d46b6f3ea82d85e12ed",
   "incidents": [
     {
       "id": "biznes-gov-pl-2026",
@@ -1905,6 +1905,42 @@
           "publisher": "Uniwersytet Medyczny w Białymstoku",
           "title": "Regulamin uczelni wskazuje chmurową wersję Blackboard Learn Ultra",
           "url": "https://www.umb.edu.pl/photo/pliki/administracja/dzial_nowoczesnych_metod_i_technik_ksztalcenia/dd/strona_dd/cdd/ogloszenia/regulamin_uzytkowania_platformy_balckboard.pdf#page=1",
+          "published": null
+        }
+      ]
+    },
+    {
+      "id": "ca-bazaarvoice-2026",
+      "organization": "C&A",
+      "service": "Recenzje produktów i dane zamówień C&A u Bazaarvoice",
+      "sector": "Handel",
+      "status": "partial",
+      "disclosed": "2026-12-17",
+      "summary": "C&A poinformowało o skopiowaniu danych części klientów u dostawcy recenzji Bazaarvoice. W polskiej polityce prywatności C&A wskazuje tę samą usługę. Firma nie określiła, czy zostały skopiowane dane kupujących w polskim sklepie.",
+      "unknown": "Nie ustalono liczby osób, zakresu naruszenia w Polsce ani tego, czy w zbiorze opublikowanym przez sprawcę znalazły się dane klientów C&A.",
+      "sources": [
+        {
+          "publisher": "FrenchBreaches",
+          "title": "FrenchBreaches opisuje zawiadomienia C&A dotyczące danych u Bazaarvoice",
+          "url": "https://frenchbreaches.com/en/alertes/ca-cyberattack-customer-data-breach-mxrtr04vlvilqt2jdx",
+          "published": "2026-12-17"
+        },
+        {
+          "publisher": "C&A",
+          "title": "Informacja C&A o naruszeniu w polskim centrum pomocy",
+          "url": "https://www.c-and-a.com/pl/pl/shop/service/faq",
+          "published": null
+        },
+        {
+          "publisher": "C&A",
+          "title": "Polska polityka C&A wskazuje Bazaarvoice jako dostawcę recenzji produktów",
+          "url": "https://www.c-and-a.com/pl/pl/shop/service/informacje-prawne/polityka-prywatnosci",
+          "published": null
+        },
+        {
+          "publisher": "Bazaarvoice",
+          "title": "Komunikat Bazaarvoice z aktualizacją z 12 grudnia",
+          "url": "https://www.bazaarvoice.com/press/cybersecurity-incident-nov-2026",
           "published": null
         }
       ]
