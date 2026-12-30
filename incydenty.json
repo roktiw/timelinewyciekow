@@ -1,5 +1,5 @@
 {
-  "release": "2c0473fc03dc838b0865f0d2e902e3352a884219",
+  "release": "30fd543117b0e2d6479dbcff9af2f96491191cdf",
   "incidents": [
     {
       "id": "biznes-gov-pl-2026",
@@ -1676,6 +1676,78 @@
       ]
     },
     {
+      "id": "ankama-shop-zamowienia-2026",
+      "organization": "Ankama",
+      "service": "Ankama Shop",
+      "sector": "Handel",
+      "status": "partial",
+      "disclosed": "2026-12-24",
+      "summary": "Ankama poinformowała klientów sklepu o nieuprawnionym dostępie do części danych. Wymieniła dane kontaktowe i listy kupionych produktów. Sprawa dotyczy sklepu Ankama Shop, który wysyła do Polski. Skopiowanie danych i zakres polskich dostaw pozostają nieustalone.",
+      "unknown": "Nie wiadomo, ilu klientów dotyczy sprawa, czy ktoś skopiował lub opublikował dane i czy naruszenie objęło polskie zamówienia. Brakuje potwierdzenia, że sprawa dotyczyła kont graczy.",
+      "sources": [
+        {
+          "publisher": "Cyberattaque.org",
+          "title": "Cyberattaque.org przytacza zawiadomienie klientów Ankama Shop",
+          "url": "https://www.cyberattaque.org/ankama-nouvelle-fuite-de-donnees-chez-le-createur-de-dofus-et-wakfu/",
+          "published": "2026-12-24"
+        },
+        {
+          "publisher": "FrenchBreaches",
+          "title": "FrenchBreaches opisuje zakres zawiadomienia i przywrócenie Ankama Shop",
+          "url": "https://frenchbreaches.com/alertes/ankama-shop-cyberattaque-fuite-donnees-dofus-wakfu-my1gppx7pf5tpfzm5dp",
+          "published": "2026-12-24"
+        },
+        {
+          "publisher": "Ankama",
+          "title": "Ankama wymienia Polskę w wykazie krajów dostawy ze sklepu",
+          "url": "https://support.ankama.com/hc/fr/articles/44160575951633--SHOP-Livraison-Ankama-Store",
+          "published": null
+        }
+      ]
+    },
+    {
+      "id": "apexx-rezerwacje-2026",
+      "organization": "APEXX Global",
+      "service": "APEXX Global, dane rezerwacji lotniczych",
+      "sector": "Transport",
+      "status": "partial",
+      "disclosed": "2026-12-11",
+      "summary": "Ryanair poinformował 11 grudnia o ujawnieniu danych około 500 tys. pasażerów u dostawcy APEXX. Jet2 podał około 75 tys. klientów objętych tym samym incydentem, w tym 23 z dostępem do danych płatniczych. Obie linie obsługują polskie lotniska. Zakres w Polsce pozostaje nieustalony.",
+      "unknown": "Nie ustalono zakresu w Polsce, okresu objętych rezerwacji ani rodzaju danych płatniczych dostępnych w 23 sprawach Jet2. Liczby przewoźników mają odrębne zakresy i nie pozwalają policzyć wszystkich unikalnych osób.",
+      "sources": [
+        {
+          "publisher": "BleepingComputer",
+          "title": "BleepingComputer przytacza zawiadomienie Ryanair oraz stanowisko APEXX",
+          "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+          "published": "2026-12-11"
+        },
+        {
+          "publisher": "ITV News",
+          "title": "ITV News przytacza zakres danych z komunikatu Jet2 o APEXX",
+          "url": "https://www.itv.com/news/2026-12-12/ryanair-and-jet2-hit-by-data-breach-involving-575000-passengers",
+          "published": "2026-12-12"
+        },
+        {
+          "publisher": "Ryanair",
+          "title": "Ryanair odpowiada pasażerom po naruszeniu u dostawcy APEXX",
+          "url": "https://help.ryanair.com/hc/pl/articles/54066285570449-Naruszenie-bezpiecze%C5%84stwa-danych-APEXX-cz%C4%99sto-zadawane-pytania",
+          "published": "2026-12-14"
+        },
+        {
+          "publisher": "Urząd Lotnictwa Cywilnego",
+          "title": "ULC podaje ruch pasażerski Ryanair i Jet2 w polskich portach",
+          "url": "https://ulc.gov.pl/_download/2026/statystyki_2026/_en/by_carriers_scheduled_int_q12026.pdf#page=1",
+          "published": null
+        },
+        {
+          "publisher": "Jet2",
+          "title": "Jet2 oferuje połączenia do Krakowa i Gdańska",
+          "url": "https://www.jet2.com/pl-pl/flights/poland",
+          "published": null
+        }
+      ]
+    },
+    {
       "id": "audiophonics-zamowienia-2026",
       "organization": "Audiophonics",
       "service": "Sklep internetowy Audiophonics",
@@ -1732,6 +1804,36 @@
           "title": "Omówienie zawiadomienia firmy Belmeb",
           "url": "https://codziswycieklo.pl/2026-12-01/belmeb/",
           "published": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "birkenstock-zamowienia-2026",
+      "organization": "Birkenstock",
+      "service": "Sklep internetowy Birkenstock",
+      "sector": "Handel",
+      "status": "partial",
+      "disclosed": "2026-12-18",
+      "summary": "Birkenstock ostrzegł 18 grudnia, że ktoś pobrał dane klientów u dostawcy sklepu internetowego. W zawiadomieniu wymienił imiona i nazwiska, adresy e-mail oraz dane zamówień. Możliwy jest także dostęp do adresów pocztowych. Sklep wysyła do Polski. Nie wiadomo, czy sprawa objęła polskie zamówienia.",
+      "unknown": "Nie znamy dostawcy, daty wejścia do systemu, liczby klientów ani zakresu w Polsce. Nie potwierdzono publikacji danych ani związku z Yotpo.",
+      "sources": [
+        {
+          "publisher": "Wortfilter.de",
+          "title": "Wortfilter przytacza zawiadomienie Birkenstock wysłane do klientów 18 grudnia",
+          "url": "https://wortfilter.de/birkenstock-datenleck/",
+          "published": "2026-12-18"
+        },
+        {
+          "publisher": "FrenchBreaches",
+          "title": "FrenchBreaches opisuje zawiadomienie Birkenstock o dostawcy sklepu",
+          "url": "https://frenchbreaches.com/blog/birkenstock-cyberattaque-fuite-donnees-clients",
+          "published": "2026-12-19"
+        },
+        {
+          "publisher": "Birkenstock",
+          "title": "Warunki sprzedaży BIRKENSTOCK Europe GmbH dla Polski",
+          "url": "https://www.birkenstock.com/pl/warunki-i-postanowienia/legal-terms-and-conditions.html",
+          "published": null
         }
       ]
     },
@@ -1798,6 +1900,42 @@
           "title": "Campanile podaje numer centrum rezerwacji dla Polski",
           "url": "https://www.campanile.com/pl/o-nas/help-faq/",
           "published": null
+        }
+      ]
+    },
+    {
+      "id": "caravelo-wizz-abonamenty-2026",
+      "organization": "Caravelo",
+      "service": "Abonamenty Wizz MultiPass i All You Can Fly",
+      "sector": "Transport",
+      "status": "partial",
+      "disclosed": "2026-12-18",
+      "summary": "Wizz Air poinformował o pobraniu danych abonentów MultiPass i All You Can Fly u dostawcy Caravelo. Wśród pól są numery paszportów i dowodów, daty urodzenia i dane kontaktowe. Z MultiPass korzystają także pasażerowie podróżujący do i z Polski. Zakres wśród polskich abonentów pozostaje nieustalony.",
+      "unknown": "Brakuje liczby poszkodowanych, okresu objętych abonamentów i potwierdzenia, czy naruszenie objęło polskie subskrypcje. Nie wiadomo, czy pobrane dane opublikowano.",
+      "sources": [
+        {
+          "publisher": "Fly4free.pl",
+          "title": "Powiadomienie Wizz Air dotyczące abonamentów obsługiwanych przez Caravelo",
+          "url": "https://www.fly4free.pl/kolejny-atak-hakerow-na-wizz-aira-wykradli-dane-multipass-i-all-you-can-fly/",
+          "published": "2026-12-18"
+        },
+        {
+          "publisher": "Caravelo",
+          "title": "Caravelo o uruchomieniu Wizz MultiPass dla Polski i Włoch",
+          "url": "https://www.caravelo.com/first-flight-subscription-in-europe-is-now-available-for-purchase-thanks-to-wizz-air-and-caravelo-partnership/",
+          "published": "2023-06-01"
+        },
+        {
+          "publisher": "Wizz Air",
+          "title": "Polski regulamin Wizz MultiPass wskazuje Caravelo jako dostawcę obsługującego abonament",
+          "url": "https://multipass.wizzair.com/multipass-terms-pl.pdf#page=1",
+          "published": null
+        },
+        {
+          "publisher": "Fly4free.pl",
+          "title": "Uczestnik forum Fly4free opisuje rezerwację do Krakowa z użyciem abonamentu Wizz MultiPass",
+          "url": "https://forum.fly4free.pl/wizz-multipass,231,170836?start=120",
+          "published": "2023-09-01"
         }
       ]
     },
@@ -2002,6 +2140,36 @@
           "title": "Zawiadomienie Esotiq & Henderson datowane 15 grudnia (PDF)",
           "url": "https://esotiqhenderson.com/wp-content/uploads/2026/12/Zawiadomienie_D_komunikat_publiczny.pdf",
           "published": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "eve-konta-2026",
+      "organization": "Fenris Creations",
+      "service": "Konta EVE Online i EVE Vanguard",
+      "sector": "Technologia",
+      "status": "partial",
+      "disclosed": "2026-12-11",
+      "summary": "Fenris Creations potwierdziło skopiowanie adresów e-mail, nazw użytkowników i nazw postaci z kont EVE. Dla części kont pobrano też imiona i nazwiska oraz daty urodzenia. Studio wykluczyło hasła i dane płatnicze. W EVE Online gra polska społeczność. Zakres wśród polskich graczy pozostaje nieustalony.",
+      "unknown": "Studio nie podało liczby poszkodowanych ani zakresu wśród polskich graczy. Brakuje potwierdzenia publikacji danych lub przejęcia kont w następstwie zdarzenia.",
+      "sources": [
+        {
+          "publisher": "EVE Online Team",
+          "title": "Important EVE Online Security Update",
+          "url": "https://www.eveonline.com/news/view/important-eve-online-security-update-11-december-2026",
+          "published": "2026-12-11"
+        },
+        {
+          "publisher": "Space Hussars",
+          "title": "Polska społeczność graczy opisuje dwie grupy i wspólny kanał w EVE Online",
+          "url": "https://spacehussars.eu/",
+          "published": null
+        },
+        {
+          "publisher": "Fenris Creations",
+          "title": "Oficjalna instrukcja włączenia logowania dwuetapowego na koncie EVE",
+          "url": "https://support.eveonline.com/hc/en-us/articles/203465601-Authenticator",
+          "published": null
         }
       ]
     },
@@ -2518,6 +2686,48 @@
           "title": "Doniesienia Niebezpiecznika i stanowisko kancelarii KKG Legal",
           "url": "https://pelnomocnikcyber.pl/aktualnosci/kkg-legal-anubis-wyciek-dhosting/",
           "published": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "korea-keta-wnioski-2026",
+      "organization": "Ministerstwo Sprawiedliwości Republiki Korei",
+      "service": "Korea Electronic Travel Authorization",
+      "sector": "Administracja",
+      "status": "partial",
+      "disclosed": "2026-12-14",
+      "summary": "Ministerstwo Sprawiedliwości Korei potwierdziło ujawnienie danych z wniosków K-ETA. Według wstępnego szacunku naruszenie dotyczy około 12 tys. wniosków. Wśród możliwych pól są numery paszportów i dane kontaktowe. Oficjalna statystyka wskazuje, że obywatele Polski korzystają z K-ETA. Zakres wśród polskich użytkowników pozostaje nieustalony.",
+      "unknown": "Ministerstwo nie podało krajów ani okresu objętych wniosków. Skala jest wstępna. Nie wiadomo, czy ujawnienie objęło wnioski polskich obywateli ani jakie pola dotyczyły każdej osoby.",
+      "sources": [
+        {
+          "publisher": "Ministerstwo Sprawiedliwości Republiki Korei",
+          "title": "Ministerstwo Sprawiedliwości Korei potwierdza ujawnienie danych wniosków K-ETA",
+          "url": "https://immigration.go.kr/bbs/moj/183/613244/artclView.do",
+          "published": "2026-12-14"
+        },
+        {
+          "publisher": "Ministerstwo Sprawiedliwości Republiki Korei",
+          "title": "Ministerstwo Sprawiedliwości Korei podaje wstępny zakres naruszeń w trzech portalach imigracyjnych",
+          "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148978964",
+          "published": "2026-12-29"
+        },
+        {
+          "publisher": "Ministerstwo Sprawiedliwości Republiki Korei",
+          "title": "Urzędowa miesięczna statystyka K-ETA według obywatelstwa z danymi dla Polski",
+          "url": "https://www.data.go.kr/data/15099998/fileData.do",
+          "published": "2026-11-24"
+        },
+        {
+          "publisher": "Ambasada Republiki Korei w Polsce",
+          "title": "Ambasada w Warszawie opisuje zwolnienie obywateli Polski z obowiązku składania wniosków K-ETA w 2026 r.",
+          "url": "https://www.mofa.go.kr/pl-pl/brd/m_9430/view.do?seq=761266",
+          "published": "2026-01-19"
+        },
+        {
+          "publisher": "Ministerstwo Sprawiedliwości Republiki Korei",
+          "title": "Oficjalny serwis zezwoleń K-ETA i formularz kontaktowy",
+          "url": "https://www.k-eta.go.kr/portal/newapply/index.do?locale=EN",
+          "published": null
         }
       ]
     },
