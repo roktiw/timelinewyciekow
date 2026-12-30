@@ -1,5 +1,5 @@
 {
-  "release": "91139fd72b77825d09e2e453eca0004b24ac23bb",
+  "release": "738650ba80ee75540d62cc5d1466281d3d76e135",
   "incidents": [
     {
       "id": "biznes-gov-pl-2026",
@@ -3056,6 +3056,36 @@
       ]
     },
     {
+      "id": "sweatcoin-konta-2026",
+      "organization": "Sweatcoin",
+      "service": "Aplikacja Sweatcoin",
+      "sector": "Technologia",
+      "status": "partial",
+      "disclosed": "2026-12-07",
+      "summary": "Sweatcoin wykrył 1 grudnia, że ktoś uzyskał wgląd w część danych użytkowników, w tym adresy e-mail i publiczne adresy portfeli powiązanych ze Sweat Wallet. Operator podał, że hasła, dane płatnicze, klucze prywatne i frazy odzyskiwania pozostały poza zakresem. Zakres dotyczący użytkowników z Polski pozostaje nieustalony.",
+      "unknown": "Operator nie podał liczby poszkodowanych ani krajów objętych incydentem. Nie rozstrzygnął, czy dane skopiowano i które identyfikatory techniczne objęło naruszenie.",
+      "sources": [
+        {
+          "publisher": "Sweatcoin",
+          "title": "Sweatcoin potwierdza wgląd w adresy e-mail i publiczne adresy portfeli",
+          "url": "https://help.sweatco.in/hc/en-us/articles/53815195686801-Security-update-for-Sweatcoin-users-05-Dec-2026",
+          "published": "2026-12-07"
+        },
+        {
+          "publisher": "Sweatcoin",
+          "title": "Sweatcoin podaje Polskę w wykazie obsługiwanych krajów",
+          "url": "https://help.sweatco.in/hc/en-us/articles/360012680332-Which-countries-is-Sweatcoin-available-in",
+          "published": "2026-12-03"
+        },
+        {
+          "publisher": "Sensor Tower",
+          "title": "Pomiar aplikacji na iOS wykazuje korzystanie ze Sweatcoin w Polsce",
+          "url": "https://sensortower.com/blog/2024-q3-ios-top-5-health%20and%20fitness-units-pl-600af518241bc16eb8dce802",
+          "published": null
+        }
+      ]
+    },
+    {
       "id": "szpital-siedlce-rozmowy-2026",
       "organization": "Szpital wojewódzki w Siedlcach",
       "service": "Telefoniczna obsługa pacjentów szpitala",
@@ -3298,6 +3328,54 @@
           "title": "Omówienie incydentu dotyczącego kont Wizz Air",
           "url": "https://nki.gov.hu/it-biztonsag/hirek/adathalasz-tamadas-erte-a-wizz-airt-hetvegen/",
           "published": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "yazio-dane-profilu-2026",
+      "organization": "Yazio GmbH",
+      "service": "Aplikacja żywieniowa Yazio",
+      "sector": "Zdrowie",
+      "status": "partial",
+      "disclosed": "2026-12-02",
+      "summary": "Yazio potwierdziło skopiowanie danych 15 i 16 listopada. Zależnie od konta mogły to być dane kontaktowe, informacje o wadze i celach żywieniowych oraz faktury i dane subskrypcji. W grudniu firma opisała dodatkowe pola dotyczące mniejszej grupy. Zakres danych użytkowników z Polski pozostaje nieustalony.",
+      "unknown": "Brakuje liczby polskich kont oraz rozbicia zakresu według poszczególnych pól. Globalna liczba około 26,5 mln dotyczy osób powiadomionych ostrożnościowo, według stanowiska firmy przytoczonego przez SecurityWeek.",
+      "sources": [
+        {
+          "publisher": "Yazio",
+          "title": "Komunikat Yazio o zakresie danych i zaleceniach dla użytkowników",
+          "url": "https://help.yazio.com/hc/en-us/articles/53342829722129-Important-Security-Update-from-Yazio",
+          "published": "2026-12-02"
+        },
+        {
+          "publisher": "Yazio",
+          "title": "Dalsze zawiadomienie Yazio potwierdza kopiowanie i wymienia kolejne pola",
+          "url": "https://help.yazio.com/hc/en-us/articles/54372061906577-Notice-of-Data-Breach",
+          "published": "2026-12-23"
+        },
+        {
+          "publisher": "Prokurator Generalny Kalifornii",
+          "title": "Wzór zawiadomienia Yazio złożony w Kalifornii",
+          "url": "https://oag.ca.gov/ecrime/databreach/reports/sb24-634656",
+          "published": "2026-12-17"
+        },
+        {
+          "publisher": "BleepingComputer",
+          "title": "Daty komunikatów i zakres naruszenia danych w Yazio",
+          "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+          "published": "2026-12-21"
+        },
+        {
+          "publisher": "SecurityWeek",
+          "title": "SecurityWeek podaje globalny szacunek i przytacza stanowisko Yazio",
+          "url": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
+          "published": "2026-12-22"
+        },
+        {
+          "publisher": "Sensor Tower",
+          "title": "Sensor Tower ujmuje Yazio w pomiarze korzystania z aplikacji w Polsce",
+          "url": "https://sensortower.com/blog/2025-q1-unified-top-5-health%20and%20fitness-revenue-pl-600af518241bc16eb8dce802",
+          "published": null
         }
       ]
     },
