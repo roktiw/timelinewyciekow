@@ -1,5 +1,5 @@
 {
-  "release": "8b0658e5cac1aedba79b8b0881df963690730724",
+  "release": "245079ee73840bfcb6e8294c41374710076e9143",
   "incidents": [
     {
       "id": "biznes-gov-pl-2026",
@@ -566,8 +566,8 @@
       "sector": "Energetyka",
       "status": "attack",
       "disclosed": "2026-12-17",
-      "summary": "Cyberatak na infrastrukturę Orlenu spowodował prewencyjne wyłączenie części systemów; możliwe były zakłócenia płatności na części stacji.",
-      "unknown": "Spółka informowała o przywróceniu działania baz paliwowych 18 grudnia. Zebrane publikacje nie potwierdzają ujawnienia danych, jego zakresu ani kategorii.",
+      "summary": "Po ataku na systemy ORLEN wystąpiły przejściowe utrudnienia w płatnościach kartą na stacjach oraz w działaniu VITAY i mFLOTA. Spółka podała 21 grudnia, że w Polsce usunęła problemy. Nie potwierdzono ujawnienia danych klientów.",
+      "unknown": "Spółka nie podała skali utrudnień w mFLOTA ani terminu przywrócenia każdej funkcji. Publiczne źródła nie potwierdzają wglądu w dane klientów ani ich skopiowania.",
       "sources": [
         {
           "publisher": "Euronews Polska",
@@ -628,6 +628,18 @@
           "title": "Relacja PAP o celach ataków na ORLEN i TAURON",
           "url": "https://warszawa.twoje-miasto.pl/art-na-sygnale/standerski-cyberataki-na-orlen-i-i1575036",
           "published": "2026-12-19"
+        },
+        {
+          "publisher": "Fakt",
+          "title": "ORLEN potwierdza w odpowiedzi dla Faktu przejściowe utrudnienia w płatnościach, VITAY i mFLOTA",
+          "url": "https://www.fakt.pl/pieniadze/cyberatak-na-orlen-uderzyl-tez-w-mflota-co-przestalo-dzialac/ys6npld",
+          "published": "2026-12-21"
+        },
+        {
+          "publisher": "ORLEN",
+          "title": "Oficjalna infolinia programu mFLOTA",
+          "url": "https://flota.orlen.pl/uslugi-dodatkowe/aplikacja-mobilna-mflota/",
+          "published": null
         }
       ]
     },
@@ -3148,6 +3160,18 @@
           "title": "Komunikat Nova Post na stronie dla klientów w Polsce",
           "url": "https://novapost.com/pl-pl/news/cybersecurity-incident/",
           "published": "2026-12-04"
+        },
+        {
+          "publisher": "Nova Post",
+          "title": "Aktualizacja Nova Poshta o systemach zagrożonych dostępem i środkach ochrony",
+          "url": "https://novaposhta.ua/en/news/nova-poshta-vidbyla-masshtabnu-kiberataku/",
+          "published": "2026-12-07"
+        },
+        {
+          "publisher": "Nova Post",
+          "title": "Kontakt do obsługi przesyłek Nova Post w Polsce",
+          "url": "https://novapost.com/pl-pl/",
+          "published": null
         }
       ]
     },
