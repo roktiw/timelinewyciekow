@@ -1,5 +1,5 @@
 {
-  "release": "aeb5862ef5246b12410ea3121207d98fa5fb045e",
+  "release": "2c0473fc03dc838b0865f0d2e902e3352a884219",
   "incidents": [
     {
       "id": "biznes-gov-pl-2026",
@@ -1676,6 +1676,36 @@
       ]
     },
     {
+      "id": "audiophonics-zamowienia-2026",
+      "organization": "Audiophonics",
+      "service": "Sklep internetowy Audiophonics",
+      "sector": "Handel",
+      "status": "partial",
+      "disclosed": "2026-12-24",
+      "summary": "Audiophonics zawiadomił klientów o skopiowaniu imion i nazwisk, e-maili oraz historii zamówień, podał FrenchBreaches 24 grudnia. Sklep odróżnia skopiowane dane od innych pól, które mogły być dostępne. Dostarcza zamówienia do Polski. Nie ustalono, czy incydent objął polskie dostawy.",
+      "unknown": "Nie ustalono liczby klientów, okresu objętych zamówień ani zakresu w Polsce. Sklep nie potwierdził skopiowania haseł, adresów, telefonów ani częściowych danych kart.",
+      "sources": [
+        {
+          "publisher": "FrenchBreaches",
+          "title": "FrenchBreaches przytacza zawiadomienie Audiophonics o skopiowaniu danych i historii zamówień",
+          "url": "https://frenchbreaches.com/en/alertes/audiophonics-cyberattack-customer-data-leak-my1qxqkrnho3cmicc6",
+          "published": "2026-12-24"
+        },
+        {
+          "publisher": "Audiophonics",
+          "title": "Audiophonics opisuje dostawy ze sklepu internetowego",
+          "url": "https://www.audiophonics.fr/en/content/1-delivery",
+          "published": null
+        },
+        {
+          "publisher": "Audiophonics",
+          "title": "Opinia w sklepie Audiophonics dokumentuje zamówienie z dostawą do Polski",
+          "url": "https://www.audiophonics.fr/en/products-reviews/audiophonics-active-trigger-sequencer-1-in-4-out-12v-20930",
+          "published": "2026-02-11"
+        }
+      ]
+    },
+    {
       "id": "belmeb-konta-2026",
       "organization": "Belmeb",
       "service": "Konta klientów i zamówienia Belmeb",
@@ -1792,6 +1822,42 @@
           "title": "Relacja o stanowisku Carlsberg Polska z 19 grudnia",
           "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/carlsberg-polska-potwierdza-incydent-dotyczacy-danych",
           "published": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "club-med-rezerwacje-2026",
+      "organization": "Club Med",
+      "service": "Rezerwacje pobytów Club Med",
+      "sector": "Handel",
+      "status": "partial",
+      "disclosed": "2026-12-18",
+      "summary": "Club Med zawiadomił klientów o nieuprawnionym dostępie do informacji o rezerwacjach, podał Fuites Infos 18 grudnia. Klienci zgłaszali fałszywe wiadomości wykorzystujące dane ich pobytów. Pobyt można rezerwować przez polskie biuro. Nie ustalono, czy sprawa objęła te rezerwacje.",
+      "unknown": "Grupa nie podała daty dostępu, liczby osób, pełnej listy pól ani krajów objętych sprawą. Nie ustalono, czy skopiowano bazę lub jej część.",
+      "sources": [
+        {
+          "publisher": "Fuites Infos",
+          "title": "Fuites Infos pokazuje zawiadomienie Club Med o dostępie do danych rezerwacji",
+          "url": "https://fuitesinfos.fr/article/2026-12-18-club-med",
+          "published": "2026-12-18"
+        },
+        {
+          "publisher": "Cyberattaque.org",
+          "title": "Cyberattaque.org opisuje fałszywe wiadomości z prawdziwymi danymi pobytów Club Med",
+          "url": "https://www.cyberattaque.org/cyberattaque-au-club-med-les-hackers-exploitent-deja-les-donnees-de-reservation-des-clients/",
+          "published": "2026-12-18"
+        },
+        {
+          "publisher": "Club Med Polska",
+          "title": "Warunki polskiego biura opisują rezerwacje pobytów organizowanych przez Club Med SAS",
+          "url": "https://clubmed.pl/wp-content/uploads/2022/09/Warunki-rezrewacji-i-platnosci.pdf#page=1",
+          "published": null
+        },
+        {
+          "publisher": "Club Med Polska",
+          "title": "Polskie biuro Club Med publikuje kontakt w sprawie rezerwacji",
+          "url": "https://clubmed.pl/kontakt/",
+          "published": null
         }
       ]
     },
@@ -2121,6 +2187,36 @@
           "publisher": "FREAKHOSTING",
           "title": "Oferta FREAKHOSTING dotycząca serwerów w Wyszkowie",
           "url": "https://freakhosting.com/pl/datacenters/wyszkow/",
+          "published": null
+        }
+      ]
+    },
+    {
+      "id": "gl-events-portal-klienta-2026",
+      "organization": "GL events",
+      "service": "Portal klienta Espace Client",
+      "sector": "Inne",
+      "status": "partial",
+      "disclosed": "2026-12-24",
+      "summary": "GL events zawiadomiła klientów o skopiowaniu danych z portalu obsługującego targi i wydarzenia, podał FrenchBreaches 24 grudnia. Chodzi o dane kontaktowe, firmę, stanowisko i język. W targach grupy uczestniczyli polscy wystawcy. Grupa nie podała, czy ich dane objęła sprawa.",
+      "unknown": "Nie ustalono liczby osób, wykazu wydarzeń, okresu objętych zapisów ani zakresu w Polsce. Nie ustalono także związku z listopadowymi incydentami dotyczącymi innych usług grupy.",
+      "sources": [
+        {
+          "publisher": "FrenchBreaches",
+          "title": "FrenchBreaches przytacza zawiadomienie GL events o skopiowaniu danych z portalu klienta",
+          "url": "https://frenchbreaches.com/en/alertes/gl-events-cyberattack-customer-data-leak-my1ri8r0nvdj2jlvguj",
+          "published": "2026-12-24"
+        },
+        {
+          "publisher": "GL events",
+          "title": "Katalog Global Industrie wymienia polskie stoisko PAIH w 2024 roku",
+          "url": "https://mygi.global-industrie.com/event/gi-2024-salon-exhibition/exhibitor/RXhoaWJpdG9yXzE1MjM4MjI%3D",
+          "published": null
+        },
+        {
+          "publisher": "Polska Agencja Inwestycji i Handlu",
+          "title": "PAIH opisuje udział polskich wystawców w targach GL events w 2025 roku",
+          "url": "https://www.paih.gov.pl/wp-content/uploads/2025/01/Regulamin_uczestnictwa-targi_Global_Industrie_2025.pdf#page=2",
           "published": null
         }
       ]
@@ -2721,6 +2817,36 @@
           "publisher": "Payoneer",
           "title": "Warunki Payoneer wskazują Payoneer Europe Limited jako dostawcę usług w EOG",
           "url": "https://pubs.payoneer.com/legal/PayoneerTermsAndConditionsEU_Aug2026.htm",
+          "published": null
+        }
+      ]
+    },
+    {
+      "id": "planyo-rezerwacje-2026",
+      "organization": "Planyo",
+      "service": "System rezerwacji online Planyo",
+      "sector": "Technologia",
+      "status": "partial",
+      "disclosed": "2026-12-21",
+      "summary": "Planyo potwierdził 21 grudnia kradzież danych części osób rezerwujących przez platformę. Skopiowano dane kontaktowe i informacje o rezerwacjach. Polski operator czarterów Dreamboat wskazuje Planyo w swoim regulaminie. Dostępne źródła nie rozstrzygają zakresu w Polsce.",
+      "unknown": "Planyo nie podał liczby osób ani listy usługodawców i krajów objętych sprawą. Nie ustalono zakresu w Polsce. Źródła różnie określają początek nieuprawnionego dostępu.",
+      "sources": [
+        {
+          "publisher": "Planyo",
+          "title": "Planyo potwierdza kradzież danych osób rezerwujących",
+          "url": "https://www.planyo.com/whatsnew.php?news_date=2026-12-21",
+          "published": "2026-12-21"
+        },
+        {
+          "publisher": "Plum Village",
+          "title": "Plum Village ostrzega uczestników przed fałszywymi płatnościami za rezerwacje",
+          "url": "https://plumvillage.org/articles/important-security-notice-about-planyo-our-plum-village-reservation-system",
+          "published": "2026-12-22"
+        },
+        {
+          "publisher": "Dreamboat",
+          "title": "Regulamin polskiego operatora Dreamboat wskazuje system Planyo",
+          "url": "https://www.dreamboat.pl/regulamin",
           "published": null
         }
       ]
