@@ -1,5 +1,5 @@
 {
-  "release": "ddec55e30bdd1f06141c87e278bd973d2785ccae",
+  "release": "216b6b28c1d1ca44ca59352e2d53a026e34b6ac4",
   "incidents": [
     {
       "id": "biznes-gov-pl-2026",
@@ -3190,6 +3190,36 @@
           "title": "Zawiadomienie uczelni po przejęciu skrzynki pocztowej",
           "url": "https://pb.edu.pl/odo/2026/12/16/komunikat-z-dnia-16-12-2026-r/",
           "published": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "profimo-pozyczki-2026",
+      "organization": "Prometeusz Finanse sp. z o.o.",
+      "service": "Profimo",
+      "sector": "Finanse",
+      "status": "confirmed",
+      "disclosed": "2026-12-29",
+      "summary": "Prometeusz Finanse potwierdziła dostęp osoby nieuprawnionej do danych klientów i osób, które ubiegały się o pożyczkę. Sprawa obejmuje między innymi numery PESEL, numery dowodów, dane rachunków i dochodów oraz skróty haseł. Zakres różni się między osobami.",
+      "unknown": "Spółka nie podała liczby osób, daty pierwszego dostępu ani okresu objętych nim danych. Komunikat nie określa, które dane i w jakiej ilości skopiowano. Zakres różni się między osobami.",
+      "sources": [
+        {
+          "publisher": "Prometeusz Finanse",
+          "title": "Prometeusz Finanse zawiadamia klientów i wnioskodawców o naruszeniu",
+          "url": "https://pozyczki.profimo.pl/",
+          "published": "2026-12-29"
+        },
+        {
+          "publisher": "CyberDefence24",
+          "title": "CyberDefence24 opisuje zawiadomienie Profimo i nieustaloną liczbę osób",
+          "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/cyberatak-na-polska-firme-pozyczkowa-wyciekly-dane-klientow",
+          "published": "2026-12-30"
+        },
+        {
+          "publisher": "Co dziś wyciekło",
+          "title": "Co Dziś Wyciekło zestawia komunikat Profimo z relacjami mediów",
+          "url": "https://codziswycieklo.pl/2026-12-29/profimo/",
+          "published": "2026-12-30"
         }
       ]
     },
