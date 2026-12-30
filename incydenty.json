@@ -1,5 +1,5 @@
 {
-  "release": "216b6b28c1d1ca44ca59352e2d53a026e34b6ac4",
+  "release": "d851cd98b212f7b7769a7639f934eef49a1ce0ad",
   "incidents": [
     {
       "id": "biznes-gov-pl-2026",
@@ -2038,6 +2038,42 @@
           "title": "Relacja o stanowisku Carlsberg Polska z 19 grudnia",
           "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/carlsberg-polska-potwierdza-incydent-dotyczacy-danych",
           "published": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "changi-rezerwacje-2026",
+      "organization": "Changi Airport Group",
+      "service": "Rezerwacje lotów obsługiwanych na lotnisku Changi",
+      "sector": "Transport",
+      "status": "partial",
+      "disclosed": "2026-12-10",
+      "summary": "Operator lotniska Changi potwierdził skopiowanie danych rezerwacji i informacji paszportowych około 1,7 mln pasażerów. Sprawa dotyczy części lotów zakończonych przed 1 sierpnia 2026 r. Przewoźnicy pomagają powiadomić poszkodowanych. Nie wiadomo, czy skopiowano dane pasażerów podróżujących z Polski.",
+      "unknown": "Operator nie podał daty dostępu, najwcześniejszej daty lotu, listy lotów ani wykazu objętych krajów. Nie wiemy, czy naruszenie objęło pasażerów z Polski ani które pola dotyczyły każdej osoby.",
+      "sources": [
+        {
+          "publisher": "Changi Airport Group",
+          "title": "Changi zawiadamia o skopiowaniu danych rezerwacji i wyjaśnia, których lotów dotyczy sprawa",
+          "url": "https://www.changiairport.com/en/corporate/our-media-hub/newsroom/2026/cybersecurity-incident.html",
+          "published": "2026-12-10"
+        },
+        {
+          "publisher": "Associated Press",
+          "title": "Associated Press przytacza pierwsze stanowisko operatora lotniska Changi",
+          "url": "https://apnews.com/article/39035cd5834fdc84438bf745aac1a262",
+          "published": "2026-12-10"
+        },
+        {
+          "publisher": "Singapore Airlines",
+          "title": "Singapore Airlines opisuje połączenia z Warszawy do lotniska Changi",
+          "url": "https://www.singaporeair.com/pl/en/plan-travel/destinations/flights-from-warsaw-to-singapore/",
+          "published": null
+        },
+        {
+          "publisher": "Rainbow",
+          "title": "Katalog Rainbow na lato 2026 wskazuje przeloty między Warszawą a Singapurem",
+          "url": "https://static.r.pl/rpl-cdn/documents/LPs/katalogi/RT_LATO_2026_SWIAT.pdf#page=183",
+          "published": null
         }
       ]
     },
