@@ -1,5 +1,5 @@
 {
-  "release": "0937536234ea09edcb5656cae71ed56f3ffd0847",
+  "release": "df57d0ba4497e4bdfed6ab067e3f45e136107242",
   "incidents": [
     {
       "id": "biznes-gov-pl-2026",
@@ -4018,6 +4018,30 @@
           "title": "Omówienie zawiadomienia firmy Thulium",
           "url": "https://codziswycieklo.pl/2026-12-02/thulium/",
           "published": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "usz-phishing-konta-2026",
+      "organization": "Uniwersytet Szczeciński",
+      "service": "Konta Uniwersytetu Szczecińskiego",
+      "sector": "Edukacja",
+      "status": "attack",
+      "disclosed": "2026-12-01",
+      "summary": "Uczelniane Centrum Informatyczne 1 grudnia ostrzegło użytkowników Uniwersytetu Szczecińskiego przed fałszywymi e-mailami nakłaniającymi do podania danych logowania. Komunikat nie określa, czy ktoś uzyskał dostęp do kont albo danych.",
+      "unknown": "Komunikat nie określa, ilu osób dotyczył atak, czy ktoś podał dane w odpowiedzi na fałszywą wiadomość ani ile kont przejęto.",
+      "sources": [
+        {
+          "publisher": "Uczelniane Centrum Informatyczne Uniwersytetu Szczecińskiego",
+          "title": "Ostrzeżenie uczelni przed atakiem phishingowym na konta użytkowników",
+          "url": "https://uci.usz.edu.pl/2026/12/01/uczelniane-centrum-informatyczne-informuje/",
+          "published": "2026-12-01"
+        },
+        {
+          "publisher": "Uczelniane Centrum Informatyczne Uniwersytetu Szczecińskiego",
+          "title": "Oficjalny kontakt do wsparcia poczty i kont Uniwersytetu Szczecińskiego",
+          "url": "https://uci.usz.edu.pl/o-uci/",
+          "published": null
         }
       ]
     },
