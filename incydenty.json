@@ -1,5 +1,5 @@
 {
-  "release": "49db3f953d74b184e45c581183d0f93d03dd7a3e",
+  "release": "237e50a38ff9b7de68cb897402de6a82dbbffff3",
   "incidents": [
     {
       "id": "biznes-gov-pl-2026",
@@ -2980,6 +2980,12 @@
           "title": "Tymczasowe numery telefonów MOPS po cyberataku na Urząd Miasta Krakowa",
           "url": "https://krakow.pl/aktualnosci/351232,26,komunikat,tymczasowe_numery_telefonow_mops.html",
           "published": "2026-12-28"
+        },
+        {
+          "publisher": "Polska Agencja Prasowa",
+          "title": "Prezydent Krakowa potwierdza wznowienie działania systemu do obsługi oświaty",
+          "url": "https://powiempolsce.pl/articles/article?id=83550&slug=prezydent-krakowa-rozpoczelo-sie-przywracanie-miejskich-systemow-informatycznych-po-ataku-hakerskim",
+          "published": "2026-12-30"
         }
       ]
     },
@@ -3208,6 +3214,42 @@
           "title": "Oficjalna obsługa przesyłek i reklamacji Packeta Polska",
           "url": "https://www.packeta.pl/kontakt",
           "published": null
+        }
+      ]
+    },
+    {
+      "id": "patria-finance-webtrader-2026",
+      "organization": "Patria Finance",
+      "service": "WebTrader i aplikacja Patria Finance",
+      "sector": "Finanse",
+      "status": "partial",
+      "disclosed": "2026-12-23",
+      "summary": "Patria Finance potwierdziła, że nieuprawniona osoba pozyskała nazwy użytkowników części klientów WebTrader i aplikacji mobilnej. Firma zawiadomiła tych klientów i zaleciła zmianę danych logowania. Broker obsługuje transakcje na polskim rynku. Nie podał, czy naruszenie objęło klientów z Polski.",
+      "unknown": "Nie ustalono terminu ataku, liczby kont ani tego, czy sprawa objęła klientów z Polski. Publiczne źródła nie rozstrzygają, czy ktoś uzyskał dostęp do innych danych.",
+      "sources": [
+        {
+          "publisher": "Novinky.cz",
+          "title": "Novinky przytaczają zawiadomienie Patria Finance o pozyskaniu nazw użytkowników",
+          "url": "https://www.novinky.cz/clanek/ekonomika-utocnici-ukradli-prihlasovaci-udaje-klientu-patria-finance-40615343/",
+          "published": "2026-12-23"
+        },
+        {
+          "publisher": "iDNES.cz",
+          "title": "Rzeczniczka ČSOB potwierdza w iDNES.cz pozyskanie nazw użytkowników WebTrader",
+          "url": "https://www.idnes.cz/ekonomika/domaci/kyberutok-finance-banky-hackeri-ekonomika-pluh.A261229_061755_ekonomika_pluh",
+          "published": "2026-12-29"
+        },
+        {
+          "publisher": "Patria Finance",
+          "title": "Patria Finance wymienia Polskę wśród rynków dostępnych klientom",
+          "url": "https://finance.patria.cz/investovani/akcie",
+          "published": null
+        },
+        {
+          "publisher": "KDPW CCP",
+          "title": "KDPW CCP określa zasady rozliczania transakcji Patria Finance w Polsce",
+          "url": "https://www.kdpwccp.pl/uploads/documents/resolutions/0032-2026.pdf",
+          "published": "2026-08-11"
         }
       ]
     },
