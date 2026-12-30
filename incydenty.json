@@ -1,5 +1,5 @@
 {
-  "release": "4b976ca27bcf8f6f2fc33830480a5ee28626e435",
+  "release": "f761e9c335b36908905386eede863318aa48163a",
   "incidents": [
     {
       "id": "biznes-gov-pl-2026",
@@ -3357,7 +3357,7 @@
       "status": "confirmed",
       "disclosed": "2026-12-29",
       "summary": "Prometeusz Finanse potwierdziła dostęp osoby nieuprawnionej do danych klientów i osób, które ubiegały się o pożyczkę. Sprawa obejmuje między innymi numery PESEL, numery dowodów, dane rachunków i dochodów oraz skróty haseł. Zakres różni się między osobami.",
-      "unknown": "Spółka nie podała liczby osób, daty pierwszego dostępu ani okresu objętych nim danych. Komunikat nie określa, które dane i w jakiej ilości skopiowano. Zakres różni się między osobami.",
+      "unknown": "Spółka nie podała liczby osób, daty pierwszego dostępu ani okresu objętych nim danych. Podawane w mediach około 407 tys. osób to niezweryfikowana deklaracja z oferty sprzedaży danych. Komunikat nie określa, które dane i w jakiej ilości skopiowano. Zakres różni się między osobami.",
       "sources": [
         {
           "publisher": "Prometeusz Finanse",
@@ -3375,6 +3375,12 @@
           "publisher": "Co dziś wyciekło",
           "title": "Co Dziś Wyciekło zestawia komunikat Profimo z relacjami mediów",
           "url": "https://codziswycieklo.pl/2026-12-29/profimo/",
+          "published": "2026-12-30"
+        },
+        {
+          "publisher": "Fake Buster",
+          "title": "Punkt Weryfikacji sprawdza doniesienia o liczbie poszkodowanych w Profimo",
+          "url": "https://fakebuster.pl/news/profimo-czy-wyciek-dotyczy-407-tys-osob-4c710758f779",
           "published": "2026-12-30"
         }
       ]
