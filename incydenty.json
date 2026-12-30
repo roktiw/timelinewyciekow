@@ -1,5 +1,5 @@
 {
-  "release": "f761e9c335b36908905386eede863318aa48163a",
+  "release": "8b0658e5cac1aedba79b8b0881df963690730724",
   "incidents": [
     {
       "id": "biznes-gov-pl-2026",
@@ -1390,6 +1390,18 @@
           "title": "Zawiadomienie burmistrza Działdowa o danych płatników w strefie parkowania (PDF)",
           "url": "https://bip.dzialdowo.eu/attachments/download/23235",
           "published": "2026-12-18"
+        },
+        {
+          "publisher": "Gmina Wieluń",
+          "title": "Kontakt do Biura Strefy Płatnego Parkowania w Wieluniu",
+          "url": "https://www.wielun.pl/strefa-platnego-parkowania.html",
+          "published": null
+        },
+        {
+          "publisher": "Sekurak",
+          "title": "Sekurak opisuje zawiadomienie dla kierowców w Wieluniu",
+          "url": "https://sekurak.pl/wyciek-danych-uzytkownikow-parkingow-w-wieluniu/",
+          "published": "2026-12-30"
         }
       ]
     },
