@@ -1,5 +1,5 @@
 {
-  "release": "30fd543117b0e2d6479dbcff9af2f96491191cdf",
+  "release": "ae3277f57b68ada03d9fb794326f8a2bcaa41dce",
   "incidents": [
     {
       "id": "biznes-gov-pl-2026",
@@ -1778,6 +1778,48 @@
       ]
     },
     {
+      "id": "basware-faktury-2026",
+      "organization": "Basware",
+      "service": "Obsługa faktur dostawców przez Basware",
+      "sector": "Finanse",
+      "status": "partial",
+      "disclosed": "2026-12-22",
+      "summary": "Klienci Basware poinformowali o naruszeniu w systemie faktur. GEODIS potwierdził skopiowanie części informacji, a Metsä Group odłączyła połączenia z usługą. Przez Basware kierowano faktury także do zakładu Metsä Tissue w Krapkowicach. Zakres dostępu do danych polskich kontrahentów pozostaje nieustalony.",
+      "unknown": "Nie ustalono, które jednostki, dane ani kontrahenci z Polski byli objęci nieuprawnionym dostępem. Publiczne komunikaty dotyczą różnych klientów Basware i różnych funkcji platformy.",
+      "sources": [
+        {
+          "publisher": "Ramirent Group",
+          "title": "Ramirent informuje o incydencie u dostawcy Basware i uzupełnia zakres 24 grudnia",
+          "url": "https://www.ramirent.com/stories/security-incident-at-our-service-provider-basware/",
+          "published": "2026-12-22"
+        },
+        {
+          "publisher": "FrenchBreaches",
+          "title": "FrenchBreaches przytacza zawiadomienie GEODIS dla kontrahentów",
+          "url": "https://frenchbreaches.com/en/alertes/geodis-sncf-cyberattack-basware-bank-data-leak-my7gcyqibqcxkagmsvj",
+          "published": "2026-12-28"
+        },
+        {
+          "publisher": "PaperAge",
+          "title": "PaperAge przytacza stanowisko Metsä Group o odłączeniu fakturowania przez Basware",
+          "url": "https://www.paperage.com/2026news/12-29-2026mets%C3%A4-group-taking-precautionary-measures-following-external-service-providers-cybersecurity-incident.html",
+          "published": "2026-12-29"
+        },
+        {
+          "publisher": "Metsä Group",
+          "title": "Instrukcja Metsä Group kieruje faktury dla zakładu w Krapkowicach do Basware",
+          "url": "https://www.metsagroup.com/globalassets/metsa-group/documents/contact-us/procurement/metsa-group-invoicing-guidance-for-suppliers.pdf#page=8",
+          "published": null
+        },
+        {
+          "publisher": "Basware",
+          "title": "Basware informuje o zawarciu umowy na obsługę faktur Ramirent także w Polsce",
+          "url": "https://news.cision.com/basware/r/ramirent-group-adopts-basware-s-transactions-service-solution-powered-by-alusta-for-processing-e-invoices-in-the-nordic-countries--the-baltic-countries--and-poland,c2197628",
+          "published": "2012-07-04"
+        }
+      ]
+    },
+    {
       "id": "belmeb-konta-2026",
       "organization": "Belmeb",
       "service": "Konta klientów i zamówienia Belmeb",
@@ -1996,6 +2038,42 @@
           "title": "Polskie biuro Club Med publikuje kontakt w sprawie rezerwacji",
           "url": "https://clubmed.pl/kontakt/",
           "published": null
+        }
+      ]
+    },
+    {
+      "id": "conseq-inwestycje-2026",
+      "organization": "Conseq Investment Management",
+      "service": "Mój Conseq",
+      "sector": "Finanse",
+      "status": "partial",
+      "disclosed": "2026-12-10",
+      "summary": "Conseq wykrył cyberatak 2 grudnia i na kilka godzin wyłączył stronę. Firma bada, czy ktoś uzyskał dostęp do danych kontaktowych i logowania. Polski serwis udostępnia klientom konto Mój Conseq, które firma wymieniła w zaleceniach. Zakres w Polsce pozostaje nieustalony.",
+      "unknown": "Nie ustalono, czy ktoś odczytał lub skopiował wymienione dane, ilu klientów dotyczy incydent ani jaki był zakres w Polsce.",
+      "sources": [
+        {
+          "publisher": "Conseq",
+          "title": "Komunikat dla klientów o ataku na witrynę Conseq",
+          "url": "https://www.conseq.cz/aktuality/zpravy-a-oznameni/informace-pro-klienty-k-bezpecnostnimu-incidentu",
+          "published": "2026-12-10"
+        },
+        {
+          "publisher": "Conseq",
+          "title": "Conseq podaje możliwe pola danych i zaleca zmianę hasła",
+          "url": "https://www.conseq.cz/bezpecnostni-incident",
+          "published": null
+        },
+        {
+          "publisher": "Conseq",
+          "title": "Polski serwis Conseq udostępnia klientom logowanie do Mój Conseq",
+          "url": "https://www.conseq.pl/",
+          "published": null
+        },
+        {
+          "publisher": "E15",
+          "title": "Przedstawiciel Conseq wyjaśnia E15, w jakiej postaci przechowywano hasła",
+          "url": "https://www.e15.cz/finexpert/banky-a-ucty/z-fio-banky-zmizely-miliony-bez-vedomi-klientu-unik-hesel-resi-i-conseq-jak-se-branit-nove-vlne-utoku-1438382",
+          "published": "2026-12-25"
         }
       ]
     },
@@ -3598,6 +3676,48 @@
           "title": "Stanowisko proboszcza z Bulowic o zakresie ataku na stronę parafii",
           "url": "https://radiokrakow.pl/wiadomosci/malopolska/trzy-parafie-z-malopolski-ofiarami-cyberataku-czy-wierni-maja-powody-do-obaw/189371",
           "published": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "id": "thule-zamowienia-2026",
+      "organization": "Thule Sweden AB",
+      "service": "Sklep internetowy Thule.com",
+      "sector": "Handel",
+      "status": "partial",
+      "disclosed": "2026-12-04",
+      "summary": "Thule powiadomiło klientów o dostępie do systemu dostawcy, w którym przetwarzano dane zamówień. Firma wskazała m.in. e-maile, numery i kwoty zamówień. W Polsce ta sama spółka prowadzi sklep Thule.com. Kopiowanie danych i zakres polskich zamówień pozostają nieustalone.",
+      "unknown": "Nie ustalono, które zamówienia objęło naruszenie, czy ktoś skopiował dane ani czy w zakresie znalazły się zamówienia z Polski. Thule nie podało nazwy dostawcy.",
+      "sources": [
+        {
+          "publisher": "Fuites Infos",
+          "title": "Zawiadomienie Thule przytoczone przez Fuites Infos",
+          "url": "https://fuitesinfos.fr/article/2026-12-04-thule",
+          "published": "2026-12-04"
+        },
+        {
+          "publisher": "Cyberattaque.org",
+          "title": "Cyberattaque.org przytacza zawiadomienie Thule Sweden AB o danych zamówień",
+          "url": "https://www.cyberattaque.org/thule-une-cyberattaque-expose-les-commandes-de-ses-clients/",
+          "published": "2026-12-04"
+        },
+        {
+          "publisher": "Thule Sweden",
+          "title": "Polski regulamin wskazuje Thule Sweden AB jako sprzedawcę i administratora danych",
+          "url": "https://www.thule.com/pl-pl/help-center/terms-of-sale",
+          "published": null
+        },
+        {
+          "publisher": "Thule Sweden",
+          "title": "Grupa Thule ogłasza rozpoczęcie sprzedaży bezpośredniej na Thule.com w Polsce",
+          "url": "https://www.thulegroup.com/en/thule-spotlights/expansion-e-commerce-thulecom-continues-europe",
+          "published": "2024-05-22"
+        },
+        {
+          "publisher": "Thule Sweden",
+          "title": "Wykaz zewnętrznych partnerów na polskiej stronie Thule",
+          "url": "https://www.thule.com/pl-pl/legal-information/external-partners",
+          "published": null
         }
       ]
     },
