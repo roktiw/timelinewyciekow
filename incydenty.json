@@ -1,5 +1,5 @@
 {
-  "release": "ad1f3791dfc0aa43a0d3c7b5d2baa0ab452ca17a",
+  "release": "91139fd72b77825d09e2e453eca0004b24ac23bb",
   "incidents": [
     {
       "id": "biznes-gov-pl-2026",
@@ -1736,6 +1736,42 @@
       ]
     },
     {
+      "id": "campanile-rezerwacje-2026",
+      "organization": "Campanile",
+      "service": "Podgląd rezerwacji Campanile",
+      "sector": "Handel",
+      "status": "partial",
+      "disclosed": "2026-12-26",
+      "summary": "Louvre Hotels Group powiadomiła klientów o nieuprawnionym wglądzie w dane rezerwacji Campanile. Dane obejmują imię i nazwisko, e-mail, nazwę hotelu i daty pobytu. Grupa dopuszcza możliwość skopiowania danych. Campanile przyjmuje rezerwacje w Polsce przez swój serwis. Nie ustalono, czy wgląd objął polskie rezerwacje.",
+      "unknown": "Nie podano liczby rezerwacji, czasu nieuprawnionego dostępu ani zakresu dotyczącego Polski. W przytoczonej informacji grupa opisuje skopiowanie danych jako możliwość. Nie określa zakresu danych płatniczych.",
+      "sources": [
+        {
+          "publisher": "Cyberattaque.org",
+          "title": "Cyberattaque.org przytacza zawiadomienie Louvre Hotels Group o rezerwacjach Campanile",
+          "url": "https://www.cyberattaque.org/campanile-les-donnees-de-reservation-de-ses-clients-compromises-lors-dune-cyberattaque/",
+          "published": "2026-12-26"
+        },
+        {
+          "publisher": "Fuites Infos",
+          "title": "Fuites Infos pokazuje fragment zawiadomienia o rezerwacjach Campanile",
+          "url": "https://fuitesinfos.fr/article/2026-12-26-louvre-hotels-group",
+          "published": "2026-12-26"
+        },
+        {
+          "publisher": "Campanile",
+          "title": "Campanile przyjmuje rezerwacje pobytów w hotelach w Polsce",
+          "url": "https://www.campanile.com/pl/nasze-hotele/polska/",
+          "published": null
+        },
+        {
+          "publisher": "Campanile",
+          "title": "Campanile podaje numer centrum rezerwacji dla Polski",
+          "url": "https://www.campanile.com/pl/o-nas/help-faq/",
+          "published": null
+        }
+      ]
+    },
+    {
       "id": "carlsberg-biznes-2026",
       "organization": "Carlsberg Polska",
       "service": "Obsługa klientów biznesowych Carlsberg Polska",
@@ -2030,6 +2066,36 @@
       ]
     },
     {
+      "id": "france-alumni-konta-2026",
+      "organization": "Campus France",
+      "service": "France Alumni",
+      "sector": "Edukacja",
+      "status": "partial",
+      "disclosed": "2026-12-28",
+      "summary": "Campus France potwierdziło, że między 17 a 20 grudnia skopiowano dane członków France Alumni. Zakres różni się zależnie od osoby. W części wpisów były dane kontaktowe i skróty haseł. Platforma działa ponownie od 28 grudnia. Agencja wymaga ustawienia nowego hasła. Zakres wśród członków France Alumni Pologne pozostaje nieustalony.",
+      "unknown": "Campus France nie podało liczby poszkodowanych ani tego, czy skopiowano konta polskiej części sieci. Do czasu publikacji komunikatu agencja nie zidentyfikowała danych bankowych wśród ujawnionych informacji.",
+      "sources": [
+        {
+          "publisher": "Campus France",
+          "title": "Zawiadomienie Campus France o skopiowaniu danych z France Alumni",
+          "url": "https://www.campusfrance.org/fr/incident-de-securite-france-alumni-information-sur-vos-donnees-personnelles",
+          "published": "2026-12-28"
+        },
+        {
+          "publisher": "Campus France Polska",
+          "title": "Campus France Polska opisuje działalność France Alumni Pologne",
+          "url": "https://www.pologne.campusfrance.org/pl/15-edycja-zebrania-pilotazowego-sieci-korespondentow-campus-france-polska",
+          "published": "2026-09-24"
+        },
+        {
+          "publisher": "Campus France Polska",
+          "title": "Regulamin France Excellence 2026 kieruje laureatów do France Alumni Pologne",
+          "url": "https://www.pologne.campusfrance.org/system/files/medias/documents/2025-10/R%C3%A8glement%20BGF%202026%20%5BFR%20PL%5D.pdf#page=2",
+          "published": null
+        }
+      ]
+    },
+    {
       "id": "freakhosting-konta-2026",
       "organization": "FREAKHOSTING",
       "service": "Konta i usługi hostingowe FREAKHOSTING",
@@ -2230,6 +2296,36 @@
           "title": "CyberDefence24 prostuje informację o wycieku danych Instytutu Łączności",
           "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/zaszyfrowano-dane-instytut-lacznosci",
           "published": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "interhome-rezerwacje-2026",
+      "organization": "Interhome",
+      "service": "Rezerwacje noclegów Interhome",
+      "sector": "Handel",
+      "status": "partial",
+      "disclosed": "2026-12-22",
+      "summary": "Interhome powiadomiło klientów, że 20 grudnia ktoś uzyskał nieuprawniony wgląd w dane rezerwacji. Zawiadomienie wymienia dane kontaktowe, szczegóły pobytu oraz kopie faktur i dokumenty podróży w części rezerwacji. Operator według FrenchBreaches wykluczył dane kart. Zakres w Polsce pozostaje nieustalony.",
+      "unknown": "Operator nie podał liczby poszkodowanych ani zakresu rezerwacji dotyczących Polski. Relacje o zawiadomieniu potwierdzają wgląd w dane i nie rozstrzygają, jakie dokumenty skopiowano ani czy były to skany dokumentów tożsamości.",
+      "sources": [
+        {
+          "publisher": "FrenchBreaches",
+          "title": "FrenchBreaches przytacza zawiadomienie Interhome o danych rezerwacji",
+          "url": "https://frenchbreaches.com/en/alertes/interhome-cyberattack-data-leak-traveler-bookings-mxynygizel09gu6bjkr",
+          "published": "2026-12-22"
+        },
+        {
+          "publisher": "Cyberattaque.org",
+          "title": "Cyberattaque.org przytacza informację HHD AG o wglądzie w dane podróżnych",
+          "url": "https://www.cyberattaque.org/cyberattaque-chez-interhome-les-donnees-de-reservation-des-vacanciers-en-fuite/",
+          "published": "2026-12-22"
+        },
+        {
+          "publisher": "Interhome",
+          "title": "Interhome umożliwia rezerwowanie domów i apartamentów wakacyjnych w Polsce",
+          "url": "https://www.interhome.pl/polska/",
+          "published": null
         }
       ]
     },
