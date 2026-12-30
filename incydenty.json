@@ -1,5 +1,5 @@
 {
-  "release": "d851cd98b212f7b7769a7639f934eef49a1ce0ad",
+  "release": "e20eeaf20791c5470ada0082cf2dbf7c3a1353cd",
   "incidents": [
     {
       "id": "biznes-gov-pl-2026",
@@ -2350,6 +2350,24 @@
           "title": "Punkt Weryfikacji wyjaśnia liczby podane w relacji o FAMAR",
           "url": "https://fakebuster.pl/news/famar-czy-wyciek-dotyczy-13-796-pacjentow-291226090001",
           "published": "2026-12-29"
+        },
+        {
+          "publisher": "Grupa Arnica",
+          "title": "Regulamin FAMAR wskazuje jednostkę Arnica przy Sądowej 6 w Mławie",
+          "url": "https://www.arnica.pl/media/attachments/2024/05/14/regulamin-organizacyjny-nzoz-arnica.pdf#page=1",
+          "published": null
+        },
+        {
+          "publisher": "Grupa Arnica",
+          "title": "Regulamin FAMAR wskazuje jednostkę Arnica przy Wójtostwo 1 w Mławie",
+          "url": "https://www.arnica.pl/media/attachments/2024/05/14/regulamin-wOjtostwo.pdf#page=1",
+          "published": null
+        },
+        {
+          "publisher": "Grupa Arnica",
+          "title": "FAMAR prowadzi ZOL Arnica przy Wigury 8 w Mławie",
+          "url": "https://zol.arnica.pl/",
+          "published": null
         }
       ]
     },
@@ -3142,6 +3160,54 @@
           "title": "Aktualizacja z 28 grudnia o dostępie do danych użytkowników Sandboxes",
           "url": "https://www.openmercato.com/blog-posts/open-mercato-security-update-2026-12-27#update",
           "published": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "packeta-zbox-2026",
+      "organization": "Packeta",
+      "service": "Pomoc przy odbiorze przesyłek z Z-BOX",
+      "sector": "Transport",
+      "status": "partial",
+      "disclosed": "2026-12-28",
+      "summary": "Packeta potwierdziła nieuprawniony dostęp do systemu dostawcy obsługującego zgłoszenia o problemach z odbiorem z Z-BOX-u. Osoba nieuprawniona mogła zobaczyć dane kontaktowe i numery przesyłek. Do automatów w Czechach i na Słowacji trafiają także przesyłki nadane w Polsce. Packeta nie ustaliła publicznie, czy zdarzenie objęło ich dane.",
+      "unknown": "Packeta nie podała daty rozpoczęcia dostępu, liczby osób ani informacji o skopiowaniu danych. Nie ustalono, czy ktoś uzyskał dostęp do danych przesyłek nadanych z Polski.",
+      "sources": [
+        {
+          "publisher": "ČTK",
+          "title": "ČTK przytacza stanowisko Packety o możliwym dostępie do danych u dostawcy Z-BOX",
+          "url": "https://www.ceskenoviny.cz/zpravy/2920186",
+          "published": "2026-12-28"
+        },
+        {
+          "publisher": "TN Live",
+          "title": "Rzeczniczka Packety potwierdza w TN Live, że incydent dotyczy także Słowacji",
+          "url": "https://tnlive.sk/domace/clanok/1070202-utocnici-mozu-poznat-vase-meno-telefonne-cislo-aj-e-mail-packeta-prezradila-ktorych-slovakov-sa-incident-tyka",
+          "published": "2026-12-28"
+        },
+        {
+          "publisher": "Packeta Polska",
+          "title": "Packeta Poland opisuje obsługiwane przesyłki z Polski do Czech i na Słowację",
+          "url": "https://www.packeta.pl/blog/packeta-poland-i-dostawy-cross-border",
+          "published": "2026-10-26"
+        },
+        {
+          "publisher": "InPost",
+          "title": "Regulamin InPost International wskazuje Z-BOX jako punkt odbioru w Czechach i na Słowacji",
+          "url": "https://inpost.pl/sites/default/files/docs/regulaminy/regulamin-swiadczenia-uslugi-inpost-international-dla-klientow-biznesowych-obowiazuje-od-12102026_1.pdf#page=23",
+          "published": null
+        },
+        {
+          "publisher": "Packeta Polska",
+          "title": "Packeta Polska opisuje rynki obsługiwane przez automaty Z-BOX",
+          "url": "https://www.packeta.pl/zbox",
+          "published": null
+        },
+        {
+          "publisher": "Packeta Polska",
+          "title": "Oficjalna obsługa przesyłek i reklamacji Packeta Polska",
+          "url": "https://www.packeta.pl/kontakt",
+          "published": null
         }
       ]
     },
