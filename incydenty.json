@@ -1,5 +1,5 @@
 {
-  "release": "74e8b13adc8e59a1863a059ab1dc08743e0d369a",
+  "release": "ade0f98d9407fcb3ca32f2cccf1a3bdacd2eee70",
   "incidents": [
     {
       "id": "biznes-gov-pl-2026",
@@ -2216,7 +2216,7 @@
       "sector": "Inne",
       "status": "partial",
       "disclosed": "2026-12-28",
-      "summary": "Datasport potwierdził skopiowanie około 100 tys. zapisów na zawody i ponad miliona wpisów z bazy sportowców myDS. Dane obejmują informacje kontaktowe. Numer IBAN znalazł się w części zgłoszeń. Operator wykluczył dane kart i dane logowania. W wynikach Datasport są polscy zawodnicy, ale nie wiadomo, w jakim zakresie ich dane objął incydent.",
+      "summary": "Szwajcarska Datasport AG potwierdziła skopiowanie około 100 tys. zapisów na zawody i ponad miliona wpisów z bazy sportowców myDS. Dane obejmują informacje kontaktowe. Numer IBAN znalazł się w części zgłoszeń. Operator wykluczył dane kart i dane logowania. W wynikach datasport.com są polscy zawodnicy. Zakres ich danych pozostaje nieustalony. Zawiadomienie nie wymienia polskiego portalu datasport.pl, który ma innego operatora.",
       "unknown": "Datasport nie podał listy objętych zawodów, zakresu w Polsce ani liczby różnych osób w obu zbiorach łącznie. Nie ma podstaw, aby przypisać wyciek prywatnych danych osobie widocznej w publicznych wynikach.",
       "sources": [
         {
@@ -2229,6 +2229,12 @@
           "publisher": "Datasport",
           "title": "Publiczne wyniki St. Moritz Running Festival z polską drużyną",
           "url": "https://datasport.com/en/race/st-moritz-running-festival-2026/leaderboard",
+          "published": null
+        },
+        {
+          "publisher": "Datasport Polska",
+          "title": "Regulamin polskiego portalu Datasport wskazuje operatora MójDS i zapisów na zawody",
+          "url": "https://www.datasport.pl/zapisy/portal/regulamin.php",
           "published": null
         }
       ]
