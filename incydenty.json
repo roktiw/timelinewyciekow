@@ -1,5 +1,5 @@
 {
-  "release": "4966315090299051b3d2d1e2a21036b3119dd943",
+  "release": "29db39e7c7b838464c05496c214c6f4cf7d77128",
   "incidents": [
     {
       "id": "biznes-gov-pl-2026",
@@ -1954,6 +1954,12 @@
           "title": "CyberDefence24 przytacza stanowisko FAMAR i opisuje zakres pliku pacjentów",
           "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wyciekly-dane-kilkunastu-tysiecy-pacjentow-polskich-przychodni",
           "published": "2026-12-29"
+        },
+        {
+          "publisher": "Grupa Arnica",
+          "title": "Klauzula FAMAR z kontaktem do inspektora ochrony danych",
+          "url": "https://zol.arnica.pl/media/attachments/2024/03/17/klauzula-informacyjna-famar.pdf",
+          "published": null
         },
         {
           "publisher": "Fake Buster",
