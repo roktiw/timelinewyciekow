@@ -1,5 +1,5 @@
 {
-  "release": "29db39e7c7b838464c05496c214c6f4cf7d77128",
+  "release": "aa68fcc1d4a3c9eea50aac43d9c717ae0d90d02f",
   "incidents": [
     {
       "id": "biznes-gov-pl-2026",
@@ -2662,6 +2662,42 @@
           "title": "Aktualizacja z 28 grudnia o dostępie do danych użytkowników Sandboxes",
           "url": "https://www.openmercato.com/blog-posts/open-mercato-security-update-2026-12-27#update",
           "published": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "payoneer-au10tix-2026",
+      "organization": "Payoneer Europe",
+      "service": "Weryfikacja tożsamości klientów Payoneer Europe",
+      "sector": "Finanse",
+      "status": "partial",
+      "disclosed": "2026-12-18",
+      "summary": "Payoneer Europe poinformował klientów o skopiowaniu dokumentów i selfie u dostawcy AU10TIX, wynika z zawiadomienia przytoczonego przez FrenchBreaches 18 grudnia. Chodzi o część weryfikacji przeprowadzonych od 14 sierpnia do 11 listopada 2026 r. Spółka zgłosiła świadczenie usług w Polsce. Nie wiadomo, czy incydent objął klientów z Polski.",
+      "unknown": "Nie ustalono liczby poszkodowanych ani tego, czy wśród nich są klienci z Polski. Szczegóły zależą od danych przesłanych do weryfikacji. Nie ma informacji o późniejszej publikacji plików.",
+      "sources": [
+        {
+          "publisher": "FrenchBreaches",
+          "title": "FrenchBreaches przytacza zawiadomienie Payoneer Europe o skopiowaniu dokumentów u AU10TIX",
+          "url": "https://frenchbreaches.com/en/blog/payoneer-au10tix-hack-data-breach-identity",
+          "published": "2026-12-18"
+        },
+        {
+          "publisher": "AU10TIX",
+          "title": "Security Incident Update",
+          "url": "https://www.au10tix.com/blog/security-incident-update/",
+          "published": "2026-12-05"
+        },
+        {
+          "publisher": "Komisja Nadzoru Finansowego",
+          "title": "KNF odnotowuje działalność transgraniczną Payoneer Europe w Polsce",
+          "url": "https://nuk.knf.gov.pl/podmioty/podmioty_rynku_uslug_platniczych/unijne_instytucje_pieniadza_elektronicznego/notyfikacje_dzialalnosc_transgraniczna",
+          "published": null
+        },
+        {
+          "publisher": "Payoneer",
+          "title": "Warunki Payoneer wskazują Payoneer Europe Limited jako dostawcę usług w EOG",
+          "url": "https://pubs.payoneer.com/legal/PayoneerTermsAndConditionsEU_Aug2026.htm",
+          "published": null
         }
       ]
     },
