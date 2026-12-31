@@ -1,5 +1,5 @@
 {
-  "release": "0641c41a367553e0db2ffc101837db38c8ae3306",
+  "release": "fb0138af5ed4366e5d91acbb5d88d91ae2b3fbf2",
   "incidents": [
     {
       "id": "biznes-gov-pl-2026",
@@ -2804,6 +2804,60 @@
       ]
     },
     {
+      "id": "jt-banka-konta-2026",
+      "organization": "J&T Banka",
+      "service": "Bankowość internetowa i mobilna J&T Banka",
+      "sector": "Finanse",
+      "status": "partial",
+      "disclosed": "2026-12-27",
+      "summary": "W zawiadomieniu z 27 grudnia J&T Banka potwierdziła nieuprawniony dostęp do części danych klientów. Bank czasowo ograniczył bankowość internetową i mobilną oraz przelewy w Czechach i na Słowacji. Później rzecznik poinformował, że zwrócono środki pobrane z rachunków bez zgody klientów. Zakres danych i skutki dla klientów z Polski pozostają nieustalone.",
+      "unknown": "Bank nie podał, jakie pola odczytano ani czy je skopiowano. Nie ustalono łącznej liczby osób, których dane objęła sprawa, ani zakresu dla klientów z Polski.",
+      "sources": [
+        {
+          "publisher": "J&T Banka",
+          "title": "J&T Banka ogłasza czasowe ograniczenia usług po cyberataku",
+          "url": "https://assets-eu-01.kc-usercontent.com/23883f12-8a12-01af-3f05-426faedce691/df90fb55-5127-4ee5-8ff6-5a6fb37a389a/TZ_Omezen%C3%AD%20slu%C5%BEeb%20JTB_20261227.pdf",
+          "published": "2026-12-27"
+        },
+        {
+          "publisher": "Lupa.cz",
+          "title": "Lupa.cz przytacza zawiadomienie J&T Banka o dostępie do danych klientów",
+          "url": "https://www.lupa.cz/aktuality/ceska-banka-po-kyberutoku-vypla-bankovnictvi-i-platby-unikla-ji-data-zakazniku/",
+          "published": "2026-12-27"
+        },
+        {
+          "publisher": "Hospodářské noviny",
+          "title": "Hospodářské noviny przytaczają odpowiedź banku o zwrotach środków",
+          "url": "https://archiv.hn.cz/c1-67978090-banky-a-investicni-spolecnosti-celi-v-cesku-vlne-kyberutoku-hackeri-odcizili-casti-klientu-osobni-udaje-a-nekterym-i-penize",
+          "published": "2026-12-28"
+        },
+        {
+          "publisher": "ČTK",
+          "title": "Rzecznik J&T Banka informuje ČTK o wznowieniu części usług w Czechach i na Słowacji",
+          "url": "https://www.ceskenoviny.cz/zpravy/jt-banka-od-stredy-obnovi-cast-sluzeb-po-kyberutoku/2920731",
+          "published": "2026-12-30"
+        },
+        {
+          "publisher": "Komisja Nadzoru Finansowego",
+          "title": "Wykaz KNF wymienia warszawskie przedstawicielstwo J&T Banka",
+          "url": "https://nuk.knf.gov.pl/bip_portal/knf/rejestry_wykazy/wykaz_dzialajacych_przedstawicielstw_bankow_zagranicznych",
+          "published": null
+        },
+        {
+          "publisher": "Puls Biznesu",
+          "title": "Przedstawiciel J&T Banka opisuje finansowanie firm i projektów w Polsce",
+          "url": "https://www.pb.pl/polacy-sie-bogaca-czeski-j-t-banka-chce-na-tym-zarobic-1270127",
+          "published": "2026-11-08"
+        },
+        {
+          "publisher": "J&T Banka",
+          "title": "Oficjalne numery obsługi J&T Banka w Czechach i na Słowacji",
+          "url": "https://www.jtbank.cz/kontakty",
+          "published": null
+        }
+      ]
+    },
+    {
       "id": "karty-platnicze-socradar-2026",
       "organization": "Operatorzy płatności z raportu SOCRadar",
       "service": "Płatności kartą u operatorów opisanych przez SOCRadar",
@@ -4041,6 +4095,36 @@
           "publisher": "Uczelniane Centrum Informatyczne Uniwersytetu Szczecińskiego",
           "title": "Oficjalny kontakt do wsparcia poczty i kont Uniwersytetu Szczecińskiego",
           "url": "https://uci.usz.edu.pl/o-uci/",
+          "published": null
+        }
+      ]
+    },
+    {
+      "id": "vevor-platnosci-2026",
+      "organization": "VEVOR",
+      "service": "Formularze płatności w sklepach internetowych VEVOR",
+      "sector": "Handel",
+      "status": "partial",
+      "disclosed": "2026-12-17",
+      "summary": "Badacze InfoHawk znaleźli złośliwy kod na stronach płatności VEVOR. Kod mógł odczytać numer karty, datę ważności i kod bezpieczeństwa. Relacja Cyberattaque.org wymienia także polską wersję sklepu. Nie ustalono, czy ktoś pozyskał dane kart kupujących w Polsce.",
+      "unknown": "Nie wiadomo, czy ktoś skopiował dane rzeczywistych klientów. Źródła nie rozstrzygają, od kiedy kod działał w polskim formularzu, ani ilu płatności mogła dotyczyć sprawa.",
+      "sources": [
+        {
+          "publisher": "InfoHawk",
+          "title": "InfoHawk opisuje złośliwy kod na stronach płatności VEVOR",
+          "url": "https://www.infohawk.com/news/2026-12-17-update-skimmers",
+          "published": "2026-12-17"
+        },
+        {
+          "publisher": "Cyberattaque.org",
+          "title": "Cyberattaque.org wymienia polską wersję sklepu VEVOR",
+          "url": "https://www.cyberattaque.org/vol-de-cartes-bancaires-des-centaines-de-sites-pieges-par-des-hackers/",
+          "published": "2026-12-26"
+        },
+        {
+          "publisher": "VEVOR",
+          "title": "Kontakt i odpowiedzi polskiego sklepu VEVOR",
+          "url": "https://www.vevor.pl/pages/faq",
           "published": null
         }
       ]
