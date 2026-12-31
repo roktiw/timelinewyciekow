@@ -1,5 +1,5 @@
 {
-  "release": "fb0138af5ed4366e5d91acbb5d88d91ae2b3fbf2",
+  "release": "a5e7de38bb09c2382b77765262cd36131bc7f016",
   "incidents": [
     {
       "id": "biznes-gov-pl-2026",
@@ -1582,6 +1582,12 @@
           "title": "Incydent w serwisie Triverna.pl – rezerwacje i próby oszustw na WhatsAppie",
           "url": "https://pl.linkedin.com/posts/michal-sajdak_incydent-w-serwisie-triverna-pl-bookowanie-activity-7539813344631951360-BfyB",
           "published": "2026-12-18"
+        },
+        {
+          "publisher": "Triverna",
+          "title": "Biuro obsługi klienta Triverny",
+          "url": "https://triverna.pl/kontakt",
+          "published": null
         }
       ]
     },
@@ -1606,6 +1612,12 @@
           "title": "Michał Sajdak przytacza zawiadomienie Hotres o dostępie do rezerwacji",
           "url": "https://pl.linkedin.com/posts/michal-sajdak_kolejny-incydent-tym-razem-bran%C5%BCa-hotelarska-activity-7539731419179139072-oDdp",
           "published": "2026-12-18"
+        },
+        {
+          "publisher": "Hotres",
+          "title": "Wsparcie Hotres dla obiektów noclegowych",
+          "url": "https://hotres.pl/kontakt",
+          "published": null
         }
       ]
     },
@@ -3118,6 +3130,48 @@
           "title": "Zawiadomienie Molos o pobraniu bazy platformy dla firm",
           "url": "https://pl.linkedin.com/posts/michal-sajdak_kolejny-wyciek-znowu-u-dostawcy-wyciek%C5%82y-activity-7541597111495262209-UqtZ",
           "published": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "monta-przesylki-2026",
+      "organization": "Monta",
+      "service": "Obsługa wysyłek sklepów internetowych",
+      "sector": "Handel",
+      "status": "partial",
+      "disclosed": "2026-12-07",
+      "summary": "Osoba nieuprawniona uzyskała dostęp do danych kontaktowych części kupujących w systemie dostawcy wysyłek Monta. Zdarzenie opisano publicznie 7 grudnia. Jeden ze sklepów objętych sprawą dostarcza zamówienia do Polski. Nie ustalono, czy naruszenie objęło odbiorców z Polski.",
+      "unknown": "Nie ustalono liczby osób, zasięgu w Polsce ani tego, czy dane zostały skopiowane. Sam kraj dostawy nie pozwala ustalić, czy konkretne zamówienie obsługiwał Monta.",
+      "sources": [
+        {
+          "publisher": "RetailTrends",
+          "title": "RetailTrends informuje o naruszeniu u dostawcy Dille & Kamille",
+          "url": "https://retailtrends.nl/news/80810/klanten-dille-and-kamille-getroffen-door-datalek-bij-logistieke-partner",
+          "published": "2026-12-07"
+        },
+        {
+          "publisher": "Dille & Kamille",
+          "title": "Dille & Kamille informuje klientów o dostępie do danych u Monta",
+          "url": "https://service.dille-kamille.com/hc/nl-be/articles/32347866179868-Beveiligingsincident-bij-onze-logistieke-partner-dit-moet-je-weten",
+          "published": "2026-12-07"
+        },
+        {
+          "publisher": "teiss",
+          "title": "teiss przytacza stanowisko Monta o danych kontaktowych",
+          "url": "https://www.teiss.co.uk/news/dhl-subsidiary-monta-discloses-data-breach-affecting-online-shoppers-18618",
+          "published": "2026-12-11"
+        },
+        {
+          "publisher": "Dille & Kamille",
+          "title": "Dille & Kamille wymienia Polskę wśród krajów dostawy",
+          "url": "https://service.dille-kamille.com/hc/en-gb/articles/14337716925724-Delivery-options-delivery-time",
+          "published": null
+        },
+        {
+          "publisher": "Dille & Kamille",
+          "title": "Dane kontaktowe obsługi Dille & Kamille",
+          "url": "https://service.dille-kamille.com/hc/en-gb/articles/360014492139-Contact-details",
+          "published": null
         }
       ]
     },
